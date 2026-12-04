@@ -5,10 +5,10 @@ export default function GivingHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://readdy.ai/api/search-image?query=hands%20giving%20offering%20with%20love%20and%20generosity%2C%20warm%20golden%20light%2C%20heart%20of%20worship%20and%20sacrifice%2C%20spiritual%20giving%2C%20community%20support%20and%20care%2C%20seeds%20of%20blessing%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=givinghero1&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20serving%20meals%20to%20community%20members%20in%20Brampton%2C%20compassionate%20care%20and%20generosity%2C%20people%20helping%20neighbors%20with%20food%2C%20heartwarming%20service%20and%20love%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=givinghero2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=church%20building%20on%20hill%20at%20beautiful%20sunset%2C%20peaceful%20spiritual%20scene%2C%20cross%20silhouette%20against%20golden%20sky%2C%20inspiring%20faith%20and%20worship%20atmosphere%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=givinghero3&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=congregation%20worshiping%20with%20raised%20hands%20in%20gratitude%2C%20joyful%20giving%20and%20thanksgiving%2C%20spiritual%20celebration%2C%20people%20praising%20God%20together%2C%20warm%20church%20lighting%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=givinghero4&orientation=landscape'
+    'https://images.pexels.com/photos/34124112/pexels-photo-34124112.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6994963/pexels-photo-6994963.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/39005127/pexels-photo-39005127.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

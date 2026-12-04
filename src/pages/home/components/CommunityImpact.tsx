@@ -45,21 +45,21 @@ export default function CommunityImpact() {
       title: 'Community Meals',
       description: 'Hot, nutritious meals served to homeless individuals and families. No one should go hungry in our community.',
       icon: 'ri-bowl-fill',
-      image: 'https://readdy.ai/api/search-image?query=volunteers%20serving%20hot%20nutritious%20meals%20at%20community%20kitchen%20in%20Brampton%2C%20people%20distributing%20plates%20of%20food%20to%20homeless%20and%20families%20in%20need%2C%20warm%20compassionate%20meal%20service%2C%20diverse%20volunteers%20helping%20serve%20dinner%2C%20heartwarming%20charity%20work%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=community-meals-program1&orientation=landscape',
+      image: 'https://images.pexels.com/photos/7156160/pexels-photo-7156160.jpeg?auto=compress&cs=tinysrgb&w=1600',
       schedule: 'Sundays after service'
     },
     {
       title: 'Clothing & Essentials Drive',
       description: 'Providing winter coats, blankets, hygiene products, and essential items to those facing hardship.',
       icon: 'ri-shirt-fill',
-      image: 'https://readdy.ai/api/search-image?query=volunteers%20organizing%20donated%20winter%20coats%20clothing%20and%20essential%20items%20at%20community%20center%20in%20Brampton%2C%20people%20sorting%20through%20boxes%20helping%20families%20select%20warm%20clothes%2C%20volunteers%20assisting%20community%20members%2C%20caring%20atmosphere%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=clothing-drive-program1&orientation=landscape',
+      image: 'https://images.pexels.com/photos/14831725/pexels-photo-14831725.jpeg?auto=compress&cs=tinysrgb&w=1600',
       schedule: 'Monthly distributions'
     },
     {
       title: 'Senior Care Program',
       description: 'Supporting elderly members of our community with meals, companionship, and assistance with daily needs.',
       icon: 'ri-user-heart-fill',
-      image: 'https://readdy.ai/api/search-image?query=volunteers%20helping%20elderly%20seniors%20at%20community%20center%20in%20Brampton%20Ontario%2C%20compassionate%20care%20and%20assistance%20to%20older%20adults%2C%20volunteers%20serving%20meals%20to%20seniors%20with%20warm%20smiles%2C%20intergenerational%20connection%2C%20heartwarming%20senior%20care%20program%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=senior-care-program1&orientation=landscape',
+      image: 'https://images.pexels.com/photos/12085753/pexels-photo-12085753.jpeg?auto=compress&cs=tinysrgb&w=1600',
       schedule: 'Ongoing support'
     }
   ];

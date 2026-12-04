@@ -111,7 +111,7 @@ export default function VolunteerPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=diverse%20group%20of%20happy%20church%20volunteers%20serving%20community%20smiling%20people%20helping%20at%20food%20bank%20teamwork%20ministry%20service%20joyful%20atmosphere&width=1920&height=1080&seq=volhero001&orientation=landscape"
+            src="https://images.pexels.com/photos/6994982/pexels-photo-6994982.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="Volunteer with Us"
             className="w-full h-full object-cover object-top"
           />

@@ -33,6 +33,7 @@ export default function Navigation() {
   const navLinks = [
     { path: '/', label: 'Home' },
     { path: '/about', label: 'About Us' },
+    { path: '/ministries', label: 'Ministries' },
     { path: '/media', label: 'Media Center' },
     { path: '/events', label: 'Events' },
     { path: '/giving', label: 'Give' },

@@ -6,9 +6,9 @@ export default function ImpactStories() {
 
   const stories = [
     {
-      title: 'Weekly Food Bank Ministry',
+      title: 'Bread of Life Food Bank',
       description: 'Every week, we feed hundreds of people including seniors, youth, low-income families, and everyone who visits us. Your donations help us provide nutritious food and show God\'s love in action.',
-      image: 'https://readdy.ai/api/search-image?query=happy%20elderly%20woman%20receiving%20food%20bag%20from%20food%20bank%20volunteers%20smiling%20grateful%20senior%20citizen%20holding%20groceries%20community%20service%20Brampton%20Canada&width=800&height=600&seq=foodbank001&orientation=landscape',
+      image: 'https://images.pexels.com/photos/7983579/pexels-photo-7983579.jpeg?auto=compress&cs=tinysrgb&w=1600',
       impact: '500+ people fed weekly',
       link: '/about#food-bank',
       linkText: 'Learn More About Our Food Bank',
@@ -99,7 +99,7 @@ export default function ImpactStories() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
               <div className="relative aspect-[4/3] lg:aspect-auto">
                 <img
-                  src="https://readdy.ai/api/search-image?query=diverse%20group%20of%20church%20volunteers%20serving%20food%20bank%20happy%20people%20helping%20community%20smiling%20volunteers%20distributing%20food%20bags%20teamwork%20ministry&width=800&height=600&seq=volunteer001&orientation=landscape"
+                  src="https://images.pexels.com/photos/6994855/pexels-photo-6994855.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Volunteer with Us"
                   className="w-full h-full object-cover object-top"
                 />

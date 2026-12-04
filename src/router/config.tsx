@@ -3,6 +3,7 @@ import { RouteObject } from 'react-router-dom';
 
 const HomePage = lazy(() => import('../pages/home/page'));
 const AboutPage = lazy(() => import('../pages/about/page'));
+const MinistriesPage = lazy(() => import('../pages/ministries/page'));
 const EventsPage = lazy(() => import('../pages/events/page'));
 const MediaPage = lazy(() => import('../pages/media/page'));
 const GivingPage = lazy(() => import('../pages/giving/page'));
@@ -21,6 +22,10 @@ const routes: RouteObject[] = [
   {
     path: '/about',
     element: <AboutPage />,
+  },
+  {
+    path: '/ministries',
+    element: <MinistriesPage />,
   },
   {
     path: '/events',

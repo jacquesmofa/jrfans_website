@@ -5,10 +5,10 @@ export default function EventsHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://readdy.ai/api/search-image?query=large%20outdoor%20crusade%20gathering%20at%20sunset%2C%20thousands%20of%20people%20worshiping%20together%2C%20stage%20with%20cross%2C%20golden%20hour%20lighting%2C%20spiritual%20revival%20atmosphere%2C%20community%20united%20in%20faith%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=eventshero1&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=community%20volunteers%20helping%20families%20at%20food%20bank%20in%20Brampton%2C%20compassionate%20service%20and%20care%2C%20people%20distributing%20supplies%20with%20love%2C%20heartwarming%20community%20outreach%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=eventshero2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=three%20crosses%20silhouetted%20on%20hill%20against%20dramatic%20golden%20sunset%20sky%20with%20clouds%2C%20peaceful%20spiritual%20scene%20of%20salvation%2C%20inspiring%20faith%20moment%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=eventshero3&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=joyful%20church%20congregation%20celebrating%20together%20with%20raised%20hands%2C%20powerful%20worship%20moment%2C%20diverse%20believers%20praising%20God%2C%20spiritual%20unity%20and%20fellowship%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=eventshero4&orientation=landscape'
+    'https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/7156172/pexels-photo-7156172.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/18491815/pexels-photo-18491815.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/8814950/pexels-photo-8814950.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

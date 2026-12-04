@@ -8,7 +8,7 @@ export default function FounderStoryPage() {
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=open%20holy%20bible%20with%20divine%20light%20rays%20shining%20from%20pages%2C%20spiritual%20illumination%20and%20calling%2C%20God%20word%20bringing%20hope%20and%20direction%2C%20inspiring%20faith%20scene%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=founderstoryhero&orientation=landscape"
+            src="https://images.pexels.com/photos/15382607/pexels-photo-15382607.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="Founder Story Hero"
             className="w-full h-full object-cover"
           />

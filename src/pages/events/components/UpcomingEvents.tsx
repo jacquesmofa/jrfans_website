@@ -21,7 +21,7 @@ export default function UpcomingEvents() {
       time: '9:00 AM - 4:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'A special gathering for women to be empowered, encouraged, and equipped. Topics include faith, family, purpose, and spiritual warfare.',
-      image: 'https://readdy.ai/api/search-image?query=diverse%20group%20of%20women%20praying%20together%20in%20modern%20church%20setting%20with%20raised%20hands%20in%20worship%2C%20warm%20lighting%2C%20spiritual%20atmosphere%2C%20professional%20photography%2C%20simple%20clean%20background&width=800&height=600&seq=women-conf-2025&orientation=landscape',
+      image: 'https://images.pexels.com/photos/8814957/pexels-photo-8814957.jpeg?auto=compress&cs=tinysrgb&w=1600',
       featured: false,
     },
     {
@@ -30,7 +30,7 @@ export default function UpcomingEvents() {
       time: '5:00 PM - 10:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'An electrifying night of worship, powerful teaching, and fun activities for young people. Special guest speakers and live performances.',
-      image: 'https://readdy.ai/api/search-image?query=energetic%20youth%20worship%20service%20with%20young%20people%20raising%20hands%20in%20praise%2C%20dynamic%20lighting%2C%20contemporary%20church%20setting%2C%20vibrant%20atmosphere%2C%20professional%20photography%2C%20simple%20background&width=800&height=600&seq=youth-exp-2025&orientation=landscape',
+      image: 'https://images.pexels.com/photos/8814998/pexels-photo-8814998.jpeg?auto=compress&cs=tinysrgb&w=1600',
       featured: false,
     },
     {
@@ -39,7 +39,7 @@ export default function UpcomingEvents() {
       time: '7:00 AM - 12:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'Celebrate the resurrection of Jesus Christ with us. Special sunrise service, worship, communion, and a powerful message on the victory of the cross.',
-      image: 'https://readdy.ai/api/search-image?query=beautiful%20sunrise%20over%20cross%20on%20hill%20with%20golden%20light%20rays%20breaking%20through%20clouds%2C%20Easter%20morning%20celebration%2C%20spiritual%20and%20uplifting%20scene%2C%20professional%20photography%2C%20simple%20clean%20background&width=800&height=600&seq=easter-2025&orientation=landscape',
+      image: 'https://images.pexels.com/photos/27151113/pexels-photo-27151113.jpeg?auto=compress&cs=tinysrgb&w=1600',
       featured: false,
     },
     {
@@ -48,7 +48,7 @@ export default function UpcomingEvents() {
       time: '9:00 AM - 5:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'Intensive training for church leaders, ministers, and aspiring leaders. Learn biblical leadership principles, ministry skills, and spiritual growth strategies.',
-      image: 'https://readdy.ai/api/search-image?query=professional%20church%20leadership%20training%20session%20with%20diverse%20group%20of%20people%20in%20modern%20conference%20room%2C%20open%20bibles%20and%20notebooks%2C%20collaborative%20learning%20environment%2C%20professional%20photography%2C%20simple%20background&width=800&height=600&seq=leadership-2025&orientation=landscape',
+      image: 'https://images.pexels.com/photos/15382617/pexels-photo-15382617.jpeg?auto=compress&cs=tinysrgb&w=1600',
       featured: false,
     },
     {
@@ -57,7 +57,7 @@ export default function UpcomingEvents() {
       time: '10:00 AM - 6:00 PM',
       location: 'Brampton Community Park, ON',
       description: 'A day of fun, games, food, and fellowship for the whole family. Strengthen family bonds and create lasting memories together.',
-      image: 'https://readdy.ai/api/search-image?query=happy%20diverse%20families%20enjoying%20outdoor%20church%20picnic%20with%20children%20playing%20games%2C%20food%20tables%2C%20joyful%20atmosphere%20in%20park%20setting%2C%20professional%20photography%2C%20simple%20clean%20background&width=800&height=600&seq=family-day-2025&orientation=landscape',
+      image: 'https://images.pexels.com/photos/8033798/pexels-photo-8033798.jpeg?auto=compress&cs=tinysrgb&w=1600',
       featured: false,
     },
   ];

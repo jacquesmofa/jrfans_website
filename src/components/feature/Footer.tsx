@@ -5,11 +5,11 @@ export default function Footer() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const backgroundImages = [
-    'https://readdy.ai/api/search-image?query=volunteers%20at%20community%20food%20bank%20in%20Brampton%20distributing%20fresh%20groceries%20vegetables%20and%20food%20packages%20to%20diverse%20families%2C%20warm%20welcoming%20atmosphere%2C%20people%20helping%20neighbors%20with%20compassion%2C%20community%20members%20receiving%20assistance%20with%20gratitude%2C%20heartwarming%20service%20scene%2C%20ultra%20high%20definition%208K%20photography&width=1920&height=600&seq=footer-foodbank-service&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20serving%20hot%20meals%20at%20outdoor%20community%20event%20in%20Brampton%20Ontario%2C%20diverse%20team%20distributing%20food%20to%20families%20and%20homeless%2C%20compassionate%20volunteers%20helping%20serve%20plates%20of%20nutritious%20food%2C%20warm%20welcoming%20food%20service%20atmosphere%2C%20ultra%20high%20definition%208K%20photography&width=1920&height=600&seq=footer-community-meals&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20organizing%20donated%20clothing%20and%20essential%20items%20at%20community%20center%20in%20Brampton%2C%20people%20sorting%20through%20boxes%20of%20donations%20helping%20families%2C%20volunteers%20assisting%20community%20members%20select%20supplies%2C%20warm%20caring%20atmosphere%2C%20community%20support%20programs%2C%20ultra%20high%20definition%208K%20photography&width=1920&height=600&seq=footer-donations-service&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=three%20wooden%20crosses%20on%20hill%20silhouetted%20against%20beautiful%20orange%20and%20purple%20sunset%20sky%20with%20dramatic%20clouds%2C%20spiritual%20peaceful%20scene%2C%20golden%20hour%20lighting%2C%20ultra%20high%20definition%208K%20photography&width=1920&height=600&seq=footer-crosses&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20helping%20seniors%20and%20families%20at%20community%20center%20in%20Brampton%20Ontario%2C%20compassionate%20care%20and%20assistance%2C%20people%20serving%20with%20love%20and%20kindness%2C%20community%20support%20programs%20in%20action%2C%20warm%20caring%20atmosphere%2C%20ultra%20high%20definition%208K%20photography&width=1920&height=600&seq=footer-community-care&orientation=landscape',
+    'https://images.pexels.com/photos/6994869/pexels-photo-6994869.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6590928/pexels-photo-6590928.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/14831741/pexels-photo-14831741.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/7983589/pexels-photo-7983589.jpeg?auto=compress&cs=tinysrgb&w=1600',
   ];
 
   useEffect(() => {

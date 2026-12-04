@@ -5,10 +5,10 @@ export default function AboutHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://readdy.ai/api/search-image?query=diverse%20multicultural%20congregation%20worshiping%20together%20with%20raised%20hands%2C%20unity%20in%20Christ%2C%20warm%20golden%20church%20lighting%2C%20joyful%20faces%2C%20spiritual%20family%20gathering%2C%20love%20and%20acceptance%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=abouthero1&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20serving%20community%20with%20love%20and%20compassion%20in%20Brampton%2C%20helping%20families%20and%20neighbors%2C%20community%20outreach%20ministry%2C%20people%20caring%20for%20others%2C%20heartwarming%20service%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=abouthero2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=three%20wooden%20crosses%20on%20hill%20at%20golden%20sunset%2C%20dramatic%20sky%20with%20rays%20of%20light%2C%20spiritual%20scene%20of%20salvation%2C%20inspiring%20faith%20moment%2C%20peaceful%20worship%20atmosphere%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=abouthero3&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=church%20community%20gathering%20for%20fellowship%20and%20prayer%2C%20people%20embracing%20and%20supporting%20each%20other%2C%20spiritual%20family%20unity%2C%20warm%20welcoming%20atmosphere%2C%20diverse%20believers%20together%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=abouthero4&orientation=landscape'
+    'https://images.pexels.com/photos/7520074/pexels-photo-7520074.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6994963/pexels-photo-6994963.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/13899687/pexels-photo-13899687.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

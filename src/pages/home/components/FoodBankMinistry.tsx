@@ -25,7 +25,7 @@ const receive = [
   'Recognition in services, events and on our channels',
 ];
 
-/** Food Bank Ministry: the case for donors and partners, with real photos from distribution day. */
+/** Bread of Life Food Bank: the case for donors and partners, with real photos from distribution day. */
 export default function FoodBankMinistry() {
   const [lead, ...rest] = foodBank.photos;
   return (
@@ -34,7 +34,7 @@ export default function FoodBankMinistry() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-amber-400 font-semibold tracking-[0.25em] uppercase text-xs">Food Bank Ministry · For donors &amp; partners</p>
+            <p className="text-amber-400 font-semibold tracking-[0.25em] uppercase text-xs">Bread of Life Food Bank · For donors &amp; partners</p>
             <h2 className="mt-5 text-4xl md:text-5xl font-extrabold leading-tight" style={{ fontFamily: 'Montserrat, sans-serif' }}>
               Feeding families. <span className="text-amber-400">Restoring hope.</span>
             </h2>

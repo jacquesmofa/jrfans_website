@@ -5,10 +5,10 @@ export default function ContactHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://readdy.ai/api/search-image?query=welcoming%20church%20entrance%20with%20open%20doors%2C%20warm%20inviting%20light%20streaming%20out%2C%20pathway%20leading%20to%20sanctuary%2C%20peaceful%20evening%20atmosphere%2C%20home%20and%20family%20feeling%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=contacthero1&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20welcoming%20and%20helping%20community%20members%20at%20church%20event%2C%20warm%20embraces%20and%20friendly%20greetings%2C%20compassionate%20care%20and%20hospitality%2C%20people%20connecting%20with%20love%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=contacthero2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=three%20wooden%20crosses%20on%20hill%20at%20peaceful%20sunset%2C%20dramatic%20golden%20sky%2C%20spiritual%20scene%20of%20hope%20and%20salvation%2C%20inspiring%20faith%20moment%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=contacthero3&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=diverse%20church%20congregation%20gathering%20for%20fellowship%2C%20people%20hugging%20and%20connecting%2C%20spiritual%20family%20unity%2C%20warm%20welcoming%20atmosphere%2C%20community%20love%20and%20support%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=contacthero4&orientation=landscape'
+    'https://images.pexels.com/photos/14530767/pexels-photo-14530767.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6994855/pexels-photo-6994855.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/18290579/pexels-photo-18290579.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/39008709/pexels-photo-39008709.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

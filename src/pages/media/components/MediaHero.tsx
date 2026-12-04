@@ -5,10 +5,10 @@ export default function MediaHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://readdy.ai/api/search-image?query=modern%20church%20worship%20band%20on%20stage%20with%20dramatic%20lighting%2C%20passionate%20praise%20and%20worship%2C%20professional%20audio%20equipment%2C%20inspiring%20atmosphere%2C%20people%20recording%20sermon%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=mediahero1&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=volunteers%20distributing%20food%20and%20supplies%20at%20community%20outreach%20event%2C%20compassionate%20ministry%20in%20action%2C%20people%20serving%20with%20love%2C%20community%20care%20programs%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=mediahero2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=beautiful%20church%20building%20on%20hill%20silhouetted%20against%20stunning%20sunset%20sky%2C%20peaceful%20spiritual%20scene%2C%20cross%20on%20church%20top%2C%20inspiring%20faith%20architecture%2C%20golden%20hour%20lighting%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=mediahero3&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=open%20holy%20bible%20with%20divine%20light%20rays%20shining%20from%20pages%20in%20darkness%2C%20spiritual%20illumination%2C%20God%20word%20bringing%20hope%20and%20truth%2C%20inspiring%20faith%20scene%2C%20ultra%20high%20definition%208k%20photography&width=1920&height=1080&seq=mediahero4&orientation=landscape'
+    'https://images.pexels.com/photos/34328510/pexels-photo-34328510.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6590932/pexels-photo-6590932.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/18290579/pexels-photo-18290579.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/15382606/pexels-photo-15382606.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

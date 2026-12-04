@@ -10,27 +10,27 @@ export default function CommunityServiceSection() {
 
   const serviceImages = [
     {
-      url: 'https://readdy.ai/api/search-image?query=volunteers%20distributing%20food%20bags%20to%20elderly%20people%20at%20food%20bank%20in%20Brampton%20Canada%2C%20happy%20seniors%20receiving%20groceries%2C%20community%20service%2C%20warm%20atmosphere%2C%20people%20smiling%20with%20gratitude%2C%20bags%20of%20fresh%20produce%20and%20food%20items%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=foodbank1&orientation=landscape',
+      url: 'https://images.pexels.com/photos/36746294/pexels-photo-36746294.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Serving Our Seniors with Love'
     },
     {
-      url: 'https://readdy.ai/api/search-image?query=diverse%20group%20of%20volunteers%20packing%20food%20boxes%20at%20community%20food%20bank%2C%20young%20people%20helping%20families%2C%20bags%20of%20groceries%2C%20fresh%20vegetables%20and%20canned%20goods%2C%20joyful%20service%20atmosphere%2C%20Brampton%20community%20center%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=foodbank2&orientation=landscape',
+      url: 'https://images.pexels.com/photos/6994982/pexels-photo-6994982.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Youth Serving the Community'
     },
     {
-      url: 'https://readdy.ai/api/search-image?query=elderly%20woman%20crying%20tears%20of%20joy%20holding%20bags%20of%20food%20from%20food%20bank%2C%20emotional%20moment%2C%20gratitude%20and%20blessing%2C%20community%20support%2C%20volunteers%20embracing%20senior%2C%20heartwarming%20scene%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=foodbank3&orientation=landscape',
+      url: 'https://images.pexels.com/photos/6054/pexels-photo-6054.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Tears of Joy and Gratitude'
     },
     {
-      url: 'https://readdy.ai/api/search-image?query=low%20income%20families%20receiving%20food%20assistance%20at%20church%20food%20bank%2C%20parents%20with%20children%20getting%20grocery%20bags%2C%20volunteers%20helping%20with%20compassion%2C%20community%20outreach%2C%20diverse%20families%20being%20served%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=foodbank4&orientation=landscape',
+      url: 'https://images.pexels.com/photos/6590932/pexels-photo-6590932.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Supporting Families in Need'
     },
     {
-      url: 'https://readdy.ai/api/search-image?query=food%20bank%20volunteers%20organizing%20fresh%20produce%20vegetables%20fruits%20and%20groceries%20on%20tables%2C%20abundance%20of%20food%20donations%2C%20community%20service%20preparation%2C%20organized%20food%20distribution%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=foodbank5&orientation=landscape',
+      url: 'https://images.pexels.com/photos/7156172/pexels-photo-7156172.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Preparing Abundant Blessings'
     },
     {
-      url: 'https://readdy.ai/api/search-image?query=happy%20elderly%20people%20carrying%20bags%20of%20groceries%20from%20food%20bank%2C%20smiling%20seniors%20with%20food%20assistance%2C%20community%20support%2C%20volunteers%20waving%20goodbye%2C%20blessing%20and%20gratitude%2C%20ultra%20high%20definition%208K%20photography&width=800&height=600&seq=foodbank6&orientation=landscape',
+      url: 'https://images.pexels.com/photos/7983589/pexels-photo-7983589.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Blessed to Be a Blessing'
     }
   ];
@@ -48,7 +48,7 @@ export default function CommunityServiceSection() {
         >
           <p className="text-accent-fire font-bold text-lg mb-2">FEEDING BODY & SOUL</p>
           <h2 className="font-display font-black text-4xl sm:text-5xl text-primary-900 mb-6">
-            Community Food Bank Ministry
+            Bread of Life Food Bank
           </h2>
           <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-4">
             Every week, we open our doors to serve hundreds of people in Brampton and surrounding areas. 

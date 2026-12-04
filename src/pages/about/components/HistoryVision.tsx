@@ -29,7 +29,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://readdy.ai/api/search-image?query=spiritual%20journey%20timeline%2C%20church%20history%20and%20growth%2C%20community%20building%20over%20years%2C%20ministry%20expansion%2C%20people%20serving%20together%2C%20ultra%20high%20definition%20photography&width=800&height=600&seq=history1&orientation=landscape"
+                src="https://images.pexels.com/photos/34770978/pexels-photo-34770978.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Our History"
                 className="w-full h-full object-cover object-top"
               />
@@ -106,7 +106,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://readdy.ai/api/search-image?query=missionaries%20spreading%20gospel%2C%20evangelism%20outreach%2C%20people%20sharing%20faith%2C%20community%20service%20and%20love%2C%20helping%20others%20in%20Jesus%20name%2C%20ultra%20high%20definition%20photography&width=800&height=600&seq=mission1&orientation=landscape"
+                src="https://images.pexels.com/photos/8815071/pexels-photo-8815071.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Our Mission"
                 className="w-full h-full object-cover object-top"
               />
@@ -123,7 +123,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://readdy.ai/api/search-image?query=vision%20of%20future%20ministry%20growth%2C%20global%20impact%2C%20nations%20united%20in%20Christ%2C%20hope%20and%20transformation%2C%20spiritual%20awakening%20worldwide%2C%20ultra%20high%20definition%20photography&width=800&height=600&seq=vision1&orientation=landscape"
+                src="https://images.pexels.com/photos/8815044/pexels-photo-8815044.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Our Vision"
                 className="w-full h-full object-cover object-top"
               />
@@ -213,7 +213,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://readdy.ai/api/search-image?query=community%20impact%20and%20service%2C%20feeding%20the%20hungry%2C%20helping%20orphans%2C%20water%20wells%2C%20clothing%20drive%2C%20people%20serving%20with%20love%20and%20compassion%2C%20ultra%20high%20definition%20photography&width=800&height=600&seq=impact1&orientation=landscape"
+                src="https://images.pexels.com/photos/14831799/pexels-photo-14831799.jpeg?auto=compress&cs=tinysrgb&w=1600"
                 alt="Our Impact"
                 className="w-full h-full object-cover object-top"
               />

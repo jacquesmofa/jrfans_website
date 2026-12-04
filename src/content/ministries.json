@@ -1,0 +1,119 @@
+{
+  "_help": "Ministries page (/ministries). Each ministry: name, area, text, points, image (full address) and imageAlt.",
+  "kicker": "Ministries",
+  "title": "Faith that serves every generation.",
+  "intro": "Eight ministries, one family. Each is our way of loving God and loving our neighbours in Brampton.",
+  "cta": {
+    "heading": "Find your place to serve",
+    "text": "Every ministry needs willing hands. Tell us where your heart is and we will connect you.",
+    "label": "Volunteer with us",
+    "to": "/giving/volunteer"
+  },
+  "items": [
+    {
+      "slug": "bread-of-life-food-bank",
+      "name": "Bread of Life Food Bank",
+      "area": "Food",
+      "text": "Our weekly food bank: fresh groceries, produce and essentials for families across Brampton, given with dignity and open to all.",
+      "points": [
+        "Weekly grocery distribution",
+        "Fresh produce and staples",
+        "Referrals for families who need more help"
+      ],
+      "image": "https://images.pexels.com/photos/6994963/pexels-photo-6994963.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "Volunteers sorting donated food and essentials",
+      "link": "/#food-bank"
+    },
+    {
+      "slug": "revival-generation",
+      "name": "Revival Generation",
+      "area": "Youth",
+      "text": "Youth fellowship, mentorship and leadership for young people growing in faith and finding their purpose.",
+      "points": [
+        "Youth worship nights and Bible study",
+        "Mentors who walk alongside young people",
+        "Leadership and service opportunities"
+      ],
+      "image": "https://images.pexels.com/photos/34770978/pexels-photo-34770978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "Young people worshipping with hands raised"
+    },
+    {
+      "slug": "esthers-circle",
+      "name": "Esther's Circle",
+      "area": "Women",
+      "text": "A sisterhood of prayer, encouragement and empowerment for women at every stage of life.",
+      "points": [
+        "Women's prayer and fellowship gatherings",
+        "Confidence, career and family workshops",
+        "Support through life's hard seasons"
+      ],
+      "image": "https://images.pexels.com/photos/8815071/pexels-photo-8815071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "A woman pastor leading a service"
+    },
+    {
+      "slug": "golden-years-fellowship",
+      "name": "Golden Years Fellowship",
+      "area": "Seniors",
+      "text": "Visits, prayer and company for our elders, so no senior in our community walks alone.",
+      "points": [
+        "Home and hospital visits",
+        "Seniors' fellowship and lunches",
+        "Rides to church where possible"
+      ],
+      "image": "https://images.pexels.com/photos/12085753/pexels-photo-12085753.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "Three senior women walking together beside a colourful mural"
+    },
+    {
+      "slug": "peace-within",
+      "name": "Peace Within",
+      "area": "Mental health",
+      "text": "Pastoral care and wellness conversations for anyone carrying stress, grief or anxiety, with referrals to professional help when needed.",
+      "points": [
+        "One-to-one pastoral care",
+        "Grief and wellness circles",
+        "Referrals to counsellors and crisis lines"
+      ],
+      "image": "https://images.pexels.com/photos/8814998/pexels-photo-8814998.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "A pastor speaking with a small, attentive group"
+    },
+    {
+      "slug": "all-nations-praise-night",
+      "name": "All Nations Praise Night",
+      "area": "Culture",
+      "text": "Worship, music and food from every nation in our congregation, celebrating the many cultures God has brought together in Brampton.",
+      "points": [
+        "Songs and worship in many languages",
+        "Food and fellowship from many cultures",
+        "Open to the whole community"
+      ],
+      "image": "https://images.pexels.com/photos/8815044/pexels-photo-8815044.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "A diverse congregation clapping during a joyful service"
+    },
+    {
+      "slug": "good-samaritan-outreach",
+      "name": "Good Samaritan Outreach",
+      "area": "Outreach",
+      "text": "Clothing, winter coats and essentials for neighbours in need, and a helping hand wherever we are called.",
+      "points": [
+        "Winter coat and clothing drives",
+        "Holiday gift giveaways",
+        "Neighbourhood care and visits"
+      ],
+      "image": "https://images.pexels.com/photos/14831681/pexels-photo-14831681.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "Volunteers sharing gifts and warm clothing outdoors in winter"
+    },
+    {
+      "slug": "kingdom-builders",
+      "name": "Kingdom Builders",
+      "area": "Entrepreneurship",
+      "text": "Faith-based small business and job skills: helping members build livelihoods that bless their families and community.",
+      "points": [
+        "Small business and money skills",
+        "Job search and interview coaching",
+        "Mentors from our business community"
+      ],
+      "image": "https://images.pexels.com/photos/8761551/pexels-photo-8761551.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageAlt": "Women presenting at a professional workshop"
+    }
+  ]
+}
