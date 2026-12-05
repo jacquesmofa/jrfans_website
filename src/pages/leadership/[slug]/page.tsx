@@ -142,7 +142,7 @@ export default function LeadershipProfilePage() {
     'pastor-bill-jay': {
       name: 'Pastor Bill Jay The Psalmist',
       role: 'Worship Leader & Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20worship%20leader%20and%20psalmist%2C%20passionate%20expression%2C%20musical%20ministry%2C%20church%20worship%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader5&orientation=portrait',
+      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20Black%20worship%20leader%20and%20psalmist%2C%20passionate%20expression%2C%20musical%20ministry%2C%20church%20worship%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader5&orientation=portrait',
       bio: 'Pastor Bill Jay is an anointed worship leader and psalmist who leads the congregation into powerful encounters with God through worship and praise.',
       fullStory: [
         'Pastor Bill Jay, affectionately known as "The Psalmist," has a unique anointing to usher people into the presence of God through worship. His musical gift was evident from childhood, but it was his encounter with Jesus that transformed his talent into a powerful ministry tool.',

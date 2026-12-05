@@ -65,7 +65,7 @@ export default function ItemsDonationPage() {
     {
       title: 'Event Canopies',
       description: 'Large outdoor canopies for crusades, community events, and food bank distribution in all weather.',
-      image: 'https://readdy.ai/api/search-image?query=large%20white%20event%20canopy%20tent%20outdoor%20church%20gathering%20community%20service%20shelter%20people%20gathering%20under%20tent&width=800&height=600&seq=canopy001&orientation=landscape',
+      image: 'https://readdy.ai/api/search-image?query=large%20white%20event%20canopy%20tent%20outdoor%20church%20gathering%20community%20service%20shelter%20Black%20church%20members%20gathering%20under%20tent&width=800&height=600&seq=canopy001&orientation=landscape',
       icon: 'ri-tent-fill',
     },
   ];
@@ -84,7 +84,7 @@ export default function ItemsDonationPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=church%20volunteers%20organizing%20donated%20items%20community%20service%20warehouse%20people%20sorting%20donations%20helping%20hands%20ministry%20equipment&width=1920&height=1080&seq=itemshero001&orientation=landscape"
+            src="https://readdy.ai/api/search-image?query=Black%20church%20volunteers%20organizing%20donated%20items%20community%20service%20warehouse%20people%20sorting%20donations%20helping%20hands%20ministry%20equipment&width=1920&height=1080&seq=itemshero001&orientation=landscape"
             alt="Items Donation"
             className="w-full h-full object-cover object-top"
           />
