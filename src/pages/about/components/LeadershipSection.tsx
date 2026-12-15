@@ -12,6 +12,8 @@ export default function LeadershipSection() {
       bio: 'Rev. Irine Ashu is a woman of God with a burning passion for souls and revival. Called by God at a young age, she has dedicated her life to spreading the gospel across nations. With over 20 years of ministry experience, Rev. Irine has witnessed countless miracles, healings, and salvations. Her powerful preaching and prophetic ministry have touched thousands of lives across Africa and beyond. She holds a PhD in Theology and is known for her deep understanding of Scripture and her unwavering faith in the finished work of Christ.',
     },
     {
+      // Hidden until the church confirms this person (board and pastors not fixed yet, Dec 2026).
+      hidden: true,
       name: 'Pastor Jane Smith',
       title: 'Co-Pastor & Worship Leader',
       image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
@@ -37,7 +39,7 @@ export default function LeadershipSection() {
         </motion.div>
 
         <div className="space-y-16">
-          {leaders.map((leader, index) => (
+          {leaders.filter((l) => !l.hidden).map((leader, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}

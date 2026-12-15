@@ -5,8 +5,8 @@ export default function MediaHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://images.pexels.com/photos/34328510/pexels-photo-34328510.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6590932/pexels-photo-6590932.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/8412360/pexels-photo-8412360.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/7520351/pexels-photo-7520351.jpeg?auto=compress&cs=tinysrgb&w=1600',
     'https://images.pexels.com/photos/18290579/pexels-photo-18290579.jpeg?auto=compress&cs=tinysrgb&w=1600',
     'https://images.pexels.com/photos/15382606/pexels-photo-15382606.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];

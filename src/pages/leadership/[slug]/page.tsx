@@ -296,7 +296,10 @@ export default function LeadershipProfilePage() {
     }
   };
 
-  const profile = leadershipProfiles[slug || ''];
+  // Only the lead pastor is shown until the board, pastors and elders are confirmed (Dec 2026).
+  // The other profiles stay in this file so they can be switched back on: add their slug here.
+  const VISIBLE = ['rev-dr-irine-ashu'];
+  const profile = VISIBLE.includes(slug || '') ? leadershipProfiles[slug || ''] : undefined;
 
   if (!profile) {
     return (

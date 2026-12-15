@@ -99,7 +99,7 @@ export default function ImpactStories() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
               <div className="relative aspect-[4/3] lg:aspect-auto">
                 <img
-                  src="https://images.pexels.com/photos/6994855/pexels-photo-6994855.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                  src="https://images.pexels.com/photos/6646953/pexels-photo-6646953.jpeg?auto=compress&cs=tinysrgb&w=1600"
                   alt="Volunteer with Us"
                   className="w-full h-full object-cover object-top"
                 />

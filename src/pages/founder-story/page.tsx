@@ -57,7 +57,7 @@ export default function FounderStoryPage() {
               <div className="flex flex-col md:flex-row gap-8 items-center mb-8">
                 <div className="w-64 h-64 rounded-full overflow-hidden shadow-xl flex-shrink-0">
                   <img
-                    src="https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20pastor%20and%20ministry%20leader%2C%20warm%20smile%2C%20spiritual%20authority%2C%20compassionate%20expression%2C%20church%20background%2C%20dignified%20and%20inspiring%2C%20ultra%20high%20definition%20photography&width=600&height=600&seq=founderprofile&orientation=squarish"
+                    src="https://i.imgur.com/rpnEKiQ.png"
                     alt="Rev. Irine Ashu, PhD"
                     className="w-full h-full object-cover"
                   />

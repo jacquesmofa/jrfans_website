@@ -11,6 +11,8 @@ import CoreValues from './components/CoreValues';
 import LeadershipSection from './components/LeadershipSection';
 import MinistryImpact from './components/MinistryImpact';
 
+const SHOW_BOARD = false;
+
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
@@ -19,7 +21,8 @@ export default function AboutPage() {
       <HistoryVision />
       <FounderSection />
       <CommunityServiceSection />
-      <GovernanceSection />
+      {/* Board of directors: hidden until the board, pastors and elders are confirmed (Dec 2026). The list is kept in GovernanceSection.tsx. */}
+      {SHOW_BOARD && <GovernanceSection />}
       <BeliefsSection />
       <CoreValues />
       <LeadershipSection />

@@ -12,7 +12,7 @@ export default function UpcomingEvents() {
       time: '5:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON L6T 2J6',
       description: 'Greetings family of Fresh Breath JRFANS COMMUNITY. Our Christmas Party has been scheduled for the 20th of December 2025. At 5 p.m please use this flyer to invite your family and friends to join in this golden event. God bless you as you do so in Jesus name.',
-      image: 'https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/c9db3b1f45f37d2aba3c85c55374331f.jpeg',
+      image: '/media/community/christmas-gifts-tree.webp',
       featured: true,
     },
     {
@@ -21,7 +21,7 @@ export default function UpcomingEvents() {
       time: '9:00 AM - 4:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'A special gathering for women to be empowered, encouraged, and equipped. Topics include faith, family, purpose, and spiritual warfare.',
-      image: 'https://images.pexels.com/photos/8814957/pexels-photo-8814957.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/community/women-in-african-attire.webp',
       featured: false,
     },
     {
@@ -30,7 +30,7 @@ export default function UpcomingEvents() {
       time: '5:00 PM - 10:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'An electrifying night of worship, powerful teaching, and fun activities for young people. Special guest speakers and live performances.',
-      image: 'https://images.pexels.com/photos/8814998/pexels-photo-8814998.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/community/youth-group.webp',
       featured: false,
     },
     {
@@ -57,7 +57,7 @@ export default function UpcomingEvents() {
       time: '10:00 AM - 6:00 PM',
       location: 'Brampton Community Park, ON',
       description: 'A day of fun, games, food, and fellowship for the whole family. Strengthen family bonds and create lasting memories together.',
-      image: 'https://images.pexels.com/photos/8033798/pexels-photo-8033798.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: 'https://images.pexels.com/photos/7951660/pexels-photo-7951660.jpeg?auto=compress&cs=tinysrgb&w=1600',
       featured: false,
     },
   ];

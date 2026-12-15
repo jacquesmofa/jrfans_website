@@ -6,9 +6,9 @@ export default function EventsHero() {
 
   const slides = [
     'https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/7156172/pexels-photo-7156172.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/community/community-celebration.webp',
     'https://images.pexels.com/photos/18491815/pexels-photo-18491815.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/8814950/pexels-photo-8814950.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    'https://images.pexels.com/photos/5632281/pexels-photo-5632281.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

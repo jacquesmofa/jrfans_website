@@ -6,9 +6,9 @@ export default function AboutHero() {
 
   const slides = [
     'https://images.pexels.com/photos/7520074/pexels-photo-7520074.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6994963/pexels-photo-6994963.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/community/women-in-african-attire.webp',
     'https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/13899687/pexels-photo-13899687.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    'https://images.pexels.com/photos/7951660/pexels-photo-7951660.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {

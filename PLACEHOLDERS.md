@@ -16,3 +16,10 @@
 - 72 AI placeholder pictures replaced with free Pexels photos (North American churches, volunteers, winter outreach). The Church Life gallery album is illustrative stock until real photos arrive (said in its description).
 - ❓ Still AI pictures: the 8 leadership portraits (About page and /leadership pages) and the Founder Story portrait show AI-made faces for real, named people. Send real photos of each leader; until then they should not be replaced with stock faces.
 - ❓ Still AI pictures: 12 equipment pictures on the Give and Items Donation pages (bus, cameras, chairs, drone...). Low priority.
+
+## Photos and leadership (15 Dec 2026)
+- Consultant's request: no more photos dominated by white people; the church's own people first. 32 stock photos replaced.
+- Real community photos (copied from the CAWAP repo, same leadership, Rev. Irine Ashu) are in `public/media/community/`: distribution day, food bank volunteers, packing food bags, fresh eggs, community celebration, Christmas gift bags and tree, Christmas blessing, Father's Day, youth group, women in African attire.
+- Remaining stock photos are licence-free Pexels pictures of Black worshippers, pastors, families, seniors and volunteers, plus a few without people (crosses, Bibles, sunsets). Replace them with the church's own Sunday photos as they arrive (e.g. Christmas Day 2026).
+- Board, pastors and elders are not fixed yet: only Rev. Irine Ashu is shown. The other profiles are kept in the code but hidden (GovernanceSection.tsx, `SHOW_BOARD = false` in pages/about/page.tsx; `VISIBLE` list in pages/leadership/[slug]/page.tsx; their share-page texts are saved in docs/hidden-leaders-seo.json). "Pastor Jane Smith" in LeadershipSection is hidden (name not confirmed).
+- Still AI pictures: the equipment items on the Giving pages (cameras, chairs, bus, etc.; no people).

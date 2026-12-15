@@ -45,21 +45,21 @@ export default function CommunityImpact() {
       title: 'Community Meals',
       description: 'Hot, nutritious meals served to homeless individuals and families. No one should go hungry in our community.',
       icon: 'ri-bowl-fill',
-      image: 'https://images.pexels.com/photos/7156160/pexels-photo-7156160.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/community/packing-food-bags.webp',
       schedule: 'Sundays after service'
     },
     {
       title: 'Clothing & Essentials Drive',
       description: 'Providing winter coats, blankets, hygiene products, and essential items to those facing hardship.',
       icon: 'ri-shirt-fill',
-      image: 'https://images.pexels.com/photos/14831725/pexels-photo-14831725.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/community/christmas-gift-bags.webp',
       schedule: 'Monthly distributions'
     },
     {
       title: 'Senior Care Program',
       description: 'Supporting elderly members of our community with meals, companionship, and assistance with daily needs.',
       icon: 'ri-user-heart-fill',
-      image: 'https://images.pexels.com/photos/12085753/pexels-photo-12085753.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: 'https://images.pexels.com/photos/19775974/pexels-photo-19775974.jpeg?auto=compress&cs=tinysrgb&w=1600',
       schedule: 'Ongoing support'
     }
   ];

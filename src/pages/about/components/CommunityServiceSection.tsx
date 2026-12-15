@@ -10,27 +10,27 @@ export default function CommunityServiceSection() {
 
   const serviceImages = [
     {
-      url: 'https://images.pexels.com/photos/36746294/pexels-photo-36746294.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: 'https://images.pexels.com/photos/7551665/pexels-photo-7551665.jpeg?auto=compress&cs=tinysrgb&w=1600',
       caption: 'Serving Our Seniors with Love'
     },
     {
-      url: 'https://images.pexels.com/photos/6994982/pexels-photo-6994982.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: '/media/community/youth-group.webp',
       caption: 'Youth Serving the Community'
     },
     {
-      url: 'https://images.pexels.com/photos/6054/pexels-photo-6054.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: '/media/community/christmas-blessing.webp',
       caption: 'Tears of Joy and Gratitude'
     },
     {
-      url: 'https://images.pexels.com/photos/6590932/pexels-photo-6590932.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: '/media/community/distribution-day.webp',
       caption: 'Supporting Families in Need'
     },
     {
-      url: 'https://images.pexels.com/photos/7156172/pexels-photo-7156172.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: '/media/community/packing-food-bags.webp',
       caption: 'Preparing Abundant Blessings'
     },
     {
-      url: 'https://images.pexels.com/photos/7983589/pexels-photo-7983589.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: '/media/community/food-bank-volunteers.webp',
       caption: 'Blessed to Be a Blessing'
     }
   ];

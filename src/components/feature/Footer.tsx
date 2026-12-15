@@ -5,11 +5,11 @@ export default function Footer() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const backgroundImages = [
-    'https://images.pexels.com/photos/6994869/pexels-photo-6994869.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6590928/pexels-photo-6590928.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/14831741/pexels-photo-14831741.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/community/distribution-day.webp',
+    '/media/community/fresh-eggs.webp',
+    '/media/community/packing-food-bags.webp',
     'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/7983589/pexels-photo-7983589.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/community/youth-group.webp',
   ];
 
   useEffect(() => {

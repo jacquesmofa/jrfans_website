@@ -84,7 +84,7 @@ export default function ItemsDonationPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=Black%20church%20volunteers%20organizing%20donated%20items%20community%20service%20warehouse%20people%20sorting%20donations%20helping%20hands%20ministry%20equipment&width=1920&height=1080&seq=itemshero001&orientation=landscape"
+            src="/media/community/packing-food-bags.webp"
             alt="Items Donation"
             className="w-full h-full object-cover object-top"
           />

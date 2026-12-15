@@ -6,9 +6,9 @@ export default function ContactHero() {
 
   const slides = [
     'https://images.pexels.com/photos/14530767/pexels-photo-14530767.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6994855/pexels-photo-6994855.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'https://images.pexels.com/photos/6647122/pexels-photo-6647122.jpeg?auto=compress&cs=tinysrgb&w=1600',
     'https://images.pexels.com/photos/18290579/pexels-photo-18290579.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/39008709/pexels-photo-39008709.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    'https://images.pexels.com/photos/6860844/pexels-photo-6860844.jpeg?auto=compress&cs=tinysrgb&w=1600'
   ];
 
   useEffect(() => {
