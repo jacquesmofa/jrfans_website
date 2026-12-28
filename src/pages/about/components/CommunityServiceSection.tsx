@@ -99,9 +99,6 @@ export default function CommunityServiceSection() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
               </div>
-              <div className="absolute bottom-0 left-0 right-0 p-6">
-                <p className="text-white font-bold text-lg">{image.caption}</p>
-              </div>
             </motion.div>
           ))}
         </div>
