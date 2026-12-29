@@ -24,7 +24,7 @@ export default function FeaturedSermon() {
         id: 'latest-video',
         title: 'The Power of Faith in Action',
         description: 'Discover how faith transforms lives and moves mountains. In this powerful message, we explore the biblical principles of faith, salvation, and the finished work of Christ on the cross. Learn how to activate your faith and experience breakthrough in every area of your life through the power of God\'s Word and the Holy Spirit.',
-        thumbnail: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+        thumbnail: 'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1200',
         publishedAt: 'December 15, 2024',
         speaker: 'Rev Irine Ashu',
         videoId: 'dQw4w9WgXcQ' // Replace with actual video ID
@@ -34,21 +34,21 @@ export default function FeaturedSermon() {
         {
           id: 'video-2',
           title: 'Healing Through the Cross',
-          thumbnail: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+          thumbnail: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1200',
           publishedAt: 'December 10, 2024',
           videoId: 'video2id'
         },
         {
           id: 'video-3',
           title: 'Revival Fire: Igniting Your Passion',
-          thumbnail: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+          thumbnail: 'https://images.pexels.com/photos/8815064/pexels-photo-8815064.jpeg?auto=compress&cs=tinysrgb&w=1200',
           publishedAt: 'December 8, 2024',
           videoId: 'video3id'
         },
         {
           id: 'video-4',
           title: 'The Authority of the Believer',
-          thumbnail: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+          thumbnail: 'https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1200',
           publishedAt: 'December 3, 2024',
           videoId: 'video4id'
         }

@@ -45,7 +45,7 @@ export default function LiveStreamSection() {
           ) : (
             <>
               <img
-                src="https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg"
+                src="https://images.pexels.com/photos/8815002/pexels-photo-8815002.jpeg?auto=compress&cs=tinysrgb&w=1200"
                 alt="Live Stream"
                 className="w-full h-full object-cover"
               />

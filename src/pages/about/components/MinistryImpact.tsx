@@ -18,7 +18,7 @@ export default function MinistryImpact() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: 'url(https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg)',
+          backgroundImage: 'url(/media/community/distribution-day.webp)',
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary-900/95 to-primary-800/90"></div>

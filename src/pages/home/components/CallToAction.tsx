@@ -10,7 +10,7 @@ export default function CallToAction() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: 'url(https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg)',
+          backgroundImage: 'url(/media/community/community-celebration.webp)',
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary-900/95 via-primary-800/90 to-accent-fire/80"></div>

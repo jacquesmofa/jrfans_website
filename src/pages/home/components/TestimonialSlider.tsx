@@ -10,25 +10,21 @@ export default function TestimonialSlider() {
     {
       name: 'Grace Thompson',
       location: 'Brampton, Ontario',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
       text: 'My life was completely transformed when I attended the revival service. I was healed from a chronic illness that doctors said was incurable. The power of God is real, and JRFAN showed me the love of Jesus in a way I never experienced before. Glory to God!',
     },
     {
       name: 'Emmanuel Johnson',
       location: 'Mississauga, Ontario',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
       text: 'I was lost in sin and addiction, but through the powerful messages at JRFAN, I found salvation and freedom in Christ. The ministry team prayed for me, and I felt the chains break. Today, I am a new creation, serving God with all my heart. Thank you, Jesus!',
     },
     {
       name: 'Sarah Williams',
       location: 'Toronto, Ontario',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
       text: 'The worship at JRFAN is unlike anything I have ever experienced. The presence of God is so strong, and every service brings breakthrough. My family was restored, my finances turned around, and I received the baptism of the Holy Spirit. This ministry is truly anointed!',
     },
     {
       name: 'David Martinez',
       location: 'Brampton, Ontario',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
       text: 'I came to JRFAN broken and hopeless, but God met me there. The teaching on the finished work of Christ opened my eyes to the truth of the gospel. I was baptized, filled with the Spirit, and now I am on fire for God. This ministry changed my eternal destiny!',
     },
   ];
@@ -70,11 +66,12 @@ export default function TestimonialSlider() {
             >
               <div className="flex flex-col md:flex-row items-center gap-8">
                 <div className="w-32 h-32 flex-shrink-0">
-                  <img
-                    src={testimonials[currentIndex].image}
-                    alt={testimonials[currentIndex].name}
-                    className="w-full h-full object-cover rounded-full border-4 border-accent-gold"
-                  />
+                  <div
+                    aria-hidden="true"
+                    className="grid h-full w-full place-items-center rounded-full border-4 border-accent-gold bg-primary-900 font-display text-4xl font-black text-white"
+                  >
+                    {testimonials[currentIndex].name.split(' ').map((part) => part[0]).join('')}
+                  </div>
                 </div>
                 <div className="flex-1 text-center md:text-left">
                   <i className="ri-double-quotes-l text-5xl text-accent-gold/30 mb-4 block"></i>

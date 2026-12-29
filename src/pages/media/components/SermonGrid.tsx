@@ -18,7 +18,7 @@ export default function SermonGrid() {
         topic: 'Faith',
         duration: '45:30',
         views: '2.5K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Discover how faith transforms lives and moves mountains. Learn to activate your faith and experience breakthrough.',
         videoId: 'video1'
       },
@@ -30,7 +30,7 @@ export default function SermonGrid() {
         topic: 'Healing',
         duration: '38:15',
         views: '1.8K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'By His stripes we are healed. Understand the biblical foundation for divine healing and receive your miracle.',
         videoId: 'video2'
       },
@@ -42,7 +42,7 @@ export default function SermonGrid() {
         topic: 'Revival',
         duration: '52:20',
         views: '3.2K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/8815064/pexels-photo-8815064.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Experience a fresh fire of revival in your heart. Learn how to maintain spiritual passion and hunger for God.',
         videoId: 'video3'
       },
@@ -54,7 +54,7 @@ export default function SermonGrid() {
         topic: 'Faith',
         duration: '41:45',
         views: '2.1K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Understand your authority in Christ and learn to exercise dominion over circumstances through faith.',
         videoId: 'video4'
       },
@@ -66,7 +66,7 @@ export default function SermonGrid() {
         topic: 'Worship',
         duration: '35:50',
         views: '1.5K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/8815016/pexels-photo-8815016.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Discover what it means to worship God in spirit and truth. Transform your worship experience.',
         videoId: 'video5'
       },
@@ -78,7 +78,7 @@ export default function SermonGrid() {
         topic: 'Prayer',
         duration: '48:30',
         views: '2.8K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/2774546/pexels-photo-2774546.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Learn the secrets of effective prayer that brings breakthrough, healing, and answered petitions.',
         videoId: 'video6'
       },
@@ -90,7 +90,7 @@ export default function SermonGrid() {
         topic: 'Salvation',
         duration: '42:15',
         views: '3.5K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Understand the full scope of salvation and what it means to be born again through Christ.',
         videoId: 'video7'
       },
@@ -102,7 +102,7 @@ export default function SermonGrid() {
         topic: 'Holy Spirit',
         duration: '39:40',
         views: '1.9K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/8815002/pexels-photo-8815002.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Learn to walk in the Spirit and experience the fullness of the Holy Spirit in your daily life.',
         videoId: 'video8'
       },
@@ -114,7 +114,7 @@ export default function SermonGrid() {
         topic: 'Faith',
         duration: '44:25',
         views: '2.3K',
-        image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+        image: 'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1200',
         description: 'Conquer fear and anxiety through faith in God. Walk in confidence and peace regardless of circumstances.',
         videoId: 'video9'
       },

@@ -16,7 +16,7 @@ export default function LeadershipSection() {
       hidden: true,
       name: 'Pastor Jane Smith',
       title: 'Co-Pastor & Worship Leader',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+      image: '',
       bio: 'Pastor Jane Doe is a gifted worship leader and teacher with a heart for intercession and spiritual warfare. She leads the worship team with excellence and has a unique anointing to usher people into the presence of God. Her ministry focuses on women empowerment, prayer, and discipleship. Together with Pastor John, she has built a strong foundation for JRFAN, emphasizing the importance of family, holiness, and passionate worship. Her teachings on faith and the love of God have transformed many lives.',
     },
   ];

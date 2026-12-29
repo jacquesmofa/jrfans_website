@@ -8,37 +8,37 @@ export default function OutreachGallery() {
     {
       title: 'Street Evangelism',
       location: 'Downtown Brampton',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+      image: '/media/community/distribution-day.webp',
       description: 'Sharing the gospel and distributing food to the homeless and needy in downtown Brampton.',
     },
     {
       title: 'Prison Ministry',
       location: 'Toronto South Detention Centre',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+      image: 'https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1200',
       description: 'Bringing hope and salvation to inmates through worship, preaching, and counseling.',
     },
     {
       title: 'Hospital Visitation',
       location: 'Brampton Civic Hospital',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0011-1024x768.jpg',
+      image: 'https://images.pexels.com/photos/2774546/pexels-photo-2774546.jpeg?auto=compress&cs=tinysrgb&w=1200',
       description: 'Praying for the sick, encouraging patients, and sharing God\'s love with hospital staff.',
     },
     {
       title: 'School Outreach',
       location: 'Local Brampton Schools',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0012-1024x768.jpg',
+      image: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1200',
       description: 'Teaching students about faith, character, and purpose through interactive sessions.',
     },
     {
       title: 'Community Outreach',
       location: 'Brampton & Mississauga',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0013-1024x768.jpg',
+      image: '/media/community/food-bank-volunteers.webp',
       description: 'Taking the gospel to local communities with care packages, food distribution, and preaching.',
     },
     {
       title: 'Community Clean-Up',
       location: 'Brampton Neighborhoods',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0014-1024x768.jpg',
+      image: '/media/community/packing-food-bags.webp',
       description: 'Serving the community by cleaning streets and public spaces while sharing God\'s love.',
     },
   ];

@@ -16,19 +16,19 @@ export default function ImpactStories() {
     {
       title: 'Church Building Completed',
       description: 'Thanks to your generous giving, we completed the construction of our new sanctuary, providing a beautiful space for worship and community gatherings.',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+      image: 'https://images.pexels.com/photos/8815016/pexels-photo-8815016.jpeg?auto=compress&cs=tinysrgb&w=1200',
       impact: '500+ people can now worship comfortably',
     },
     {
       title: 'Orphanage Established',
       description: 'Your donations helped us establish an orphanage that now provides shelter, food, education, and love to 50 orphaned children in Buea.',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0010-1024x768.jpg',
+      image: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1200',
       impact: '50 children given hope and a future',
     },
     {
       title: 'Medical Outreach Success',
       description: 'Through your partnership, we conducted free medical camps in rural villages, providing healthcare to hundreds of people who had no access to medical services.',
-      image: 'https://jesusrevivalforallnations.com/wp-content/uploads/2024/12/IMG-20241216-WA0009-1024x768.jpg',
+      image: 'https://images.pexels.com/photos/7156155/pexels-photo-7156155.jpeg?auto=compress&cs=tinysrgb&w=1200',
       impact: '1,000+ people received free medical care',
     },
   ];
