@@ -8,7 +8,7 @@ export default function SocialFeed() {
     {
       platform: 'facebook',
       icon: 'ri-facebook-fill',
-      image: 'https://images.pexels.com/photos/8815016/pexels-photo-8815016.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-8815016.webp',
       caption: 'Powerful worship service last Sunday! The presence of God was overwhelming. #Revival #JRFAN',
       likes: 234,
       comments: 45,
@@ -16,7 +16,7 @@ export default function SocialFeed() {
     {
       platform: 'instagram',
       icon: 'ri-instagram-fill',
-      image: 'https://images.pexels.com/photos/8815064/pexels-photo-8815064.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-8815064.webp',
       caption: 'Souls saved, lives transformed! Another amazing crusade night. Glory to God! 🔥',
       likes: 567,
       comments: 89,
@@ -24,7 +24,7 @@ export default function SocialFeed() {
     {
       platform: 'youtube',
       icon: 'ri-youtube-fill',
-      image: 'https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-8275630.webp',
       caption: 'New sermon series: "Walking in Victory" - Watch now on our YouTube channel!',
       likes: 892,
       comments: 156,
@@ -32,7 +32,7 @@ export default function SocialFeed() {
     {
       platform: 'tiktok',
       icon: 'ri-tiktok-fill',
-      image: 'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-18093715.webp',
       caption: 'Short powerful message: Faith moves mountains! 🙏 #ChristianTikTok #Faith',
       likes: 1234,
       comments: 234,

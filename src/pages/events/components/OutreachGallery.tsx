@@ -14,19 +14,19 @@ export default function OutreachGallery() {
     {
       title: 'Prison Ministry',
       location: 'Toronto South Detention Centre',
-      image: 'https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-8275630.webp',
       description: 'Bringing hope and salvation to inmates through worship, preaching, and counseling.',
     },
     {
       title: 'Hospital Visitation',
       location: 'Brampton Civic Hospital',
-      image: 'https://images.pexels.com/photos/2774546/pexels-photo-2774546.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-2774546.webp',
       description: 'Praying for the sick, encouraging patients, and sharing God\'s love with hospital staff.',
     },
     {
       title: 'School Outreach',
       location: 'Local Brampton Schools',
-      image: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      image: '/media/photos/stock-17518975.webp',
       description: 'Teaching students about faith, character, and purpose through interactive sessions.',
     },
     {

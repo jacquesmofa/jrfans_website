@@ -5,10 +5,10 @@ export default function ContactHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://images.pexels.com/photos/14530767/pexels-photo-14530767.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6647122/pexels-photo-6647122.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/18290579/pexels-photo-18290579.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/6860844/pexels-photo-6860844.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/media/photos/stock-14530767.webp',
+    '/media/photos/stock-6647122.webp',
+    '/media/photos/stock-18290579.webp',
+    '/media/photos/stock-6860844.webp'
   ];
 
   useEffect(() => {

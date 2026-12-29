@@ -8,7 +8,7 @@ export default function Footer() {
     '/media/community/distribution-day.webp',
     '/media/community/fresh-eggs.webp',
     '/media/community/packing-food-bags.webp',
-    'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/photos/stock-17518975.webp',
     '/media/community/youth-group.webp',
   ];
 
@@ -73,7 +73,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="inline-block mb-4">
               <img
-                src="https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/8f7258f06892c63084060380978ec353.png"
+                src="/media/photos/8f7258f06892c63084060380978ec353.webp"
                 alt="JRFAN Logo"
                 className="h-16 w-auto"
               />

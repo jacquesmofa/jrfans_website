@@ -11,7 +11,7 @@ export default function UpcomingCrusade() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: 'url(https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/c9db3b1f45f37d2aba3c85c55374331f.jpeg)',
+          backgroundImage: 'url(/media/photos/c9db3b1f45f37d2aba3c85c55374331f.webp)',
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary-900/95 to-primary-800/90"></div>

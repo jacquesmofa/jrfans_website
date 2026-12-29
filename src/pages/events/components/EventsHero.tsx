@@ -5,10 +5,10 @@ export default function EventsHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/photos/stock-14166158.webp',
     '/media/community/community-celebration.webp',
-    'https://images.pexels.com/photos/18491815/pexels-photo-18491815.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/5632281/pexels-photo-5632281.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/media/photos/stock-18491815.webp',
+    '/media/photos/stock-5632281.webp'
   ];
 
   useEffect(() => {

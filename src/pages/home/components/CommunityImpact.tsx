@@ -38,7 +38,7 @@ export default function CommunityImpact() {
       title: 'Weekly Food Bank',
       description: 'Every Wednesday & Friday, we distribute fresh groceries, produce, and essential supplies to families in need across Brampton.',
       icon: 'ri-restaurant-fill',
-      image: 'https://res.cloudinary.com/hxhakwbe/image/upload/f_auto,q_auto,c_fill,g_auto,w_800,h_600/v1794428507/WhatsApp_Image_2026-11-08_at_18.45.56_zx5a03.jpg',
+      image: '/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03-800x600.webp',
       schedule: 'Wed & Fri, 6:00 PM - 8:00 PM'
     },
     {
@@ -59,7 +59,7 @@ export default function CommunityImpact() {
       title: 'Senior Care Program',
       description: 'Supporting elderly members of our community with meals, companionship, and assistance with daily needs.',
       icon: 'ri-user-heart-fill',
-      image: 'https://images.pexels.com/photos/19775974/pexels-photo-19775974.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-19775974.webp',
       schedule: 'Ongoing support'
     }
   ];

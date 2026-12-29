@@ -10,7 +10,7 @@ export default function CommunityServiceSection() {
 
   const serviceImages = [
     {
-      url: 'https://images.pexels.com/photos/7551665/pexels-photo-7551665.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      url: '/media/photos/stock-7551665.webp',
       caption: 'Serving Our Seniors with Love'
     },
     {

@@ -8,7 +8,7 @@ export default function FounderStoryPage() {
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.pexels.com/photos/15382607/pexels-photo-15382607.jpeg?auto=compress&cs=tinysrgb&w=1600"
+            src="/media/photos/stock-15382607.webp"
             alt="Founder Story Hero"
             className="w-full h-full object-cover"
           />
@@ -57,7 +57,7 @@ export default function FounderStoryPage() {
               <div className="flex flex-col md:flex-row gap-8 items-center mb-8">
                 <div className="w-64 h-64 rounded-full overflow-hidden shadow-xl flex-shrink-0">
                   <img
-                    src="https://i.imgur.com/rpnEKiQ.png"
+                    src="/media/photos/rpnekiq.webp"
                     alt="Rev. Irine Ashu, PhD"
                     className="w-full h-full object-cover"
                   />

@@ -11,7 +11,7 @@ export default function LeadershipProfilePage() {
     'rev-dr-irine-ashu': {
       name: 'Rev Dr. Irine Ashu',
       role: 'Lead Pastor',
-      image: 'https://i.imgur.com/9y10E4o.png',
+      image: '/media/photos/9y10e4o.webp',
       bio: 'Rev. Dr. Irine Ashu is the visionary lead pastor of Jesus Revival for All Nations. Called by God at the tender age of 8, she has dedicated her entire life to spreading the gospel and serving communities across nations.',
       fullStory: [
         'Rev. Dr. Irine Ashu\'s journey began in her childhood when she experienced a profound calling from God. At just 8 years old, during a church service, she told her father that Jesus was calling him. Her father\'s gentle response—"my daughter, you can answer Jesus if you want to"—changed her life forever.',
@@ -49,7 +49,7 @@ export default function LeadershipProfilePage() {
     'brittley-mokube': {
       name: 'Brittley Mokube',
       role: 'Executive Director',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20executive%20director%2C%20confident%20business%20attire%2C%20leadership%20presence%2C%20warm%20and%20approachable%2C%20office%20background%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader2&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Brittley Mokube serves as the Executive Director of JRFAN, bringing exceptional organizational leadership and a heart for community transformation.',
       fullStory: [
         'Brittley Mokube is a dynamic leader with a passion for excellence in ministry administration and community service. As Executive Director, she oversees the day-to-day operations of Jesus Revival for All Nations, ensuring that every program and initiative aligns with the church\'s vision and mission.',
@@ -80,7 +80,7 @@ export default function LeadershipProfilePage() {
     'pastor-kevin-eemeka': {
       name: 'Pastor Kevin Eemeka',
       role: 'Board Member & Associate Pastor',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20pastor%2C%20kind%20expression%2C%20pastoral%20attire%2C%20spiritual%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader3&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Pastor Kevin Eemeka is a devoted servant of God with a powerful teaching ministry and a heart for discipleship and spiritual growth.',
       fullStory: [
         'Pastor Kevin Eemeka\'s journey into ministry began with a radical encounter with Jesus Christ that transformed his life completely. From a background of worldly pursuits, he experienced the saving grace of God and immediately felt called to share this life-changing message with others.',
@@ -111,7 +111,7 @@ export default function LeadershipProfilePage() {
     'pastor-collette-tanyi': {
       name: 'Pastor Collette Tanyi',
       role: 'Board Member & Women\'s Ministry Leader',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20pastor%2C%20joyful%20smile%2C%20ministry%20leader%2C%20elegant%20attire%2C%20church%20background%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader4&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Pastor Collette Tanyi is a passionate women\'s ministry leader with a heart for prayer, intercession, and empowering women to fulfill their God-given purpose.',
       fullStory: [
         'Pastor Collette Tanyi\'s ministry is marked by a deep commitment to prayer and intercession. She believes that every breakthrough in ministry begins in the place of prayer, and she has dedicated herself to building a strong prayer foundation at JRFAN.',
@@ -142,7 +142,7 @@ export default function LeadershipProfilePage() {
     'pastor-bill-jay': {
       name: 'Pastor Bill Jay The Psalmist',
       role: 'Worship Leader & Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20Black%20worship%20leader%20and%20psalmist%2C%20passionate%20expression%2C%20musical%20ministry%2C%20church%20worship%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader5&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Pastor Bill Jay is an anointed worship leader and psalmist who leads the congregation into powerful encounters with God through worship and praise.',
       fullStory: [
         'Pastor Bill Jay, affectionately known as "The Psalmist," has a unique anointing to usher people into the presence of God through worship. His musical gift was evident from childhood, but it was his encounter with Jesus that transformed his talent into a powerful ministry tool.',
@@ -173,7 +173,7 @@ export default function LeadershipProfilePage() {
     'nicole-ashu': {
       name: 'Nicole Ashu',
       role: 'Board Member & Youth Ministry Coordinator',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20young%20African%20woman%20leader%2C%20bright%20smile%2C%20modern%20professional%20attire%2C%20confident%20and%20inspiring%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader6&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Nicole Ashu is a passionate young leader dedicated to reaching and discipling the next generation for Christ through innovative youth ministry programs.',
       fullStory: [
         'Nicole Ashu represents the next generation of leadership at JRFAN. Growing up in a ministry family, she witnessed firsthand the power of the gospel to transform lives and communities. This upbringing instilled in her a deep love for God and a passion for ministry.',
@@ -204,7 +204,7 @@ export default function LeadershipProfilePage() {
     'serah-achi': {
       name: 'Serah Achi',
       role: 'Board Member & Community Outreach Director',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20board%20member%2C%20warm%20expression%2C%20professional%20attire%2C%20leadership%20presence%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader7&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Serah Achi is a compassionate leader who oversees JRFAN\'s community outreach initiatives, ensuring that the love of Christ reaches every corner of Brampton.',
       fullStory: [
         'Serah Achi\'s heart for community service was shaped by her own experience of receiving help during a difficult season in her life. When she was struggling financially and emotionally, a local church reached out with practical assistance and spiritual support that changed her trajectory.',
@@ -235,7 +235,7 @@ export default function LeadershipProfilePage() {
     'jude-anoma': {
       name: 'Jude Anoma',
       role: 'Board Member & Financial Steward',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20board%20member%2C%20distinguished%20appearance%2C%20business%20attire%2C%20trustworthy%20expression%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader8&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Jude Anoma brings financial expertise and integrity to JRFAN\'s leadership, ensuring responsible stewardship of resources for maximum kingdom impact.',
       fullStory: [
         'Jude Anoma is a certified accountant and financial professional who felt called by God to use his expertise in service to the church. He believes that faithful stewardship of resources is a form of worship and a critical component of effective ministry.',
@@ -266,7 +266,7 @@ export default function LeadershipProfilePage() {
     'minister-marie': {
       name: 'Minister Marie',
       role: 'Board Member & Children\'s Ministry Director',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20minister%2C%20gentle%20smile%2C%20ministry%20attire%2C%20compassionate%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader9&orientation=portrait',
+      image: '/icon-512.png',
       bio: 'Minister Marie is a dedicated children\'s ministry leader who believes in laying strong spiritual foundations in the hearts of young children.',
       fullStory: [
         'Minister Marie\'s calling to children\'s ministry began when she was a Sunday school teacher and witnessed the incredible capacity children have to understand and respond to God\'s love. She realized that investing in children is investing in the future of the church and society.',

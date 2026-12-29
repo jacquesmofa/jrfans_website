@@ -13,31 +13,31 @@ export default function HeroSection() {
       verse: 'For I was hungry and you gave me something to eat, I was thirsty and you gave me something to drink, I was a stranger and you invited me in. - Matthew 25:35'
     },
     {
-      image: 'https://images.pexels.com/photos/2774546/pexels-photo-2774546.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-2774546.webp',
       alt: 'A congregation in heartfelt prayer',
       type: 'spiritual',
       verse: 'For where two or three gather in my name, there am I with them. - Matthew 18:20'
     },
     {
-      image: 'https://images.pexels.com/photos/7156155/pexels-photo-7156155.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-7156155.webp',
       alt: 'Hands holding donated groceries',
       type: 'service',
       verse: 'In everything I did, I showed you that by this kind of hard work we must help the weak, remembering the words the Lord Jesus himself said: It is more blessed to give than to receive. - Acts 20:35'
     },
     {
-      image: 'https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-17518975.webp',
       alt: 'A cross on a hill at sunset',
       type: 'spiritual',
       verse: 'For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life. - John 3:16'
     },
     {
-      image: 'https://images.pexels.com/photos/14831642/pexels-photo-14831642.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-14831642.webp',
       alt: 'Volunteers sharing food with neighbours',
       type: 'service',
       verse: 'Each of you should use whatever gift you have received to serve others, as faithful stewards of God\'s grace in its various forms. - 1 Peter 4:10'
     },
     {
-      image: 'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-18093715.webp',
       alt: 'A hill under an evening sky',
       type: 'spiritual',
       verse: 'I was glad when they said to me, Let us go to the house of the LORD. - Psalm 122:1'
@@ -49,19 +49,19 @@ export default function HeroSection() {
       verse: 'Share your food with the hungry, and give shelter to the homeless. Give clothes to those who need them, and do not hide from relatives who need your help. - Isaiah 58:7'
     },
     {
-      image: 'https://images.pexels.com/photos/8815016/pexels-photo-8815016.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-8815016.webp',
       alt: 'Members gathered in worship',
       type: 'spiritual',
       verse: 'Again, truly I tell you that if two of you on earth agree about anything they ask for, it will be done for them by my Father in heaven. - Matthew 18:19'
     },
     {
-      image: 'https://images.pexels.com/photos/19775974/pexels-photo-19775974.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-19775974.webp',
       alt: 'A senior woman smiling warmly',
       type: 'service',
       verse: 'Religion that God our Father accepts as pure and faultless is this: to look after orphans and widows in their distress. - James 1:27'
     },
     {
-      image: 'https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-8275630.webp',
       alt: 'An open Bible',
       type: 'spiritual',
       verse: 'Your word is a lamp for my feet, a light on my path. - Psalm 119:105'
@@ -73,7 +73,7 @@ export default function HeroSection() {
       verse: 'If anyone has material possessions and sees a brother or sister in need but has no pity on them, how can the love of God be in that person? - 1 John 3:17'
     },
     {
-      image: 'https://images.pexels.com/photos/8815002/pexels-photo-8815002.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-8815002.webp',
       alt: 'A choir in red robes leads worship',
       type: 'spiritual',
       verse: 'Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit. - Matthew 28:19'
@@ -85,7 +85,7 @@ export default function HeroSection() {
       verse: 'And do not forget to do good and to share with others, for with such sacrifices God is pleased. - Hebrews 13:16'
     },
     {
-      image: 'https://images.pexels.com/photos/8815064/pexels-photo-8815064.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-8815064.webp',
       alt: 'Members clapping and praising together',
       type: 'spiritual',
       verse: 'Shout for joy to the LORD, all the earth. Worship the LORD with gladness; come before him with joyful songs. - Psalm 100:1-2'

@@ -5,10 +5,10 @@ export default function GivingHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://images.pexels.com/photos/8061641/pexels-photo-8061641.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/photos/stock-8061641.webp',
     '/media/community/christmas-gifts-tree.webp',
-    'https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/8815046/pexels-photo-8815046.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/media/photos/stock-18093715.webp',
+    '/media/photos/stock-8815046.webp'
   ];
 
   useEffect(() => {

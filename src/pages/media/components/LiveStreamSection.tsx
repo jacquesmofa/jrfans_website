@@ -45,7 +45,7 @@ export default function LiveStreamSection() {
           ) : (
             <>
               <img
-                src="https://images.pexels.com/photos/8815002/pexels-photo-8815002.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                src="/media/photos/stock-8815002.webp"
                 alt="Live Stream"
                 className="w-full h-full object-cover"
               />

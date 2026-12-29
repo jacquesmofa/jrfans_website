@@ -5,10 +5,10 @@ export default function AboutHero() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    'https://images.pexels.com/photos/7520074/pexels-photo-7520074.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    '/media/photos/stock-7520074.webp',
     '/media/community/women-in-african-attire.webp',
-    'https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1600',
-    'https://images.pexels.com/photos/7951660/pexels-photo-7951660.jpeg?auto=compress&cs=tinysrgb&w=1600'
+    '/media/photos/stock-14166158.webp',
+    '/media/photos/stock-7951660.webp'
   ];
 
   useEffect(() => {

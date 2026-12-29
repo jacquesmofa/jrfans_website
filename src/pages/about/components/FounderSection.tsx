@@ -31,7 +31,7 @@ export default function FounderSection() {
             <div className="relative">
               <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
                 <img
-                  src="https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/d23a6cfdd25c1be48aac363c8f4007e7.png"
+                  src="/media/photos/d23a6cfdd25c1be48aac363c8f4007e7.webp"
                   alt="Rev. Dr. Irine Ashu"
                   className="w-full h-full object-cover object-center"
                 />

@@ -29,7 +29,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.pexels.com/photos/12243456/pexels-photo-12243456.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-12243456.webp"
                 alt="Our History"
                 className="w-full h-full object-cover object-top"
               />
@@ -106,7 +106,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.pexels.com/photos/8815033/pexels-photo-8815033.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-8815033.webp"
                 alt="Our Mission"
                 className="w-full h-full object-cover object-top"
               />
@@ -123,7 +123,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.pexels.com/photos/9577188/pexels-photo-9577188.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-9577188.webp"
                 alt="Our Vision"
                 className="w-full h-full object-cover object-top"
               />
@@ -213,7 +213,7 @@ export default function HistoryVision() {
           >
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.pexels.com/photos/14831799/pexels-photo-14831799.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src="/media/photos/stock-14831799.webp"
                 alt="Our Impact"
                 className="w-full h-full object-cover object-top"
               />

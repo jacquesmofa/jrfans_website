@@ -50,7 +50,7 @@ export default function Navigation() {
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex items-center space-x-3">
             <img
-              src="https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/8f7258f06892c63084060380978ec353.png"
+              src="/media/photos/8f7258f06892c63084060380978ec353.webp"
               alt="JRFAN Logo"
               className="h-14 w-auto"
             />

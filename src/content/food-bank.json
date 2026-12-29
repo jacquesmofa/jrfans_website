@@ -1,12 +1,12 @@
 {
   "_help": "Photos for the Food Bank Ministry section on the home page (Cloudinary links). First one is shown large.",
   "photos": [
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428505/WhatsApp_Image_2026-11-08_at_18.45.59_1_o5ubxm.jpg",
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428501/WhatsApp_Image_2026-11-08_at_18.45.59_ane7je.jpg",
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428488/WhatsApp_Image_2026-11-08_at_18.45.58_fmpcgw.jpg",
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428479/WhatsApp_Image_2026-11-08_at_18.45.56_6_ozgdq6.jpg",
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428475/WhatsApp_Image_2026-11-08_at_18.45.56_1_zbt3iy.jpg",
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428474/WhatsApp_Image_2026-11-08_at_18.45.55_isiqm7.jpg",
-    "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428488/WhatsApp_Image_2026-11-08_at_18.45.57_xa5kmm.jpg"
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-1-o5ubxm.webp",
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-ane7je.webp",
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-58-fmpcgw.webp",
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-6-ozgdq6.webp",
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-1-zbt3iy.webp",
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-55-isiqm7.webp",
+    "/media/photos/whatsapp-image-2026-11-08-at-18-45-57-xa5kmm.webp"
   ]
 }

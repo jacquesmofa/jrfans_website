@@ -9,55 +9,55 @@ export default function GovernanceSection() {
     {
       name: 'Rev Dr. Irine Ashu',
       role: 'Lead Pastor',
-      image: 'https://i.imgur.com/rpnEKiQ.png',
+      image: '/media/photos/rpnekiq.webp',
       slug: 'rev-dr-irine-ashu'
     },
     {
       name: 'Brittley Mokube',
       role: 'Executive Director',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20executive%20director%2C%20confident%20business%20attire%2C%20leadership%20presence%2C%20warm%20and%20approachable%2C%20office%20background%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board2&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-african-executive-042c.webp',
       slug: 'brittley-mokube'
     },
     {
       name: 'Pastor Kevin Eemeka',
       role: 'Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20pastor%2C%20kind%20expression%2C%20pastoral%20attire%2C%20spiritual%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board3&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-african-male-699f.webp',
       slug: 'pastor-kevin-eemeka'
     },
     {
       name: 'Pastor Collette Tanyi',
       role: 'Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20pastor%2C%20joyful%20smile%2C%20ministry%20leader%2C%20elegant%20attire%2C%20church%20background%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board4&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-african-woman-4071.webp',
       slug: 'pastor-collette-tanyi'
     },
     {
       name: 'Pastor Bill Jay The Psalmist',
       role: 'Worship Leader & Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20Black%20worship%20leader%20and%20psalmist%2C%20passionate%20expression%2C%20musical%20ministry%2C%20church%20worship%20setting%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board5&orientation=portrait',
+      image: '/icon-512.png',
       slug: 'pastor-bill-jay'
     },
     {
       name: 'Nicole Ashu',
       role: 'Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20young%20African%20woman%20leader%2C%20bright%20smile%2C%20modern%20professional%20attire%2C%20confident%20and%20inspiring%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board6&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-young-african-f350.webp',
       slug: 'nicole-ashu'
     },
     {
       name: 'Serah Achi',
       role: 'Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20board%20member%2C%20warm%20expression%2C%20professional%20attire%2C%20leadership%20presence%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board7&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-african-woman-9121.webp',
       slug: 'serah-achi'
     },
     {
       name: 'Jude Anoma',
       role: 'Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20board%20member%2C%20distinguished%20appearance%2C%20business%20attire%2C%20trustworthy%20expression%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board8&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-african-male-b2a9.webp',
       slug: 'jude-anoma'
     },
     {
       name: 'Minister Marie',
       role: 'Board Member',
-      image: 'https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20minister%2C%20gentle%20smile%2C%20ministry%20attire%2C%20compassionate%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board9&orientation=portrait',
+      image: '/media/photos/professional-portrait-of-african-woman-482a.webp',
       slug: 'minister-marie'
     }
   ];

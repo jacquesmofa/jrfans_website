@@ -39,7 +39,7 @@ export default function UpcomingEvents() {
       time: '7:00 AM - 12:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'Celebrate the resurrection of Jesus Christ with us. Special sunrise service, worship, communion, and a powerful message on the victory of the cross.',
-      image: 'https://images.pexels.com/photos/27151113/pexels-photo-27151113.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-27151113.webp',
       featured: false,
     },
     {
@@ -48,7 +48,7 @@ export default function UpcomingEvents() {
       time: '9:00 AM - 5:00 PM',
       location: '101 West Dr Unit C2, Brampton, ON',
       description: 'Intensive training for church leaders, ministers, and aspiring leaders. Learn biblical leadership principles, ministry skills, and spiritual growth strategies.',
-      image: 'https://images.pexels.com/photos/15382617/pexels-photo-15382617.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-15382617.webp',
       featured: false,
     },
     {
@@ -57,7 +57,7 @@ export default function UpcomingEvents() {
       time: '10:00 AM - 6:00 PM',
       location: 'Brampton Community Park, ON',
       description: 'A day of fun, games, food, and fellowship for the whole family. Strengthen family bonds and create lasting memories together.',
-      image: 'https://images.pexels.com/photos/7951660/pexels-photo-7951660.jpeg?auto=compress&cs=tinysrgb&w=1600',
+      image: '/media/photos/stock-7951660.webp',
       featured: false,
     },
   ];

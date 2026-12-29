@@ -222,7 +222,7 @@ export default function GivingOptions() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
               <div className="relative aspect-[4/3] lg:aspect-auto">
                 <img
-                  src="https://readdy.ai/api/search-image?query=church%20equipment%20technology%20items%20cameras%20computers%20chairs%20worship%20ministry%20resources%20organized%20display%20professional%20setting&width=800&height=600&seq=items001&orientation=landscape"
+                  src="/media/photos/church-equipment-technology-items-cameras-684a.webp"
                   alt="Donate Items"
                   className="w-full h-full object-cover object-top"
                 />
