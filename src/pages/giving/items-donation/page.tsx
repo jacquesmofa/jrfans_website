@@ -65,7 +65,7 @@ export default function ItemsDonationPage() {
     {
       title: 'Event Canopies',
       description: 'Large outdoor canopies for crusades, community events, and food bank distribution in all weather.',
-      image: 'https://readdy.ai/api/search-image?query=large%20white%20event%20canopy%20tent%20outdoor%20church%20gathering%20community%20service%20shelter%20Black%20church%20members%20gathering%20under%20tent&width=800&height=600&seq=canopy001&orientation=landscape',
+      image: '/media/community/distribution-day.webp',
       icon: 'ri-tent-fill',
     },
   ];
