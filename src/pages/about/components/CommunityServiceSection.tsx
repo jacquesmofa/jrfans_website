@@ -157,34 +157,6 @@ export default function CommunityServiceSection() {
           </div>
         </motion.div>
 
-        {/* Video Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="bg-gradient-to-r from-primary-900 to-primary-700 rounded-3xl p-12 text-white text-center mb-16"
-        >
-          <h3 className="font-display font-bold text-3xl mb-6">
-            Witness the Impact of Community Service
-          </h3>
-          <div className="aspect-video max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl mb-6">
-            <iframe
-              width="100%"
-              height="100%"
-              src="https://www.youtube.com/embed/videoseries?list=PLxxx"
-              title="JRFAN Community Service"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-              className="w-full h-full"
-            ></iframe>
-          </div>
-          <p className="text-lg opacity-90">
-            Watch how God is using JRFAN to transform lives through community service and the gospel
-          </p>
-        </motion.div>
-
         {/* Call to Action */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

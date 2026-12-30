@@ -3,7 +3,6 @@ import Footer from '../../components/feature/Footer';
 import StickyActionBar from '../../components/feature/StickyActionBar';
 import GivingHero from './components/GivingHero';
 import GivingOptions from './components/GivingOptions';
-import TransparencySection from './components/TransparencySection';
 import ImpactStories from './components/ImpactStories';
 
 export default function GivingPage() {
@@ -13,7 +12,6 @@ export default function GivingPage() {
       <StickyActionBar />
       <GivingHero />
       <GivingOptions />
-      <TransparencySection />
       <ImpactStories />
       <Footer />
     </div>

@@ -13,24 +13,6 @@ export default function ImpactStories() {
       link: '/about#food-bank',
       linkText: 'Learn More About Our Food Bank',
     },
-    {
-      title: 'Church Building Completed',
-      description: 'Thanks to your generous giving, we completed the construction of our new sanctuary, providing a beautiful space for worship and community gatherings.',
-      image: '/media/photos/stock-8815016.webp',
-      impact: '500+ people can now worship comfortably',
-    },
-    {
-      title: 'Orphanage Established',
-      description: 'Your donations helped us establish an orphanage that now provides shelter, food, education, and love to 50 orphaned children in Buea.',
-      image: '/media/photos/stock-17518975.webp',
-      impact: '50 children given hope and a future',
-    },
-    {
-      title: 'Medical Outreach Success',
-      description: 'Through your partnership, we conducted free medical camps in rural villages, providing healthcare to hundreds of people who had no access to medical services.',
-      image: '/media/photos/stock-7156155.webp',
-      impact: '1,000+ people received free medical care',
-    },
   ];
 
   return (
@@ -50,7 +32,7 @@ export default function ImpactStories() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="max-w-3xl mx-auto">
           {stories.map((story, index) => (
             <motion.div
               key={index}

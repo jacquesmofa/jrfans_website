@@ -8,14 +8,14 @@ export default function ServiceTimes() {
     {
       day: 'Sunday',
       name: 'Morning Worship Service',
-      time: '10:00 AM - 12:30 PM',
+      time: '9:00 AM - 12:00 PM',
       description: 'Join us for powerful worship, inspiring messages, and fellowship',
       icon: 'ri-sun-fill',
       color: 'from-accent-gold to-yellow-600',
     },
     {
       day: 'Wednesday',
-      name: 'Midweek Bible Study',
+      name: 'Midweek Service',
       time: '7:00 PM - 9:00 PM',
       description: 'Deep dive into God\'s Word with interactive teaching and discussion',
       icon: 'ri-book-open-fill',
@@ -24,7 +24,7 @@ export default function ServiceTimes() {
     {
       day: 'Friday',
       name: 'Prayer & Intercession',
-      time: '7:00 PM - 9:00 PM',
+      time: '9:00 PM - 11:00 PM',
       description: 'Corporate prayer, worship, and seeking God\'s presence together',
       icon: 'ri-hands-pray-fill',
       color: 'from-accent-fire to-red-600',

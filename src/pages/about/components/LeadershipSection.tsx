@@ -11,14 +11,6 @@ export default function LeadershipSection() {
       image: '/media/photos/rpnekiq.webp',
       bio: 'Rev. Irine Ashu is a woman of God with a burning passion for souls and revival. Called by God at a young age, she has dedicated her life to spreading the gospel across nations. With over 20 years of ministry experience, Rev. Irine has witnessed countless miracles, healings, and salvations. Her powerful preaching and prophetic ministry have touched thousands of lives across Africa and beyond. She holds a PhD in Theology and is known for her deep understanding of Scripture and her unwavering faith in the finished work of Christ.',
     },
-    {
-      // Hidden until the church confirms this person (board and pastors not fixed yet, Dec 2026).
-      hidden: true,
-      name: 'Pastor Jane Smith',
-      title: 'Co-Pastor & Worship Leader',
-      image: '',
-      bio: 'Pastor Jane Doe is a gifted worship leader and teacher with a heart for intercession and spiritual warfare. She leads the worship team with excellence and has a unique anointing to usher people into the presence of God. Her ministry focuses on women empowerment, prayer, and discipleship. Together with Pastor John, she has built a strong foundation for JRFAN, emphasizing the importance of family, holiness, and passionate worship. Her teachings on faith and the love of God have transformed many lives.',
-    },
   ];
 
   return (
@@ -39,7 +31,7 @@ export default function LeadershipSection() {
         </motion.div>
 
         <div className="space-y-16">
-          {leaders.filter((l) => !l.hidden).map((leader, index) => (
+          {leaders.map((leader, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}

@@ -1,11 +1,9 @@
 
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { useState } from 'react';
 
 export default function LiveStreamSection() {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.2 });
-  const [showVideo, setShowVideo] = useState(false);
 
   return (
     <section ref={ref} className="py-24 bg-gradient-to-b from-white to-primary-50">
@@ -16,15 +14,11 @@ export default function LiveStreamSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <div className="inline-flex items-center bg-accent-fire/10 text-accent-fire px-6 py-3 rounded-full font-bold text-sm mb-6">
-            <div className="w-3 h-3 bg-accent-fire rounded-full animate-pulse mr-2"></div>
-            LIVE NOW
-          </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl text-primary-900 mb-4">
-            Watch Live Service
+            Watch Our Services Online
           </h2>
           <p className="text-xl text-gray-600">
-            Join us live every Sunday at 9:00 AM and Wednesday at 7:00 PM
+            Services and messages are shared on our own channels. Choose the one you use.
           </p>
         </motion.div>
 
@@ -34,34 +28,15 @@ export default function LiveStreamSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="relative rounded-3xl overflow-hidden shadow-2xl aspect-video max-w-5xl mx-auto"
         >
-          {showVideo ? (
-            <iframe
-              src="https://www.youtube.com/embed/live_stream?channel=UCxxx&autoplay=1"
-              title="Live Stream"
-              className="w-full h-full"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            ></iframe>
-          ) : (
-            <>
-              <img
-                src="/media/photos/stock-8815002.webp"
-                alt="Live Stream"
-                className="w-full h-full object-cover"
-              />
-              <div 
-                onClick={() => setShowVideo(true)}
-                className="absolute inset-0 bg-black/40 flex items-center justify-center group hover:bg-black/50 transition-all cursor-pointer"
-              >
-                <div className="text-center">
-                  <div className="w-24 h-24 flex items-center justify-center bg-accent-fire rounded-full group-hover:scale-110 transition-transform mb-4 mx-auto">
-                    <i className="ri-play-fill text-5xl text-white"></i>
-                  </div>
-                  <p className="text-white text-xl font-bold">Click to Watch Live</p>
-                </div>
-              </div>
-            </>
-          )}
+          <a href="https://www.youtube.com/@JesusRevivalForAllNations" target="_blank" rel="noopener noreferrer" className="group block w-full h-full">
+            <img src="/media/photos/stock-8815002.webp" alt="" className="w-full h-full object-cover" />
+            <span className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-all flex flex-col items-center justify-center text-center">
+              <span className="w-24 h-24 flex items-center justify-center bg-accent-fire rounded-full group-hover:scale-110 transition-transform mb-4">
+                <i className="ri-play-fill text-5xl text-white" aria-hidden="true"></i>
+              </span>
+              <span className="text-white text-xl font-bold">Open our YouTube channel</span>
+            </span>
+          </a>
         </motion.div>
 
         <motion.div

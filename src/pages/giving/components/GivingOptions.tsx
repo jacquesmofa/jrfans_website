@@ -142,13 +142,13 @@ export default function GivingOptions() {
               onClick={handleProceedToPayment}
               className="w-full bg-primary-600 hover:bg-primary-700 text-white px-8 py-5 rounded-lg font-bold text-lg transition-all hover:scale-105 shadow-xl whitespace-nowrap"
             >
-              <i className="ri-secure-payment-fill mr-2"></i>
-              Proceed to Secure Payment
+              <i className="ri-heart-fill mr-2"></i>
+              Continue
             </button>
 
             <p className="text-center text-sm text-gray-500 mt-6">
-              <i className="ri-lock-fill mr-1"></i>
-              Your donation is secure and encrypted
+              <i className="ri-mail-fill mr-1"></i>
+              We confirm how to send your gift by email or phone
             </p>
           </motion.div>
 

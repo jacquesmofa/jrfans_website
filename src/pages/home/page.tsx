@@ -6,9 +6,7 @@ import MissionVision from './components/MissionVision';
 import CommunityImpact from './components/CommunityImpact';
 import FoodBankMinistry from './components/FoodBankMinistry';
 import FeaturedSermon from './components/FeaturedSermon';
-import UpcomingCrusade from './components/UpcomingCrusade';
-import TestimonialSlider from './components/TestimonialSlider';
-import LiveAnnouncements from './components/LiveAnnouncements';
+import PrayerInvitation from './components/PrayerInvitation';
 import CallToAction from './components/CallToAction';
 import SocialFeed from './components/SocialFeed';
 
@@ -22,9 +20,7 @@ export default function HomePage() {
       <CommunityImpact />
       <FoodBankMinistry />
       <FeaturedSermon />
-      <UpcomingCrusade />
-      <TestimonialSlider />
-      <LiveAnnouncements />
+      <PrayerInvitation />
       <SocialFeed />
       <CallToAction />
       <Footer />

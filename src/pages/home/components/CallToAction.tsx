@@ -45,26 +45,6 @@ export default function CallToAction() {
             </Link>
           </div>
         </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-8"
-        >
-          <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
-            <div className="text-5xl font-display font-black text-accent-gold mb-2">1000+</div>
-            <p className="text-white text-lg">Souls Saved</p>
-          </div>
-          <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
-            <div className="text-5xl font-display font-black text-accent-gold mb-2">500+</div>
-            <p className="text-white text-lg">Miracles Witnessed</p>
-          </div>
-          <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
-            <div className="text-5xl font-display font-black text-accent-gold mb-2">50+</div>
-            <p className="text-white text-lg">Nations Reached</p>
-          </div>
-        </motion.div>
       </div>
     </section>
   );

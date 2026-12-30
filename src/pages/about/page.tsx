@@ -9,7 +9,6 @@ import GovernanceSection from './components/GovernanceSection';
 import BeliefsSection from './components/BeliefsSection';
 import CoreValues from './components/CoreValues';
 import LeadershipSection from './components/LeadershipSection';
-import MinistryImpact from './components/MinistryImpact';
 
 const SHOW_BOARD = false;
 
@@ -26,7 +25,6 @@ export default function AboutPage() {
       <BeliefsSection />
       <CoreValues />
       <LeadershipSection />
-      <MinistryImpact />
       <Footer />
       <StickyActionBar />
     </div>
