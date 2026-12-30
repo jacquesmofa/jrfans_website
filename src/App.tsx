@@ -1,21 +1,52 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useState, type ComponentType } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import SeoSync from './components/SeoSync';
 import Footer from './components/layout/Footer';
 import Header from './components/layout/Header';
 import ScrollToTop from './components/layout/ScrollToTop';
 
-const Home = lazy(() => import('./pages/Home'));
-const About = lazy(() => import('./pages/About'));
-const Ministries = lazy(() => import('./pages/Ministries'));
-const Services = lazy(() => import('./pages/Services'));
-const Media = lazy(() => import('./pages/Media'));
-const Giving = lazy(() => import('./pages/Giving'));
-const Items = lazy(() => import('./pages/Items'));
-const Volunteer = lazy(() => import('./pages/Volunteer'));
-const Contact = lazy(() => import('./pages/Contact'));
-const FounderStory = lazy(() => import('./pages/FounderStory'));
-const NotFound = lazy(() => import('./pages/NotFound'));
+type Load = () => Promise<{ default: ComponentType }>;
+
+/** A page loaded on demand. Once its code is here it shows at once, without an empty moment. */
+function page(load: Load) {
+  let Ready: ComponentType | undefined;
+  const get: Load = () => load().then((m) => ((Ready = m.default), m));
+  const Later = lazy(get);
+  const Page = () => {
+    // Chosen once, so the page is never rebuilt while someone is using it.
+    const [Chosen] = useState<ComponentType>(() => Ready ?? Later);
+    return <Chosen />;
+  };
+  return Object.assign(Page, { get });
+}
+
+const Home = page(() => import('./pages/Home'));
+const About = page(() => import('./pages/About'));
+const Ministries = page(() => import('./pages/Ministries'));
+const Services = page(() => import('./pages/Services'));
+const Media = page(() => import('./pages/Media'));
+const Giving = page(() => import('./pages/Giving'));
+const Items = page(() => import('./pages/Items'));
+const Volunteer = page(() => import('./pages/Volunteer'));
+const Contact = page(() => import('./pages/Contact'));
+const FounderStory = page(() => import('./pages/FounderStory'));
+const NotFound = page(() => import('./pages/NotFound'));
+
+const PAGES: Record<string, { get: Load }> = {
+  '/': Home,
+  '/about': About,
+  '/ministries': Ministries,
+  '/events': Services,
+  '/media': Media,
+  '/giving': Giving,
+  '/giving/items-donation': Items,
+  '/giving/volunteer': Volunteer,
+  '/contact': Contact,
+  '/founder-story': FounderStory,
+};
+
+/** Fetches the code of the address being opened, before the ready-made page is replaced. */
+export const prepare = () => (PAGES[window.location.pathname.replace(/\/+$/, '') || '/'] ?? NotFound).get().catch(() => undefined);
 
 export default function App() {
   return (

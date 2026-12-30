@@ -1,9 +1,8 @@
 import { Link } from 'react-router-dom';
 import PageHead from '../components/layout/PageHead';
 import { FOOD_BANK, SEASONAL, WEEKLY } from '../content/services';
-import { SITE, SOCIAL } from '../content/site';
+import { SITE } from '../content/site';
 
-const facebook = SOCIAL.find((s) => s.name === 'Facebook')!.url;
 const EXPECT = [
   ['A warm welcome', 'Someone will greet you at the door and help you find a seat.'],
   ['Worship together', 'We sing, we pray, and people of many nations lift one voice.'],
@@ -36,11 +35,7 @@ export default function Services() {
           <div>
             <h2 className="h-lg">Through the year</h2>
             <p className="mb-0 mt-5">
-              Dates are shared on our{' '}
-              <a className="link" href={facebook} target="_blank" rel="noopener noreferrer">
-                Facebook page
-              </a>
-              .
+              For the next dates, <a className="link" href={SITE.phoneLink}>call us</a> or <Link className="link" to="/contact#write">write to us</Link>.
             </p>
           </div>
           <ul className="m-0 list-none border-t border-iris-200 p-0">
