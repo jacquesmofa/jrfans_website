@@ -94,6 +94,8 @@ async function worker() {
         const rootEl = document.getElementById('root');
         // Drop things that only make sense live (video players, open dialogs).
         rootEl.querySelectorAll('video, [role="dialog"], script').forEach((n) => n.remove());
+        // Today's date and word are written in the visitor's browser: an older day must never flash first.
+        rootEl.querySelectorAll('[data-live]').forEach((n) => (n.innerHTML = '&nbsp;'));
         return rootEl.innerHTML;
       });
       const html = fs.readFileSync(target, 'utf8');

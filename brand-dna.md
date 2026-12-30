@@ -27,7 +27,7 @@ Alegreya (titles 700/800, Bible verses in italic) and Alegreya Sans (text). A ca
 2. **An open Bible** as a layout: the verse on the left page, the prayer on the right (`.book`), a new page every day.
 
 ## Photos
-- Home page: open Bibles and crosses at sunset or in the dark, always low brightness with a dark overlay.
+- Home page: worship (hands lifted, seen from behind, a band on stage) in turn with open Bibles and crosses at sunset or in the dark, always low brightness with a dark overlay.
 - Elsewhere: the church's own community first, then Black worshippers, families and seniors. No AI pictures, no captions.
 - Header photos of inner pages fade into the page on every side.
 

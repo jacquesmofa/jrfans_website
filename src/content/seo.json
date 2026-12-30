@@ -11,7 +11,7 @@
     {
       "path": "/",
       "title": "Jesus Revival for All Nations | Church in Brampton, Ontario",
-      "description": "Worship with us in Brampton: Sunday at 10 AM and Wednesday at 7 PM, 101 West Dr, Unit C2. A home for every nation, and a food bank open to everyone.",
+      "description": "Worship with us in Brampton: Sunday at 10 AM and Wednesday at 7 PM, 101 West Drive, Unit 7. A home for every nation, and a food bank open to everyone.",
       "image": "https://jesusrevivalforallnations.com/social/card-home.jpg"
     },
     {
@@ -19,6 +19,12 @@
       "title": "About Our Church | Jesus Revival for All Nations",
       "description": "Who we are, what we believe and what guides us: a Brampton church led by Rev. Dr. Irine Ashu where people of every nation find love and a family.",
       "image": "https://jesusrevivalforallnations.com/social/card-about.jpg"
+    },
+    {
+      "path": "/team",
+      "title": "Our Team: Pastors, Elders and Worship | JRFAN Brampton",
+      "description": "Meet the people who lead and serve at Jesus Revival for All Nations in Brampton: our pastors and elders, and our worship leaders and coordinators.",
+      "image": "https://jesusrevivalforallnations.com/social/card-team.jpg"
     },
     {
       "path": "/ministries",
@@ -59,7 +65,7 @@
     {
       "path": "/contact",
       "title": "Contact Us and Prayer Requests | JRFAN Brampton",
-      "description": "Send a message or a prayer request, call +1 (647) 803-5901, or visit us at 101 West Dr, Unit C2, Brampton, ON L6T 2J6. Map and directions here.",
+      "description": "Send a message or a prayer request, call +1 (647) 803-5901, or visit us at 101 West Drive, Unit 7, Brampton, ON L6T 2J6. Map and directions here.",
       "image": "https://jesusrevivalforallnations.com/social/card-contact.jpg"
     },
     {

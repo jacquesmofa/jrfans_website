@@ -45,7 +45,7 @@ export default function Services() {
                   <h3 className="text-[1.6rem] font-bold leading-tight">{s.name}</h3>
                   <p className="m-0 mt-1 text-ink-soft">{s.text}</p>
                 </div>
-                <p className="m-0 font-bold text-iris-700 md:text-right">{s.when}</p>
+                {s.when && <p className="m-0 font-bold text-iris-700 md:text-right">{s.when}</p>}
               </li>
             ))}
           </ul>

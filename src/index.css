@@ -136,6 +136,7 @@
   }
   .hero-shade {
     background:
+      linear-gradient(to bottom, rgb(24 22 41 / 0.55), rgb(24 22 41 / 0.4) 70px, transparent 170px),
       linear-gradient(to right, rgb(24 22 41 / 0.72), rgb(24 22 41 / 0.28) 62%, rgb(24 22 41 / 0.12)),
       linear-gradient(to top, rgb(24 22 41 / 0.72), transparent 45%, rgb(24 22 41 / 0.38));
   }

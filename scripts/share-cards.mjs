@@ -10,8 +10,9 @@ import { chromium } from 'playwright-core';
 const b64 = (p, type) => `data:${type};base64,${readFileSync(p).toString('base64')}`;
 const font = (pkg, f) => b64(`node_modules/@fontsource/${pkg}/files/${f}.woff2`, 'font/woff2');
 const CARDS = [
-  ['home', 'Experience the fire of revival', 'photos/stock-18290579', '50% 45%'],
+  ['home', 'Experience the fire of revival', 'photos/stock-39009428', '50% 45%'],
   ['about', 'A home for all nations', 'community/community-celebration', '50% 30%'],
+  ['team', 'The people who serve you', 'photos/stock-12044265', '50% 40%'],
   ['ministries', 'Faith that serves every generation', 'community/women-in-african-attire', '50% 30%'],
   ['services', 'Sunday 10 AM. Wednesday 7 PM.', 'photos/stock-7520351', '60% 40%'],
   ['media', 'Watch, read and pray', 'photos/open-bible-dim', '50% 55%'],
@@ -36,7 +37,7 @@ for (const [name, title, photo, focus] of CARDS) {
 .b{display:flex;align-items:center;gap:24px;font-size:38px}.b img{width:112px}
 h1{font:800 104px/.98 A;letter-spacing:-.015em;max-width:960px;text-wrap:balance}
 .f{display:flex;justify-content:space-between;font-size:31px;color:#f9edcd}</style>
-<div class="p"></div><div class="s"></div><div class="c"><div class="b"><img src="${logo}"><span>Jesus Revival for All Nations</span></div><h1>${title}</h1><div class="f"><span>101 West Dr, Unit C2, Brampton</span><span>jesusrevivalforallnations.com</span></div></div>`);
+<div class="p"></div><div class="s"></div><div class="c"><div class="b"><img src="${logo}"><span>Jesus Revival for All Nations</span></div><h1>${title}</h1><div class="f"><span>101 West Drive, Unit 7, Brampton</span><span>jesusrevivalforallnations.com</span></div></div>`);
   await page.evaluate(() => document.fonts.ready);
   writeFileSync(`public/social/card-${name}.jpg`, await page.screenshot({ type: 'jpeg', quality: 84 }));
 }

@@ -26,7 +26,9 @@ Church in Brampton, Ontario, led by Rev. Dr. Irine Ashu, with the Bread of Life 
 | Home page photos and verses | `src/content/hero.ts` |
 | Ministries | `src/content/ministries.json` |
 | Photo albums | `src/content/gallery.json` |
-| Daily devotions, reading plan | `src/content/devotions.json`, `reading-plan.json` |
+| Today's word (366 pages: verse, message, prayer, declaration) | `src/content/devotions/<month>.json`, calendar rule in `src/content/daily.ts` |
+| Reading plan | `src/content/reading-plan.json` |
+| Team page: add a name and it appears | `src/content/team.ts` |
 | Beliefs, values | `src/content/beliefs.json`, `values.json` |
 | Pastor's story | `src/content/founder-story.json` |
 | Page titles, descriptions, share pictures | `src/content/seo.json` |
@@ -34,6 +36,9 @@ Church in Brampton, Ontario, led by Rev. Dr. Irine Ashu, with the Bread of Life 
 - Address, phone and hours are also in the Google data block of `index.html`: change both.
 - Share pictures: `node scripts/share-cards.mjs` writes `public/social/card-*.jpg` (run it after changing a title).
 - Photos: `public/media/`, WebP, each with a small `-sm.webp` copy; sizes in `src/content/photo-sizes.json`.
+- Address: 101 West Drive, Unit 7 (moved from Unit C2, 30 Dec 2026). The map and the directions use the exact door (43.70803, -79.73083) marked by the owner: Google's own pin for Unit 7 is on the other side of the building.
+- Today's word: the visitor's own date decides the page, and it turns by itself at midnight. Pages move by seven days inside their month every year, so a date brings the same page again only after 27 years or more. January 1 and December 24, 25, 30 and 31 keep their page. "Read today" goes through all 1,189 chapters, starting with Matthew 1 on 1 January 2027.
+- Bible text: New King James Version, copied word for word from the owner's PDF (451 verses). The publisher's notice allows up to 1,000 verses with the credit line shown under the book. Never publish the whole NKJV text on the site: chapters link to Bible Gateway.
 - The crossover announcement on the home page disappears by itself on 1 January 2027 at 6 AM.
 - Forms (contact, volunteer, equipment) open the visitor's own email app with the message written. No outside form service.
 - `ScrollToTop.tsx`: every link opens the new page at the top; the Back button returns to the same place.

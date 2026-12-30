@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { NAV, SITE } from '../../content/site';
+import { FOOD_BANK, WEEKLY } from '../../content/services';
 import SocialIcons from '../ui/SocialIcons';
 
 const LINK = 'no-underline transition-colors hover:text-iris-700 hover:underline';
@@ -25,7 +26,17 @@ export default function Footer() {
             ))}
           </ul>
         </nav>
-        <p className="m-0 flex w-full flex-wrap gap-x-5 border-t border-iris-100 pt-2 lg:order-4">
+        <p className="m-0 flex w-full flex-wrap gap-x-6 gap-y-1 border-t border-iris-100 pt-3 lg:order-4">
+          {WEEKLY.map((s) => (
+            <span key={s.day}>
+              <strong className="text-ink">{s.day}</strong> {s.time}
+            </span>
+          ))}
+          <span>
+            <strong className="text-ink">Food bank</strong> {FOOD_BANK.days}, {FOOD_BANK.time}
+          </span>
+        </p>
+        <p className="m-0 flex w-full flex-wrap gap-x-6 lg:order-5">
           <a href={SITE.directions} target="_blank" rel="noopener noreferrer" className={`py-1 ${LINK}`}>
             {SITE.address.join(', ')}
           </a>

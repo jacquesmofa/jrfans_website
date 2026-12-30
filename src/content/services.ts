@@ -6,9 +6,9 @@ export const WEEKLY = [
 
 export const FOOD_BANK = { days: 'Wednesday and Friday', time: '12:00 to 5:00 PM' };
 
-/** No fixed date: the church announces each one. */
-export const SEASONAL = [
-  { name: 'Fasting and Prayer', when: 'From time to time', text: 'Days set apart to fast and pray together.' },
+/** The church announces each date. `when` shows only if it is known. */
+export const SEASONAL: { name: string; when?: string; text: string }[] = [
+  { name: 'Fasting and Prayer', text: 'Days set apart to fast and pray together.' },
   { name: 'Christmas Service', when: 'December', text: 'We celebrate the birth of Christ as one family.' },
   { name: 'Crossover Service', when: 'December 31, 7:00 PM', text: 'We cross into the new year in worship and thanksgiving.' },
 ];

@@ -5,9 +5,10 @@ export const SITE = {
   email: 'jrfanscommunity@gmail.com',
   phone: '+1 (647) 803-5901',
   phoneLink: 'tel:+16478035901',
-  address: ['101 West Dr, Unit C2', 'Brampton, ON L6T 2J6'],
-  directions: 'https://www.google.com/maps/dir/?api=1&destination=101+West+Dr+Unit+C2%2C+Brampton%2C+ON+L6T+2J6',
-  map: 'https://www.google.com/maps?q=101+West+Dr+Unit+C2,+Brampton,+ON+L6T+2J6&output=embed',
+  address: ['101 West Drive, Unit 7', 'Brampton, ON L6T 2J6'],
+  /** The door itself, as marked by the owner on 30 Dec 2026. Google's own pin for "Unit 7" is on the other side of the building. */
+  directions: 'https://www.google.com/maps/dir/?api=1&destination=43.70803%2C-79.73083',
+  map: 'https://www.google.com/maps?q=43.70803,-79.73083&z=17&output=embed',
   /** Checked on 30 Dec 2026: this is the channel that opens. The short address without "c-g5u" does not exist. */
   youtube: 'https://www.youtube.com/@JesusRevivalForAllNationsc-g5u',
 };
@@ -22,6 +23,7 @@ export const SOCIAL = [
 
 export const NAV = [
   { to: '/about', label: 'About' },
+  { to: '/team', label: 'Our team' },
   { to: '/ministries', label: 'Ministries' },
   { to: '/events', label: 'Services' },
   { to: '/media', label: 'Watch and read' },

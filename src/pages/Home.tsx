@@ -23,9 +23,11 @@ function Hero() {
   }, [playing]);
 
   const slide = SLIDES[at];
+  // Only the photo on screen, the one leaving and the one coming next are loaded.
+  const near = (i: number) => [0, 1, SLIDES.length - 1].includes((i - at + SLIDES.length) % SLIDES.length);
   return (
     <section className="relative isolate flex min-h-[min(100svh,980px)] flex-col justify-end overflow-hidden bg-iris-900 text-white">
-      {SLIDES.map((s, i) => (
+      {SLIDES.map((s, i) => near(i) && (
         <div key={s.image} aria-hidden="true" className={`slide absolute inset-0 -z-20 ${i === at ? 'is-on opacity-100' : 'opacity-0'}`}>
           <Photo src={s.image} alt="" priority={i === 0} className="h-full w-full object-cover brightness-[0.72]" style={{ objectPosition: s.focus }} />
         </div>
@@ -137,10 +139,10 @@ function Today() {
   return (
     <section className="rays band overflow-hidden">
       <div className="wrap">
-        <h2 className="h-lg mb-10 md:mb-14">Today’s word</h2>
+        <h2 className="h-lg mb-3">Today’s word</h2>
         <OpenBook />
         <Link to="/media" className="link mt-10 inline-block">
-          More pages, and a plan to read the whole Bible
+          Earlier days, and a plan to read the whole Bible
         </Link>
       </div>
     </section>

@@ -22,6 +22,7 @@ function page(load: Load) {
 
 const Home = page(() => import('./pages/Home'));
 const About = page(() => import('./pages/About'));
+const Team = page(() => import('./pages/Team'));
 const Ministries = page(() => import('./pages/Ministries'));
 const Services = page(() => import('./pages/Services'));
 const Media = page(() => import('./pages/Media'));
@@ -35,6 +36,7 @@ const NotFound = page(() => import('./pages/NotFound'));
 const PAGES: Record<string, { get: Load }> = {
   '/': Home,
   '/about': About,
+  '/team': Team,
   '/ministries': Ministries,
   '/events': Services,
   '/media': Media,
@@ -62,6 +64,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
+            <Route path="/team" element={<Team />} />
             <Route path="/ministries" element={<Ministries />} />
             <Route path="/events" element={<Services />} />
             <Route path="/media" element={<Media />} />

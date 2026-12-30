@@ -90,7 +90,7 @@ export default function Media() {
       </PageHead>
       <section className="band">
         <div className="wrap">
-          <h2 className="h-lg mb-10 md:mb-14">Today’s word</h2>
+          <h2 className="h-lg mb-3">Today’s word</h2>
           <OpenBook browse />
         </div>
       </section>

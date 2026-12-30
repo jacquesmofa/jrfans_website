@@ -34,7 +34,7 @@ export default function About() {
               This is a place of spiritual reawakening. Here, believers learn to deepen their relationship with Christ through faith in the word of truth. The Gospel helps us break away from dry ritual and empty ceremony, and gives us a real longing for Him.
             </p>
             <blockquote className="verse m-0 mt-8 border-l-[3px] border-sun-400 pl-6 text-[1.4rem]">
-              “Christ himself has made peace between all nations and all tribes by making us all one people.”
+              “For He Himself is our peace, who has made both one, and has broken down the middle wall of separation.”
               <footer className="mt-2 font-sans text-[1.1rem] not-italic text-ink-soft">Ephesians 2:14</footer>
             </blockquote>
           </div>
@@ -61,7 +61,7 @@ export default function About() {
             <h2 className="h-md">Our vision</h2>
             <p className="mb-0 mt-4">To show the love of God to the nations through the word of truth, leadership training, and community programs and services that empower people.</p>
             <p className="verse mt-6 text-[1.35rem]">“Where there is no vision, the people perish.”</p>
-            <p className="m-0 mt-1 text-ink-soft">Proverbs 29:18</p>
+            <p className="m-0 mt-1 text-ink-soft">Proverbs 29:18 (KJV)</p>
           </div>
         </div>
       </section>
