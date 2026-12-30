@@ -1,35 +1,9 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import { WEEKLY } from '../../../content/services';
 
 export default function ServiceTimes() {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.2 });
-
-  const services = [
-    {
-      day: 'Sunday',
-      name: 'Morning Worship Service',
-      time: '10:00 AM - 12:30 PM',
-      description: 'Join us for powerful worship, inspiring messages, and fellowship',
-      icon: 'ri-sun-fill',
-      color: 'from-accent-gold to-yellow-600',
-    },
-    {
-      day: 'Wednesday',
-      name: 'Midweek Service',
-      time: '7:00 PM - 9:00 PM',
-      description: 'Deep dive into God\'s Word with interactive teaching and discussion',
-      icon: 'ri-book-open-fill',
-      color: 'from-primary-600 to-primary-800',
-    },
-    {
-      day: 'Friday',
-      name: 'Prayer & Intercession',
-      time: '9:00 PM - 11:00 PM',
-      description: 'Corporate prayer, worship, and seeking God\'s presence together',
-      icon: 'ri-hands-pray-fill',
-      color: 'from-accent-fire to-red-600',
-    },
-  ];
 
   return (
     <section ref={ref} className="py-24 bg-white">
@@ -48,8 +22,8 @@ export default function ServiceTimes() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-          {services.map((service, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+          {WEEKLY.map((service, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}
@@ -74,6 +48,10 @@ export default function ServiceTimes() {
             </motion.div>
           ))}
         </div>
+        <p className="text-center text-lg text-gray-600 mb-12">
+          We also hold fasting and prayer from time to time, a Christmas service and a crossover service into the new year.{' '}
+          <a href="/events" className="font-semibold text-primary-700 underline">See all services</a>
+        </p>
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}
