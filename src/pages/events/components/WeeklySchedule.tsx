@@ -10,7 +10,7 @@ export default function WeeklySchedule() {
       services: [
         {
           name: 'Sunday Worship Service',
-          time: '9:00 AM - 12:00 PM',
+          time: '10:00 AM - 12:30 PM',
           description: 'Join us for powerful worship, inspiring messages, and fellowship. Experience the presence of God as we gather together.',
           icon: 'ri-church-fill',
           color: 'from-accent-fire to-red-600',

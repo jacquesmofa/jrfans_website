@@ -8,7 +8,7 @@ export default function ServiceTimes() {
     {
       day: 'Sunday',
       name: 'Morning Worship Service',
-      time: '9:00 AM - 12:00 PM',
+      time: '10:00 AM - 12:30 PM',
       description: 'Join us for powerful worship, inspiring messages, and fellowship',
       icon: 'ri-sun-fill',
       color: 'from-accent-gold to-yellow-600',
