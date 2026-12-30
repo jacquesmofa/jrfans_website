@@ -1,387 +1,42 @@
 [
  {
-  "url": "https://images.pexels.com/photos/17518975/pexels-photo-17518975.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-17518975.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/112990/pexels-photo-112990.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-112990.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/8f7258f06892c63084060380978ec353.png",
-  "out": "/media/photos/8f7258f06892c63084060380978ec353.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/6186376/pexels-photo-6186376.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-6186376.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428505/WhatsApp_Image_2026-11-08_at_18.45.59_1_o5ubxm.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-1-o5ubxm.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/7076710/pexels-photo-7076710.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-7076710.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428501/WhatsApp_Image_2026-11-08_at_18.45.59_ane7je.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-ane7je.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/12044265/pexels-photo-12044265.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-12044265.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428488/WhatsApp_Image_2026-11-08_at_18.45.58_fmpcgw.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-58-fmpcgw.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/34516689/pexels-photo-34516689.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-34516689.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428479/WhatsApp_Image_2026-11-08_at_18.45.56_6_ozgdq6.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-6-ozgdq6.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/39009428/pexels-photo-39009428.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-39009428.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428475/WhatsApp_Image_2026-11-08_at_18.45.56_1_zbt3iy.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-1-zbt3iy.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/10401285/pexels-photo-10401285.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-10401285.webp",
+  "kind": "photo"
  },
  {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428474/WhatsApp_Image_2026-11-08_at_18.45.55_isiqm7.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-55-isiqm7.webp",
-  "kind": "base"
- },
- {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428488/WhatsApp_Image_2026-11-08_at_18.45.57_xa5kmm.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-57-xa5kmm.webp",
-  "kind": "base"
- },
- {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/v1794428507/WhatsApp_Image_2026-11-08_at_18.45.56_zx5a03.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8815002/pexels-photo-8815002.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8815002.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7520351/pexels-photo-7520351.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7520351.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8412360/pexels-photo-8412360.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8412360.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/2774546/pexels-photo-2774546.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-2774546.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7520074/pexels-photo-7520074.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7520074.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8815046/pexels-photo-8815046.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8815046.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/14831799/pexels-photo-14831799.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-14831799.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/13437141/pexels-photo-13437141.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-13437141.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8814998/pexels-photo-8814998.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8814998.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/12243456/pexels-photo-12243456.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-12243456.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7927246/pexels-photo-7927246.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7927246.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/5632281/pexels-photo-5632281.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-5632281.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/6860844/pexels-photo-6860844.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-6860844.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/14166158/pexels-photo-14166158.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-14166158.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7951660/pexels-photo-7951660.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7951660.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7551665/pexels-photo-7551665.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7551665.webp",
-  "kind": "base"
- },
- {
-  "url": "https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/d23a6cfdd25c1be48aac363c8f4007e7.png",
-  "out": "/media/photos/d23a6cfdd25c1be48aac363c8f4007e7.webp",
-  "kind": "base"
- },
- {
-  "url": "https://i.imgur.com/rpnEKiQ.png",
-  "out": "/media/photos/rpnekiq.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20executive%20director%2C%20confident%20business%20attire%2C%20leadership%20presence%2C%20warm%20and%20approachable%2C%20office%20background%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board2&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-executive-042c.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20pastor%2C%20kind%20expression%2C%20pastoral%20attire%2C%20spiritual%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board3&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-male-699f.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20pastor%2C%20joyful%20smile%2C%20ministry%20leader%2C%20elegant%20attire%2C%20church%20background%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board4&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-woman-4071.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20Black%20worship%20leader%20and%20psalmist%2C%20passionate%20expression%2C%20musical%20ministry%2C%20church%20worship%20setting%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board5&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-black-worship-1645.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20young%20African%20woman%20leader%2C%20bright%20smile%2C%20modern%20professional%20attire%2C%20confident%20and%20inspiring%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board6&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-young-african-f350.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20board%20member%2C%20warm%20expression%2C%20professional%20attire%2C%20leadership%20presence%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board7&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-woman-9121.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20board%20member%2C%20distinguished%20appearance%2C%20business%20attire%2C%20trustworthy%20expression%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board8&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-male-b2a9.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20minister%2C%20gentle%20smile%2C%20ministry%20attire%2C%20compassionate%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=400&height=500&seq=board9&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-woman-482a.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8815033/pexels-photo-8815033.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8815033.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/9577188/pexels-photo-9577188.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-9577188.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/14530767/pexels-photo-14530767.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-14530767.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/6647122/pexels-photo-6647122.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-6647122.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/18290579/pexels-photo-18290579.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-18290579.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/18491815/pexels-photo-18491815.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-18491815.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8275630/pexels-photo-8275630.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8275630.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/27151113/pexels-photo-27151113.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-27151113.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/15382617/pexels-photo-15382617.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-15382617.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/15382607/pexels-photo-15382607.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-15382607.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8061641/pexels-photo-8061641.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8061641.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/18093715/pexels-photo-18093715.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-18093715.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=church%20equipment%20technology%20items%20cameras%20computers%20chairs%20worship%20ministry%20resources%20organized%20display%20professional%20setting&width=800&height=600&seq=items001&orientation=landscape",
-  "out": "/media/photos/church-equipment-technology-items-cameras-684a.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7983579/pexels-photo-7983579.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7983579.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8815016/pexels-photo-8815016.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8815016.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/7156155/pexels-photo-7156155.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-7156155.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/6646953/pexels-photo-6646953.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-6646953.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=modern%20comfortable%20passenger%20bus%20for%20church%20transportation%20with%20welcoming%20atmosphere%20clean%20exterior%20design&width=800&height=600&seq=bus001&orientation=landscape",
-  "out": "/media/photos/modern-comfortable-passenger-bus-for-8bbc.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=industrial%20portable%20air%20conditioner%20unit%20modern%20hvac%20system%20for%20large%20building%20climate%20control%20equipment&width=800&height=600&seq=ac001&orientation=landscape",
-  "out": "/media/photos/industrial-portable-air-conditioner-unit-9fbb.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=large%20100%20inch%20television%20screen%20modern%20display%20technology%20for%20church%20sanctuary%20presentation%20system&width=800&height=600&seq=tv001&orientation=landscape",
-  "out": "/media/photos/large-100-inch-television-screen-51cb.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=comfortable%20church%20pew%20chairs%20modern%20sanctuary%20seating%20padded%20worship%20chairs%20rows%20in%20beautiful%20church%20interior&width=800&height=600&seq=chairs001&orientation=landscape",
-  "out": "/media/photos/comfortable-church-pew-chairs-modern-3842.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20video%20editing%20computer%20workstation%20modern%20desktop%20setup%20dual%20monitors%20for%20media%20production%20creative%20workspace&width=800&height=600&seq=computer001&orientation=landscape",
-  "out": "/media/photos/professional-video-editing-computer-workstat-345a.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%204K%20video%20camcorder%20Panasonic%20handheld%20camera%20for%20filming%20church%20services%20broadcast%20quality%20equipment&width=800&height=600&seq=camcorder001&orientation=landscape",
-  "out": "/media/photos/professional-4k-video-camcorder-panasonic-eaa3.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=Canon%205D%20Mark%20III%20professional%20DSLR%20camera%20with%20lens%20photography%20equipment%20for%20church%20events%20high%20quality%20imaging&width=800&height=600&seq=camera001&orientation=landscape",
-  "out": "/media/photos/canon-5d-mark-iii-professional-3b21.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=satellite%20television%20broadcasting%20equipment%20DSTV%20dish%20antenna%20for%20church%20TV%20ministry%20global%20reach%20technology&width=800&height=600&seq=dstv001&orientation=landscape",
-  "out": "/media/photos/satellite-television-broadcasting-equipment-a574.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=DJI%20Mavic%20Pro%20drone%20flying%20in%20sky%20professional%20aerial%20photography%20equipment%20for%20filming%20church%20events%20outdoor%20ministry&width=800&height=600&seq=drone001&orientation=landscape",
-  "out": "/media/photos/dji-mavic-pro-drone-flying-98aa.webp",
-  "kind": "base"
- },
- {
-  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_800,h_600,q_90/v1794428507/WhatsApp_Image_2026-11-08_at_18.45.56_zx5a03.jpg",
-  "out": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03-800x600.webp",
-  "kind": "crop"
- },
- {
-  "url": "https://images.pexels.com/photos/19775974/pexels-photo-19775974.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-19775974.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/8815064/pexels-photo-8815064.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-8815064.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/14831642/pexels-photo-14831642.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-14831642.webp",
-  "kind": "base"
- },
- {
-  "url": "https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/c9db3b1f45f37d2aba3c85c55374331f.jpeg",
-  "out": "/media/photos/c9db3b1f45f37d2aba3c85c55374331f.webp",
-  "kind": "base"
- },
- {
-  "url": "https://i.imgur.com/9y10E4o.png",
-  "out": "/media/photos/9y10e4o.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20executive%20director%2C%20confident%20business%20attire%2C%20leadership%20presence%2C%20warm%20and%20approachable%2C%20office%20background%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader2&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-executive-b421.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20pastor%2C%20kind%20expression%2C%20pastoral%20attire%2C%20spiritual%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader3&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-male-0c31.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20pastor%2C%20joyful%20smile%2C%20ministry%20leader%2C%20elegant%20attire%2C%20church%20background%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader4&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-woman-52db.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20Black%20worship%20leader%20and%20psalmist%2C%20passionate%20expression%2C%20musical%20ministry%2C%20church%20worship%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader5&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-black-worship-0c94.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20young%20African%20woman%20leader%2C%20bright%20smile%2C%20modern%20professional%20attire%2C%20confident%20and%20inspiring%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader6&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-young-african-aa78.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20board%20member%2C%20warm%20expression%2C%20professional%20attire%2C%20leadership%20presence%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader7&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-woman-9e81.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20male%20board%20member%2C%20distinguished%20appearance%2C%20business%20attire%2C%20trustworthy%20expression%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader8&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-male-d6e1.webp",
-  "kind": "base"
- },
- {
-  "url": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20African%20woman%20minister%2C%20gentle%20smile%2C%20ministry%20attire%2C%20compassionate%20leader%2C%20church%20setting%2C%20ultra%20high%20definition%20photography&width=800&height=1000&seq=leader9&orientation=portrait",
-  "out": "/media/photos/professional-portrait-of-african-woman-7aa0.webp",
-  "kind": "base"
- },
- {
-  "url": "https://images.pexels.com/photos/15382606/pexels-photo-15382606.jpeg?auto=compress&cs=tinysrgb&w=1800",
-  "out": "/media/photos/stock-15382606.webp",
-  "kind": "base"
+  "url": "https://images.pexels.com/photos/36117935/pexels-photo-36117935.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  "out": "/media/photos/stock-36117935.webp",
+  "kind": "photo"
  }
 ]
