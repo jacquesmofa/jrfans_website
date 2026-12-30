@@ -31,3 +31,4 @@
 - ❓ Real YouTube messages (title, date, link) for the home and media pages; upcoming events for `UpcomingEvents.tsx`.
 - ❓ The volunteer form (/giving/volunteer) still goes through the Readdy account. The church needs its own free Web3Forms key.
 - (30 Dec 2026) Giving page: "Financial Transparency" removed (invented split 40/25/20/15 % and a promise of regular audits and annual reports); the "Secure Payment" button now says "Continue", since it only shows how to contact the church. Send real figures, or a donation link, to add them.
+- (30 Dec 2026) Figures still shown (food bank 500+ weekly, 2,000+ community members, 150+ volunteers, 10,000+ items, 100+ families, 26,000+ meals a year): confirmed by the owner.
