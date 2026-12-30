@@ -4,31 +4,54 @@
       "slug": "food-bank",
       "title": "Bread of Life Food Bank",
       "description": "Volunteers and families at the food bank, serving neighbours every week.",
-      "alt": "Food bank ministry volunteers and families",
       "photos": [
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-55-isiqm7.webp"
+          "src": "/media/community/distribution-day.webp",
+          "alt": "Families waiting outside on a food distribution day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-1-zbt3iy.webp"
+          "src": "/media/community/food-bank-volunteers.webp",
+          "alt": "Volunteers gathered outside the food bank"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-6-ozgdq6.webp"
+          "src": "/media/community/packing-food-bags.webp",
+          "alt": "Volunteers packing rows of paper food bags"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-57-xa5kmm.webp"
+          "src": "/media/community/fresh-eggs.webp",
+          "alt": "A volunteer holding a tray of fresh eggs"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-58-fmpcgw.webp"
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-55-isiqm7.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-ane7je.webp"
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-1-zbt3iy.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-1-o5ubxm.webp"
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-6-ozgdq6.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03.webp"
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-57-xa5kmm.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
+        },
+        {
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-58-fmpcgw.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
+        },
+        {
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-ane7je.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
+        },
+        {
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-1-o5ubxm.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
+        },
+        {
+          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03.webp",
+          "alt": "Boxes, produce and volunteers on a food bank day"
         }
       ]
     },
@@ -36,15 +59,30 @@
       "slug": "church-life",
       "title": "Church Life",
       "description": "Worship, fellowship and ministry moments.",
-      "alt": "Church life",
       "photos": [
         {
           "src": "/media/community/community-celebration.webp",
           "alt": "Church family celebrating together in the hall"
         },
         {
-          "src": "/media/photos/stock-8815002.webp",
-          "alt": "A choir in red robes leads worship"
+          "src": "/media/community/christmas-blessing.webp",
+          "alt": "Two women in Santa hats sharing a gift"
+        },
+        {
+          "src": "/media/community/christmas-gifts-tree.webp",
+          "alt": "Christmas tree surrounded by gift bags"
+        },
+        {
+          "src": "/media/community/women-in-african-attire.webp",
+          "alt": "Women in bright African dress sitting together"
+        },
+        {
+          "src": "/media/community/fathers-day.webp",
+          "alt": "Fathers sharing gifts on Father’s Day"
+        },
+        {
+          "src": "/media/community/youth-group.webp",
+          "alt": "Children and teenagers cheering together"
         },
         {
           "src": "/media/photos/stock-7520351.webp",
@@ -59,32 +97,8 @@
           "alt": "A congregation in heartfelt prayer"
         },
         {
-          "src": "/media/photos/stock-7520074.webp",
-          "alt": "Members gathered in a softly lit sanctuary"
-        },
-        {
           "src": "/media/photos/stock-8815046.webp",
           "alt": "Members singing joyfully during a service"
-        },
-        {
-          "src": "/media/photos/stock-14831799.webp",
-          "alt": "Volunteers in festive hats hand out gifts to children"
-        },
-        {
-          "src": "/media/community/christmas-gift-bags.webp",
-          "alt": "Christmas gift bags ready for families"
-        },
-        {
-          "src": "/media/photos/stock-13437141.webp",
-          "alt": "Brother and sister smiling together"
-        },
-        {
-          "src": "/media/photos/stock-8814998.webp",
-          "alt": "A pastor preaching to the congregation"
-        },
-        {
-          "src": "/media/photos/stock-12243456.webp",
-          "alt": "A pastor preaching with a microphone"
         }
       ]
     }

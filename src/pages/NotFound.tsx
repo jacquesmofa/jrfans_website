@@ -1,9 +1,15 @@
+import { Link } from 'react-router-dom';
+import PageHead from '../components/layout/PageHead';
+
 export default function NotFound() {
-    return (
-      <div className="flex flex-col items-center justify-center h-screen text-center px-4">
-        <h1 className="text-5xl md:text-5xl font-semibold text-gray-100">404</h1>
-        <h1 className="text-2xl md:text-3xl font-semibold mt-6">This page has not been generated</h1>
-        <p className="mt-4 text-xl md:text-2xl text-gray-500">Tell me what you would like on this page</p>
-      </div>
-    );
-  }
+  return (
+    <PageHead title="This page is not here" text="The address may have changed. Start from the home page, or write to us and we will help you find it.">
+      <Link to="/" className="btn-iris">
+        Home page
+      </Link>
+      <Link to="/contact" className="btn-soft">
+        Write to us
+      </Link>
+    </PageHead>
+  );
+}

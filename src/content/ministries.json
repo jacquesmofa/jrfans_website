@@ -1,8 +1,6 @@
 {
-  "_help": "Ministries page (/ministries). Each ministry: name, area, text, points, image (full address) and imageAlt.",
-  "kicker": "Ministries",
   "title": "Faith that serves every generation.",
-  "intro": "Eight ministries, one family. Each is our way of loving God and loving our neighbours in Brampton.",
+  "intro": "Seven ministries, one family. Each is a way of loving God and loving our neighbours in Brampton.",
   "cta": {
     "heading": "Find your place to serve",
     "text": "Every ministry needs willing hands. Tell us where your heart is and we will connect you.",
@@ -20,9 +18,8 @@
         "Fresh produce and staples",
         "Referrals for families who need more help"
       ],
-      "image": "/media/community/distribution-day.webp",
-      "imageAlt": "Volunteers sorting donated food and essentials",
-      "link": "/#food-bank"
+      "image": "/media/community/packing-food-bags.webp",
+      "imageAlt": "Volunteers packing rows of paper food bags"
     },
     {
       "slug": "revival-generation",
@@ -35,20 +32,20 @@
         "Leadership and service opportunities"
       ],
       "image": "/media/community/youth-group.webp",
-      "imageAlt": "Young people worshipping with hands raised"
+      "imageAlt": "Children and teenagers cheering together in front of a building"
     },
     {
       "slug": "esthers-circle",
-      "name": "Esther's Circle",
+      "name": "Esther’s Circle",
       "area": "Women",
       "text": "A sisterhood of prayer, encouragement and empowerment for women at every stage of life.",
       "points": [
-        "Women's prayer and fellowship gatherings",
+        "Women’s prayer and fellowship gatherings",
         "Confidence, career and family workshops",
-        "Support through life's hard seasons"
+        "Support through life’s hard seasons"
       ],
       "image": "/media/community/women-in-african-attire.webp",
-      "imageAlt": "A woman pastor leading a service"
+      "imageAlt": "Women in bright African dress sitting together"
     },
     {
       "slug": "golden-years-fellowship",
@@ -56,12 +53,12 @@
       "area": "Seniors",
       "text": "Visits, prayer and company for our elders, so no senior in our community walks alone.",
       "points": [
-        "Home and hospital visits",
-        "Seniors' fellowship and lunches",
+        "Home visits",
+        "Seniors’ fellowship and lunches",
         "Rides to church where possible"
       ],
-      "image": "/media/photos/stock-7927246.webp",
-      "imageAlt": "Three senior women walking together beside a colourful mural"
+      "image": "/media/photos/stock-19775974.webp",
+      "imageAlt": "An older woman smiling with a cup of tea"
     },
     {
       "slug": "peace-within",
@@ -74,7 +71,7 @@
         "Referrals to counsellors and crisis lines"
       ],
       "image": "/media/photos/stock-8814998.webp",
-      "imageAlt": "A pastor speaking with a small, attentive group"
+      "imageAlt": "A pastor speaking to a small, attentive group"
     },
     {
       "slug": "all-nations-praise-night",
@@ -87,20 +84,7 @@
         "Open to the whole community"
       ],
       "image": "/media/photos/stock-5632281.webp",
-      "imageAlt": "A diverse congregation clapping during a joyful service"
-    },
-    {
-      "slug": "good-samaritan-outreach",
-      "name": "Good Samaritan Outreach",
-      "area": "Outreach",
-      "text": "Clothing, winter coats and essentials for neighbours in need, and a helping hand wherever we are called.",
-      "points": [
-        "Winter coat and clothing drives",
-        "Holiday gift giveaways",
-        "Neighbourhood care and visits"
-      ],
-      "image": "/media/community/christmas-blessing.webp",
-      "imageAlt": "Volunteers sharing gifts and warm clothing outdoors in winter"
+      "imageAlt": "Worshippers looking up during a service"
     },
     {
       "slug": "kingdom-builders",
@@ -113,7 +97,7 @@
         "Mentors from our business community"
       ],
       "image": "/media/photos/stock-6860844.webp",
-      "imageAlt": "Women presenting at a professional workshop"
+      "imageAlt": "A group sitting in a circle, talking and sharing"
     }
   ]
 }

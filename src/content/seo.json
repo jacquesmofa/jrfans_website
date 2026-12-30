@@ -1,78 +1,72 @@
 {
-  "_help": "Page titles, Google descriptions and share pictures (Facebook, WhatsApp, LinkedIn, X). Used in the browser by src/components/feature/SeoSync.tsx and at build time by scripts/social-pages.mjs (one static page per address + sitemap.xml). Share cards: public/social/*.jpg. Titles under 65 characters, descriptions 120-160.",
+  "_help": "Page titles, Google descriptions and share pictures (Facebook, WhatsApp, LinkedIn, X). Used in the browser by src/components/feature/SeoSync.tsx and at build time by scripts/social-pages.mjs (one static page per address + sitemap.xml). Share cards: public/social/card-*.jpg, drawn by scripts/share-cards.mjs. Titles under 65 characters, descriptions 120-160.",
   "site": {
     "name": "Jesus Revival for All Nations",
     "url": "https://jesusrevivalforallnations.com",
     "locale": "en_CA",
-    "image": "https://jesusrevivalforallnations.com/social/home.jpg",
-    "imageAlt": "Jesus Revival for All Nations, Brampton: a place of revival for all nations"
+    "image": "https://jesusrevivalforallnations.com/social/card-home.jpg",
+    "imageAlt": "Jesus Revival for All Nations, a church in Brampton, Ontario"
   },
   "pages": [
     {
       "path": "/",
-      "title": "Jesus Revival for All Nations | Brampton Church & Food Bank",
-      "description": "A Brampton church led by Rev. Dr. Irine Ashu: a home for worship, restoration and fellowship, with a food bank ministry serving 500+ people every week.",
-      "image": "https://jesusrevivalforallnations.com/social/home.jpg"
+      "title": "Jesus Revival for All Nations | Church in Brampton, Ontario",
+      "description": "Worship with us in Brampton: Sunday at 10 AM and Wednesday at 7 PM, 101 West Dr, Unit C2. A home for every nation, and a food bank open to everyone.",
+      "image": "https://jesusrevivalforallnations.com/social/card-home.jpg"
     },
     {
       "path": "/about",
-      "title": "About Us | Jesus Revival for All Nations, Brampton",
-      "description": "Who we are: a Brampton church where people of every nation find love, compassion, salvation, fellowship and union with their Creator.",
-      "image": "https://jesusrevivalforallnations.com/social/about.jpg"
+      "title": "About Our Church | Jesus Revival for All Nations",
+      "description": "Who we are, what we believe and what guides us: a Brampton church led by Rev. Dr. Irine Ashu where people of every nation find love and a family.",
+      "image": "https://jesusrevivalforallnations.com/social/card-about.jpg"
     },
     {
       "path": "/ministries",
-      "title": "Ministries | Bread of Life Food Bank & More | JRFAN",
-      "description": "Eight JRFAN ministries in Brampton: Bread of Life Food Bank, Revival Generation youth, Esther's Circle women, Golden Years Fellowship seniors and more.",
-      "image": "https://jesusrevivalforallnations.com/social/about.jpg"
+      "title": "Ministries and Food Bank in Brampton | JRFAN",
+      "description": "Bread of Life Food Bank, youth, women, seniors, pastoral care, praise nights and job skills: seven ministries of our Brampton church, open to you.",
+      "image": "https://jesusrevivalforallnations.com/social/card-ministries.jpg"
     },
     {
       "path": "/events",
-      "title": "Events & Services | Jesus Revival for All Nations",
-      "description": "Join us for powerful worship, inspiring messages and fellowship in Brampton. Experience the presence of God as we gather together.",
-      "image": "https://jesusrevivalforallnations.com/social/events.jpg"
+      "title": "Church Services in Brampton: Times and Directions | JRFAN",
+      "description": "Sunday service at 10 AM, Wednesday service at 7 PM, plus fasting and prayer, Christmas and the December 31 crossover service at 7 PM in Brampton.",
+      "image": "https://jesusrevivalforallnations.com/social/card-services.jpg"
     },
     {
       "path": "/media",
-      "title": "Media: Sermons & Worship | Jesus Revival for All Nations",
-      "description": "Sermons, worship and moments from Jesus Revival for All Nations in Brampton. Faith comes from hearing the message about Christ.",
-      "image": "https://jesusrevivalforallnations.com/social/media.jpg"
+      "title": "Watch, Read and Pray | Jesus Revival for All Nations",
+      "description": "Watch our services on YouTube, read today’s Bible verse and prayer, and follow a plan to read the whole Bible in one year or two.",
+      "image": "https://jesusrevivalforallnations.com/social/card-media.jpg"
     },
     {
       "path": "/giving",
-      "title": "Giving | Jesus Revival for All Nations",
-      "description": "Support the operations, programs and outreach of Jesus Revival for All Nations, including the food bank ministry serving our Brampton neighbours.",
-      "image": "https://jesusrevivalforallnations.com/social/giving.jpg"
+      "title": "Give to Our Church and Food Bank | JRFAN Brampton",
+      "description": "Give by Interac e-Transfer, bank transfer or cheque, offer equipment or give your time to our Brampton church and the Bread of Life Food Bank.",
+      "image": "https://jesusrevivalforallnations.com/social/card-giving.jpg"
     },
     {
       "path": "/giving/items-donation",
-      "title": "Donate Items | Jesus Revival for All Nations",
-      "description": "Help equip the ministry: donated equipment and essential items expand our reach, improve worship and help us serve our community better.",
-      "image": "https://jesusrevivalforallnations.com/social/items.jpg"
+      "title": "Give Equipment | Jesus Revival for All Nations",
+      "description": "Chairs, a screen, cameras, computers, canopies: see what our Brampton church needs and offer an item by email. We arrange the rest together.",
+      "image": "https://jesusrevivalforallnations.com/social/card-equipment.jpg"
     },
     {
       "path": "/giving/volunteer",
-      "title": "Volunteer | Jesus Revival for All Nations",
-      "description": "Use your gifts to serve God and your community: worship, serving families, youth, the food bank and more at Jesus Revival for All Nations.",
-      "image": "https://jesusrevivalforallnations.com/social/volunteer.jpg"
+      "title": "Volunteer With Us in Brampton | JRFAN",
+      "description": "Serve at the food bank, in worship, with children and youth, or in the media team. Tell us when you are free and we will find your place.",
+      "image": "https://jesusrevivalforallnations.com/social/card-volunteer.jpg"
     },
     {
       "path": "/contact",
-      "title": "Contact Us | Jesus Revival for All Nations, Brampton",
-      "description": "Get in touch with Jesus Revival for All Nations in Brampton. Send us a message and we will respond as soon as possible.",
-      "image": "https://jesusrevivalforallnations.com/social/contact.jpg"
+      "title": "Contact Us and Prayer Requests | JRFAN Brampton",
+      "description": "Send a message or a prayer request, call +1 (647) 803-5901, or visit us at 101 West Dr, Unit C2, Brampton, ON L6T 2J6. Map and directions here.",
+      "image": "https://jesusrevivalforallnations.com/social/card-contact.jpg"
     },
     {
       "path": "/founder-story",
-      "title": "Founder's Story: Rev. Dr. Irine Ashu | JRFAN",
-      "description": "Called by God as a child in Cameroon, Rev. Dr. Irine Ashu followed that call to Canada and founded Jesus Revival for All Nations.",
-      "image": "https://jesusrevivalforallnations.com/social/founder.jpg"
-    },
-    {
-      "path": "/leadership/rev-dr-irine-ashu",
-      "title": "Rev Dr. Irine Ashu, Lead Pastor | JRFAN",
-      "description": "Rev. Dr. Irine Ashu is the visionary lead pastor of Jesus Revival for All Nations. Called by God at the tender age of 8, she has dedicated her entire life…",
-      "image": "https://jesusrevivalforallnations.com/social/founder.jpg"
+      "title": "The Story of Rev. Dr. Irine Ashu | JRFAN",
+      "description": "Called by God at eight in Cameroon, Rev. Dr. Irine Ashu tells in her own words how she came to found Jesus Revival for All Nations in Canada.",
+      "image": "https://jesusrevivalforallnations.com/social/card-founder.jpg"
     }
   ]
 }

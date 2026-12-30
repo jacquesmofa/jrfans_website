@@ -1,0 +1,126 @@
+{
+ "oneYear": [
+  {
+   "period": "January",
+   "old": "Genesis 1 to 50, Exodus 1 to 12",
+   "new": "Matthew 1 to 22",
+   "songs": "Psalms 1 to 15"
+  },
+  {
+   "period": "February",
+   "old": "Exodus 13 to 40, Leviticus 1 to 27, Numbers 1 to 8",
+   "new": "Matthew 23 to 28, Mark 1 to 15",
+   "songs": "Psalms 16 to 30"
+  },
+  {
+   "period": "March",
+   "old": "Numbers 9 to 36, Deuteronomy 1 to 34",
+   "new": "Mark 16, Luke 1 to 21",
+   "songs": "Psalms 31 to 45"
+  },
+  {
+   "period": "April",
+   "old": "Joshua 1 to 24, Judges 1 to 21, Ruth 1 to 4, 1 Samuel 1 to 13",
+   "new": "Luke 22 to 24, John 1 to 19",
+   "songs": "Psalms 46 to 60"
+  },
+  {
+   "period": "May",
+   "old": "1 Samuel 14 to 31, 2 Samuel 1 to 24, 1 Kings 1 to 21",
+   "new": "John 20 to 21, Acts 1 to 19",
+   "songs": "Psalms 61 to 75"
+  },
+  {
+   "period": "June",
+   "old": "1 Kings 22, 2 Kings 1 to 25, 1 Chronicles 1 to 29, 2 Chronicles 1 to 7",
+   "new": "Acts 20 to 28, Romans 1 to 13",
+   "songs": "Psalms 76 to 90"
+  },
+  {
+   "period": "July",
+   "old": "2 Chronicles 8 to 36, Ezra 1 to 10, Nehemiah 1 to 13, Esther 1 to 10",
+   "new": "Romans 14 to 16, 1 Corinthians 1 to 16, 2 Corinthians 1 to 3",
+   "songs": "Psalms 91 to 106"
+  },
+  {
+   "period": "August",
+   "old": "Job 1 to 42, Ecclesiastes 1 to 12, Song of Solomon 1 to 8, Isaiah 1",
+   "new": "2 Corinthians 4 to 13, Galatians 1 to 6, Ephesians 1 to 5",
+   "songs": "Psalms 107 to 121"
+  },
+  {
+   "period": "September",
+   "old": "Isaiah 2 to 63",
+   "new": "Ephesians 6, Philippians 1 to 4, Colossians 1 to 4, 1 Thessalonians 1 to 5, 2 Thessalonians 1 to 3, 1 Timothy 1 to 5",
+   "songs": "Psalms 122 to 136"
+  },
+  {
+   "period": "October",
+   "old": "Isaiah 64 to 66, Jeremiah 1 to 52, Lamentations 1 to 5, Ezekiel 1 to 2",
+   "new": "1 Timothy 6, 2 Timothy 1 to 4, Titus 1 to 3, Philemon, Hebrews 1 to 13",
+   "songs": "Psalms 137 to 150, Proverbs 1"
+  },
+  {
+   "period": "November",
+   "old": "Ezekiel 3 to 48, Daniel 1 to 12, Hosea 1 to 5",
+   "new": "James 1 to 5, 1 Peter 1 to 5, 2 Peter 1 to 3, 1 John 1 to 5, 2 John, 3 John, Jude",
+   "songs": "Proverbs 2 to 16"
+  },
+  {
+   "period": "December",
+   "old": "Hosea 6 to 14, Joel 1 to 3, Amos 1 to 9, Obadiah, Jonah 1 to 4, Micah 1 to 7, Nahum 1 to 3, Habakkuk 1 to 3, Zephaniah 1 to 3, Haggai 1 to 2, Zechariah 1 to 14, Malachi 1 to 4",
+   "new": "Revelation 1 to 22",
+   "songs": "Proverbs 17 to 31"
+  }
+ ],
+ "twoYear": [
+  {
+   "period": "Year 1, January to March",
+   "old": "Genesis 1 to 50, Exodus 1 to 40, Leviticus 1 to 4",
+   "new": "Matthew 1 to 28, Mark 1 to 4",
+   "songs": "Psalms 1 to 23"
+  },
+  {
+   "period": "Year 1, April to June",
+   "old": "Leviticus 5 to 27, Numbers 1 to 36, Deuteronomy 1 to 34",
+   "new": "Mark 5 to 16, Luke 1 to 21",
+   "songs": "Psalms 24 to 45"
+  },
+  {
+   "period": "Year 1, July to September",
+   "old": "Joshua 1 to 24, Judges 1 to 21, Ruth 1 to 4, 1 Samuel 1 to 31, 2 Samuel 1 to 13",
+   "new": "Luke 22 to 24, John 1 to 21, Acts 1 to 9",
+   "songs": "Psalms 46 to 68"
+  },
+  {
+   "period": "Year 1, October to December",
+   "old": "2 Samuel 14 to 24, 1 Kings 1 to 22, 2 Kings 1 to 25, 1 Chronicles 1 to 29, 2 Chronicles 1 to 7",
+   "new": "Acts 10 to 28, Romans 1 to 13",
+   "songs": "Psalms 69 to 90"
+  },
+  {
+   "period": "Year 2, January to March",
+   "old": "2 Chronicles 8 to 36, Ezra 1 to 10, Nehemiah 1 to 13, Esther 1 to 10, Job 1 to 32",
+   "new": "Romans 14 to 16, 1 Corinthians 1 to 16, 2 Corinthians 1 to 13",
+   "songs": "Psalms 91 to 113"
+  },
+  {
+   "period": "Year 2, April to June",
+   "old": "Job 33 to 42, Ecclesiastes 1 to 12, Song of Solomon 1 to 8, Isaiah 1 to 63",
+   "new": "Galatians 1 to 6, Ephesians 1 to 6, Philippians 1 to 4, Colossians 1 to 4, 1 Thessalonians 1 to 5, 2 Thessalonians 1 to 3, 1 Timothy 1 to 5",
+   "songs": "Psalms 114 to 136"
+  },
+  {
+   "period": "Year 2, July to September",
+   "old": "Isaiah 64 to 66, Jeremiah 1 to 52, Lamentations 1 to 5, Ezekiel 1 to 33",
+   "new": "1 Timothy 6, 2 Timothy 1 to 4, Titus 1 to 3, Philemon, Hebrews 1 to 13, James 1 to 5, 1 Peter 1 to 5, 2 Peter 1",
+   "songs": "Psalms 137 to 150, Proverbs 1 to 8"
+  },
+  {
+   "period": "Year 2, October to December",
+   "old": "Ezekiel 34 to 48, Daniel 1 to 12, Hosea 1 to 14, Joel 1 to 3, Amos 1 to 9, Obadiah, Jonah 1 to 4, Micah 1 to 7, Nahum 1 to 3, Habakkuk 1 to 3, Zephaniah 1 to 3, Haggai 1 to 2, Zechariah 1 to 14, Malachi 1 to 4",
+   "new": "2 Peter 2 to 3, 1 John 1 to 5, 2 John, 3 John, Jude, Revelation 1 to 22",
+   "songs": "Proverbs 9 to 31"
+  }
+ ]
+}

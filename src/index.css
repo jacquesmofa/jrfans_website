@@ -1,8 +1,245 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-/* Decorative badges and slide-in animations must never make phones scroll sideways. */
-html,
-body {
-  overflow-x: clip;
+
+@layer base {
+  html {
+    scroll-padding-top: 96px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-mist font-sans text-[1.18rem] leading-[1.65] text-ink antialiased;
+    overflow-x: clip;
+    font-variant-numeric: lining-nums;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply m-0 font-display text-ink;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: #f2dfae;
+  }
+  :focus-visible {
+    outline: 3px solid #6c6ac4;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8;
+  }
+  .band {
+    @apply py-16 md:py-24;
+  }
+  .h-xl {
+    @apply font-extrabold leading-[0.98];
+    font-size: clamp(2.7rem, 6.2vw, 5.4rem);
+    letter-spacing: -0.015em;
+  }
+  .h-lg {
+    @apply font-bold leading-[1.06];
+    font-size: clamp(2.1rem, 4.1vw, 3.4rem);
+    letter-spacing: -0.01em;
+  }
+  .h-md {
+    @apply text-[1.6rem] font-bold leading-[1.2] md:text-[1.85rem];
+  }
+  .kicker {
+    @apply m-0 mb-3 text-[1.1rem] font-medium text-iris-700;
+  }
+  .lead {
+    @apply m-0 text-[1.28rem] leading-[1.6] text-ink-soft;
+  }
+  .verse {
+    @apply m-0 font-display italic leading-[1.42];
+  }
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-full border border-transparent px-7 py-3.5 text-[1.12rem] font-bold leading-none no-underline transition-colors duration-200;
+  }
+  .btn-sun {
+    @apply btn bg-sun-200 text-ink hover:bg-sun-400;
+  }
+  .btn-iris {
+    @apply btn bg-iris-500 text-white hover:bg-iris-700;
+  }
+  .btn-soft {
+    @apply btn bg-iris-100 text-iris-700 hover:bg-iris-200;
+  }
+  .btn-glass {
+    @apply btn border-white/45 bg-white/10 text-white backdrop-blur-sm hover:bg-white/25;
+  }
+  .link {
+    @apply font-bold text-iris-700 underline decoration-iris-200 decoration-2 underline-offset-4 transition-colors hover:decoration-iris-500;
+  }
+  .field {
+    @apply w-full rounded-2xl border border-iris-200 bg-cloud px-4 py-3 text-[1.12rem] text-ink outline-none transition-colors placeholder:text-ink-soft/70 focus:border-iris-500;
+  }
+
+  /*
+   * The church's signature, taken from its logo: rays of light coming down from above.
+   * Three soft tints of the logo's blue, yellow and red that fade into the page.
+   */
+  .rays {
+    position: relative;
+    isolation: isolate;
+  }
+  .rays::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    --x: 76%;
+    background: conic-gradient(
+      from 104deg at var(--x) 0,
+      transparent 0deg,
+      rgb(242 223 174 / 0.62) 6deg 13deg,
+      transparent 15deg 20deg,
+      rgb(203 203 237 / 0.7) 22deg 33deg,
+      transparent 35deg 41deg,
+      rgb(249 237 205 / 0.9) 43deg 51deg,
+      transparent 53deg 59deg,
+      rgb(226 226 246 / 0.95) 61deg 75deg,
+      transparent 77deg 84deg,
+      rgb(242 223 174 / 0.6) 86deg 94deg,
+      transparent 96deg 103deg,
+      rgb(203 203 237 / 0.62) 105deg 118deg,
+      transparent 120deg 127deg,
+      rgb(247 225 219 / 0.95) 129deg 142deg,
+      transparent 144deg
+    );
+    -webkit-mask-image: radial-gradient(125% 100% at var(--x) 0, transparent 2%, #000 24%, rgb(0 0 0 / 0.5) 52%, transparent 84%);
+    mask-image: radial-gradient(125% 100% at var(--x) 0, transparent 2%, #000 24%, rgb(0 0 0 / 0.5) 52%, transparent 84%);
+  }
+  .rays-left::before {
+    --x: 22%;
+  }
+
+  /* Home header: dim photos that breathe slowly. */
+  .slide {
+    transition: opacity 1.8s ease;
+  }
+  .slide.is-on img {
+    animation: drift 12s ease-out both;
+  }
+  @keyframes drift {
+    from {
+      transform: scale(1.07);
+    }
+  }
+  .hero-shade {
+    background:
+      linear-gradient(to right, rgb(24 22 41 / 0.72), rgb(24 22 41 / 0.28) 62%, rgb(24 22 41 / 0.12)),
+      linear-gradient(to top, rgb(24 22 41 / 0.72), transparent 45%, rgb(24 22 41 / 0.38));
+  }
+
+  /* An open Bible: two pages, the fold between them, and the edge of the pages underneath. */
+  .book {
+    @apply relative grid rounded-[14px] bg-cloud md:grid-cols-2;
+    box-shadow:
+      0 1px 0 #fff inset,
+      0 0 0 1px #e9e6f2,
+      0 5px 0 -1px #f1eff7,
+      0 6px 0 -1px #dfdbec,
+      0 10px 0 -2px #f1eff7,
+      0 11px 0 -2px #dfdbec,
+      0 44px 70px -46px rgb(74 72 143 / 0.55);
+  }
+  .page {
+    @apply relative px-7 py-9 sm:px-10 md:px-12 md:py-14;
+  }
+  @media (min-width: 768px) {
+    .page:first-child {
+      background: linear-gradient(to left, rgb(47 46 78 / 0.11), rgb(47 46 78 / 0.03) 7%, transparent 20%);
+    }
+    .page:last-child {
+      background: linear-gradient(to right, rgb(47 46 78 / 0.11), rgb(47 46 78 / 0.03) 7%, transparent 20%);
+    }
+  }
+  @media (max-width: 767px) {
+    .page + .page {
+      border-top: 1px solid #e9e6f2;
+    }
+  }
+
+  /* Photos: a light veil in the page's own colour, so they sit quietly on it. */
+  .veil {
+    @apply relative block overflow-hidden rounded-[22px] bg-iris-100;
+  }
+  .veil::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(200deg, rgb(246 245 250 / 0.16), rgb(108 106 196 / 0.12));
+  }
+
+  /* Header photo of the inner pages: fades out to the left, under the menu, and into the page below. */
+  .head-photo {
+    -webkit-mask-image: linear-gradient(to left, #000 20%, rgb(0 0 0 / 0.55) 60%, transparent), linear-gradient(to bottom, transparent 20px, rgb(0 0 0 / 0.16) 76px, #000 170px, #000 62%, transparent);
+    mask-image: linear-gradient(to left, #000 20%, rgb(0 0 0 / 0.55) 60%, transparent), linear-gradient(to bottom, transparent 20px, rgb(0 0 0 / 0.16) 76px, #000 170px, #000 62%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
+
+  details.ask > summary {
+    list-style: none;
+  }
+  details.ask > summary::-webkit-details-marker {
+    display: none;
+  }
+  details.ask .plus {
+    transition: transform 0.25s ease;
+  }
+  details.ask[open] .plus {
+    transform: rotate(45deg);
+  }
+}
+
+/* Sections settle into place as they arrive. Older browsers simply show them. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .rise {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Printing the reading plan prints only the plan. */
+@media print {
+  body.print-plan * {
+    visibility: hidden;
+  }
+  body.print-plan #reading-plan-sheet,
+  body.print-plan #reading-plan-sheet * {
+    visibility: visible;
+  }
+  body.print-plan #reading-plan-sheet {
+    position: absolute;
+    inset: 0 0 auto 0;
+  }
 }

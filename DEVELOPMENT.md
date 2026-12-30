@@ -1,43 +1,39 @@
 # Development notes: Jesus Revival for All Nations (JRFAN)
 
-Brampton church led by Rev. Irine Ashu, with a food bank ministry serving 500+ people weekly.
+Church in Brampton, Ontario, led by Rev. Dr. Irine Ashu, with the Bread of Life Food Bank.
 
-- Live domain: https://jesusrevivalforallnations.com (live and verified 11 Nov 2026; the old canonical jrfanscommunity.com was replaced everywhere)
-- Host: HostGator
-- Design and audience: see `brand-dna.md`. Placeholders: `PLACEHOLDERS.md` (create it when you find one).
+- Live site: https://jesusrevivalforallnations.com (host: HostGator)
+- Design: `brand-dna.md`. What is still missing: `PLACEHOLDERS.md`.
+- The whole site was redesigned and rewritten on 30 Dec 2026. The older version is in the git history (commit f947bfe).
 
-## Studio rules (Jacques' web studio: apply to every task)
-- This site must look custom-made for this client, never like a template. Never reuse another client's palette, font pairing, layout rhythm or signature element. No generic AI layout (centered hero + 3 icon cards + testimonial slider + CTA band) unless Jacques asks for it.
-- Read `brand-dna.md` in this repo before any design or content change. Items marked ❓ are not confirmed: ask, don't invent.
-- Real copy and real photos only. Never invent reviews, testimonials, statistics, people or partner logos. Every placeholder goes in `PLACEHOLDERS.md`.
-- Done means: `npm ci && npm run build` passes, you checked desktop and mobile yourself, alt text, AA contrast, page titles/descriptions, compressed images.
-- Push to the deploy branch only after the build passes and the change is verified (pushing deploys the live site). Never commit secrets.
-- Report to Jacques in plain language, no jargon, with the live link. Anything he must do himself (secrets, DNS, accounts): click-by-click steps.
-- Studio stack (zero recurring cost): client's own host via GitHub Actions FTP deploy; Cloudflare free in front; images in Cloudinary or the repo; video on YouTube or Mux (store the public Playback ID, never the Asset ID); forms via Web3Forms; editing via Pages CMS + Sveltia at `/admin`. No Vercel Hobby or Netlify for client sites.
-- Commits and pull requests: author is Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>. No co-author, session or tool attribution lines in commit messages or pull request descriptions (owner decision, 28 Nov 2026).
+## Studio rules
+- Custom-made for this client. Never reuse another client's palette, fonts, layout rhythm or signature.
+- Real copy and photos only. Never invent testimonials, figures, people, sermons or events. Missing information is left out of the page and listed in `PLACEHOLDERS.md`.
+- Done means: `npm ci && npm run build` passes, desktop, tablet and phone checked, alt text, AA contrast, page titles and descriptions, compressed images.
+- Pushing to `main` publishes the live site. Never commit secrets.
+- Commits: author Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>, no co-author, session or tool lines.
 
-## Stack and build
-- Originally a Readdy export: Vite + React + TypeScript + Tailwind + React Router, i18next installed.
-- Install and build: `npm ci && npm run build` → output in `out/`.
-- Dev preview: `npm run dev`.
-- Routes: `/`, `/about`, `/contact`, `/events`, `/founder-story`, `/giving`, `/giving/items-donation`, `/giving/volunteer`, `/leadership/:slug`, `/media`.
+## Stack
+- Vite, React 19, TypeScript, Tailwind 3, React Router. Fonts are in the project (@fontsource), nothing is loaded from outside except the Google map on the Contact page.
+- `npm ci && npm run build` writes `out/`: the site, one page per address with its own share preview (`scripts/social-pages.mjs`), then the full text of each page for search engines (`scripts/prerender.mjs`, uses Chrome).
+- `.github/workflows/deploy.yml`: push to `main`, build, upload to HostGator by FTP.
 
-## Deploy
-- `.github/workflows/deploy.yml`: push to `main` → build → FTP (secrets `HOSTGATOR_HOST`, `HOSTGATOR_USERNAME`, `HOSTGATOR_PASSWORD`).
+## Where things are
+| To change | File |
+|---|---|
+| Address, phone, email, social links, menu | `src/content/site.ts` |
+| Service times, food bank hours, yearly services, crossover announcement | `src/content/services.ts` |
+| Home page photos and verses | `src/content/hero.ts` |
+| Ministries | `src/content/ministries.json` |
+| Photo albums | `src/content/gallery.json` |
+| Daily devotions, reading plan | `src/content/devotions.json`, `reading-plan.json` |
+| Beliefs, values | `src/content/beliefs.json`, `values.json` |
+| Pastor's story | `src/content/founder-story.json` |
+| Page titles, descriptions, share pictures | `src/content/seo.json` |
 
-## Share previews and SEO (11 Nov 2026)
-- `src/content/seo.json`: title, description and share picture for all 18 addresses (9 pages + 9 leadership profiles). `SeoSync.tsx` applies it in the browser; `scripts/social-pages.mjs` (inside `npm run build`) writes one static page per address into `out/` plus `sitemap.xml`, so Facebook, WhatsApp, LinkedIn and X show the right preview.
-- Share cards `public/social/*.jpg` (indigo/gold, cross rising from a flame, Montserrat + Inter) and app icons `public/icon-*.png` replace the Readdy placeholders. No JRFAN-owned photos exist yet (the food bank section uses YOFOAM photos), so cards are used instead of photos.
-- `public/.htaccess`: https, clean addresses (a page and a folder can share a name: /giving and /giving/volunteer), per-page files, SPA fallback, caching.
-
-## Where things live
-- Pages: `src/pages/<page>/` (one folder per page, sections in `components/`). Routes: `src/router/`.
-- Text, images and links are mostly hard-coded inside the page components (`src/pages/<page>/components/*.tsx`).
-- Next studio step for this site: move client-facing content into `src/content/*.json` and wire up both editors (Pages CMS + Sveltia at `/admin`), exactly like `jacquesmofa/CAWAP` (see its DEVELOPMENT.md and `scripts/studio-tools/` for `extract.mjs`, `snapshot.mjs`, `compare.mjs`). Verify with before/after snapshots that visitors see no change.
-
-## Known issues (found 10 Nov 2026)
-- 121 Readdy AI placeholder image URLs (`readdy.ai/api/search-image`) are still in the code. Replace them with real photos and track the rest in `PLACEHOLDERS.md`.
-- Some forms post to Readdy's form service (`readdy.ai/api/form`). Move them to Web3Forms with the client's email (studio standard) and test that a message actually arrives.
-- Stripe/checkout code exists: check whether it is actually connected before telling anyone that payments work.
-- Same leadership as CAWAP and Sankofa (Rev. Irine Ashu): related but each site keeps its own look.
-- Design overlap with other clients: Stock Tailwind indigo + gold: no real identity yet.
+- Address, phone and hours are also in the Google data block of `index.html`: change both.
+- Share pictures: `node scripts/share-cards.mjs` writes `public/social/card-*.jpg` (run it after changing a title).
+- Photos: `public/media/`, WebP, each with a small `-sm.webp` copy; sizes in `src/content/photo-sizes.json`.
+- The crossover announcement on the home page disappears by itself on 1 January 2027 at 6 AM.
+- Forms (contact, volunteer, equipment) open the visitor's own email app with the message written. No outside form service.
+- `ScrollToTop.tsx`: every link opens the new page at the top; the Back button returns to the same place.

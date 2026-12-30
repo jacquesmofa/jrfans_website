@@ -14,6 +14,9 @@ AddType application/manifest+json .webmanifest
   RewriteCond %{HTTPS} !=on
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+  # The old profile page is now the founder's story
+  RewriteRule ^leadership(/.*)?$ /founder-story [R=301,L]
+
   # /about.html -> /about (one clean address per page)
   RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.html[\s?]
   RewriteCond %1 !(^|/)index$

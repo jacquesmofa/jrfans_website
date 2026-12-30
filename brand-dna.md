@@ -1,29 +1,35 @@
 # Brand DNA: Jesus Revival for All Nations (JRFAN)
 
-**Status: DRAFT, extracted from the current site on 10 Nov 2026. Not yet approved by the client.**
-Everything marked ❓ must come from the client or Jacques. Method: the studio's brand-dna.md (PRO Website Builder project).
+**Status: redesigned 30 Dec 2026 on the owner's direction: very light colours that blend into the background, dim photos of the Bible and the cross on the home page, a very small footer, nothing floating on the side.**
 
-## 1. DNA brief
-1. **Who they are:** Brampton church led by Rev. Irine Ashu, with a food bank ministry serving 500+ people weekly.
-   **Who they serve:** ❓ confirm (current site suggests the audience above).
-   **What visitors must do:** attend a service/event, give (money or items), volunteer, watch media.
-2. **Personality:** ❓ 3 adjectives they ARE: ___, ___, ___ / 2 they are NOT: ___, ___.
-3. **Cultural and visual roots:** Revival church; food bank ministry; Rev. Irine Ashu's founder story. ❓ Church imagery and colours that mean something to them.
-4. **References:** ❓ 3 sites they love (and exactly what about each) + 1 they dislike.
-5. **Real assets:** ❓ logo files (vector), brand colours/fonts already in use (print, signage, social), real photos and video. Current site: 121 Readdy placeholder image URLs.
+## Who
+- **Church** in Brampton led by Rev. Dr. Irine Ashu. People of every nation; food bank open to all.
+- **Visitors must be able to:** come to a service, watch online, ask for prayer, come to the food bank, give, volunteer.
+- **It is:** welcoming, reverent, hopeful. **It is not:** loud, flashy.
 
-## 2. Design system (current, as built; to be approved or replaced)
-| Colour | Role today |
-|---|---|
-| `#4F46E5` | stock indigo (primary) |
-| `#D4AF37` | gold |
-| `#DC2626` | fire red |
+## Colours: the logo's red, yellow and indigo, softened until they are light
+| Name | Value | Use |
+|---|---|---|
+| mist | #F6F5FA | page (never pure white) |
+| cloud | #FCFCFE | cards, footer |
+| ink / soft | #2F2E4E / #57567A | text |
+| iris 50 / 100 / 500 / 700 | #EEEEFA / #E2E2F6 / #6C6AC4 / #4A488F | bands, soft buttons, main button, links |
+| sun 100 / 200 | #F9EDCD / #F2DFAE | service times, Give button |
+| ember 100 | #F7E1DB | announcements |
 
-- **Type:** Montserrat (display), Inter (body)
-- **Layout rhythm / shape language / imagery / motion:** ❓ not defined yet (Readdy defaults).
-- **Signature moment:** ❓ none yet. Must be one element only this brand has.
-- **Overlap with other clients:** Stock Tailwind indigo + gold: no real identity yet.
+Never use the full-strength red, yellow or purple of the logo as a background.
 
-## 3. Before launch
-- Could this site be mistaken for any other client's site? If yes, push the signature moment, type and imagery further.
-- All placeholders replaced or listed in `PLACEHOLDERS.md`.
+## Type
+Alegreya (titles 700/800, Bible verses in italic) and Alegreya Sans (text). A calligraphic book face, for a church built on the Word.
+
+## Signature: the light and the book
+1. **Rays of light** from the logo, very pale, falling from the top of a section (`.rays`).
+2. **An open Bible** as a layout: the verse on the left page, the prayer on the right (`.book`), a new page every day.
+
+## Photos
+- Home page: open Bibles and crosses at sunset or in the dark, always low brightness with a dark overlay.
+- Elsewhere: the church's own community first, then Black worshippers, families and seniors. No AI pictures, no captions.
+- Header photos of inner pages fade into the page on every side.
+
+## Logo
+The round emblem alone (`public/brand/icon-*.png`, `logo-disc.webp`) is the browser icon, phone icon and menu logo.
