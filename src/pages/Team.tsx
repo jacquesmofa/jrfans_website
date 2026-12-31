@@ -26,25 +26,64 @@ function Lead({ p }: { p: Person }) {
   );
 }
 
-function People({ people }: { people: Person[] }) {
+const Watch = ({ p }: { p: Person }) =>
+  p.url ? (
+    <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-soft mt-5 whitespace-nowrap !px-5 sm:!px-7">
+      <Icon name="youtube" /> {p.urlLabel}
+    </a>
+  ) : null;
+
+/** People whose portrait we do not have yet: the name and the role, in a quiet line. */
+function Names({ people }: { people: Person[] }) {
+  if (!people.length) return null;
   return (
-    <ul className="m-0 list-none border-t border-iris-200 p-0">
+    <ul className="m-0 mt-10 list-none border-t border-iris-200 p-0 md:mt-12">
       {people.map((p) => (
-        <li key={p.name} className="flex flex-wrap items-center gap-x-8 gap-y-4 border-b border-iris-200 py-7 md:py-8">
-          {p.photo && <Photo src={p.photo} alt={p.name} sizes="120px" className="h-[120px] w-[96px] rounded-2xl object-cover object-top" />}
-          <div className="min-w-[14rem] flex-1">
-            <h3 className="text-[1.75rem] font-bold leading-tight md:text-[2.1rem]">{p.name}</h3>
-            <p className="m-0 mt-1 font-bold text-iris-700">{p.role}</p>
-            {p.text && <p className="m-0 mt-2 max-w-[34rem]">{p.text}</p>}
-          </div>
-          {p.url && (
-            <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-soft shrink-0">
-              <Icon name="youtube" /> {p.urlLabel}
-            </a>
-          )}
+        <li key={p.name} className="border-b border-iris-200 py-6">
+          <h3 className="text-[1.6rem] font-bold leading-tight">{p.name}</h3>
+          <p className="m-0 mt-1 font-bold text-iris-700">{p.role}</p>
+          <Watch p={p} />
         </li>
       ))}
     </ul>
+  );
+}
+
+function Portraits({ people }: { people: Person[] }) {
+  return (
+    <>
+      <ul className="m-0 grid list-none grid-cols-2 gap-x-4 gap-y-9 p-0 md:gap-x-6 lg:grid-cols-4">
+        {people.filter((p) => p.photo).map((p) => (
+          <li key={p.name}>
+            <Photo src={p.photo!} alt={p.name} sizes="(min-width: 1024px) 280px, 46vw" className="aspect-[4/5] w-full rounded-[22px] object-cover" />
+            <h3 className="mt-4 text-[1.3rem] font-bold leading-tight md:text-[1.55rem]">{p.name}</h3>
+            <p className="m-0 mt-1 font-bold text-iris-700">{p.role}</p>
+          </li>
+        ))}
+      </ul>
+      <Names people={people.filter((p) => !p.photo)} />
+    </>
+  );
+}
+
+function Leaders({ people }: { people: Person[] }) {
+  return (
+    <>
+      <ul className="m-0 grid list-none gap-10 p-0 lg:grid-cols-2 lg:gap-14">
+        {people.filter((p) => p.photo).map((p) => (
+          <li key={p.name} className="grid grid-cols-[0.8fr_1fr] items-center gap-5 sm:gap-8">
+            <Photo src={p.photo!} alt={p.name} sizes="(min-width: 1024px) 260px, 44vw" className="aspect-[4/5] w-full rounded-[22px] object-cover" />
+            <div>
+              <h3 className="text-[1.45rem] font-bold leading-tight md:text-[1.9rem]">{p.name}</h3>
+              <p className="m-0 mt-1 font-bold text-iris-700">{p.role}</p>
+              {p.text && <p className="m-0 mt-3 hidden sm:block">{p.text}</p>}
+              <Watch p={p} />
+            </div>
+          </li>
+        ))}
+      </ul>
+      <Names people={people.filter((p) => !p.photo)} />
+    </>
   );
 }
 
@@ -62,7 +101,7 @@ export default function Team() {
           <Lead p={lead} />
           {others.length > 0 && (
             <div className="mt-14 md:mt-20">
-              <People people={others} />
+              <Portraits people={others} />
             </div>
           )}
         </div>
@@ -81,7 +120,7 @@ export default function Team() {
       </section>
       {worship.people.length > 0 && (
         <section className="wrap py-16 md:py-24">
-          <People people={worship.people} />
+          <Leaders people={worship.people} />
         </section>
       )}
     </>
