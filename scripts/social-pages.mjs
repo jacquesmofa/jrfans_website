@@ -18,11 +18,13 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { albumPages, drawPreviews, photoPages } from './gallery-pages.mjs';
 
 const root = process.cwd();
 const outDir = path.resolve(root, process.argv[2] || (fs.existsSync(path.join(root, 'dist/index.html')) && !fs.existsSync(path.join(root, 'out/index.html')) ? 'dist' : 'out'));
 const seoFile = path.join(root, 'src/content/seo.json');
 const seo = JSON.parse(fs.readFileSync(seoFile, 'utf8'));
+seo.pages.push(...albumPages, ...photoPages);
 const site = seo.site;
 if (!site?.url || !site?.name) throw new Error('seo.json: site.url and site.name are required');
 const siteUrl = site.url.replace(/\/+$/, '');
@@ -62,7 +64,7 @@ function headBlock(page) {
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
     `<meta name="robots" content="${robots}" />`,
-    page.noindex ? '' : `<link rel="canonical" href="${esc(url)}" />`,
+    page.noindex ? '' : `<link rel="canonical" href="${esc(urlFor(page.canonical || page.path))}" />`,
     `<meta property="og:type" content="${page.type || (page.path === '/' ? 'website' : 'website')}" />`,
     `<meta property="og:site_name" content="${esc(site.name)}" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
@@ -109,7 +111,7 @@ for (const page of seo.pages) {
 
 // sitemap.xml: every listed page that is not noindex.
 const today = new Date().toISOString().slice(0, 10);
-const urls = seo.pages.filter((p) => p?.path && !p.noindex && !p.path.includes(':') && !p.path.includes('*'));
+const urls = seo.pages.filter((p) => p?.path && !p.noindex && !p.canonical && !p.path.includes(':') && !p.path.includes('*'));
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<!-- Generated from src/content/seo.json on every build. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls
   .map((p) => {
     const img = abs(p.image || (p.path === '/' ? site.image : ''));
@@ -124,4 +126,5 @@ let robots = fs.existsSync(robotsFile) ? fs.readFileSync(robotsFile, 'utf8') : '
 robots = robots.replace(/^Sitemap:.*$/gim, '').replace(/\n{3,}/g, '\n\n').trimEnd();
 fs.writeFileSync(robotsFile, `${robots}\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
+await drawPreviews(outDir);
 console.log(`social-pages: ${written.length} pages with their own share preview, sitemap.xml with ${urls.length} addresses (${siteUrl})`);

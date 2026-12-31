@@ -14,8 +14,8 @@ const freshVisit = () => (performance.getEntriesByType('navigation')[0] as Perfo
 export default function ScrollToTop() {
   const { pathname, hash, key, state } = useLocation();
   const type = useNavigationType();
-  // A choice inside the same page (another photo album) does not move the page.
-  const stay = type === 'REPLACE' && Boolean((state as { stay?: boolean } | null)?.stay);
+  // A choice inside the same page (another album, a photo opened large) does not move the page.
+  const stay = type !== 'POP' && Boolean((state as { stay?: boolean } | null)?.stay);
   // The page on screen. Empty while a position is being restored, so nothing overwrites it.
   const current = useRef('');
   const first = useRef(true);

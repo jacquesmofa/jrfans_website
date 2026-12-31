@@ -4,6 +4,7 @@
       "slug": "worship",
       "title": "Worship",
       "when": "2026",
+      "share": "Worship at Jesus Revival: see the photos",
       "photos": [
         {
           "src": "/media/church/worship-01.webp",
@@ -71,6 +72,7 @@
       "slug": "word",
       "title": "The Word",
       "when": "",
+      "share": "The Word at Jesus Revival: see the photos",
       "photos": [
         {
           "src": "/media/church/word-01.webp",
@@ -154,6 +156,7 @@
       "slug": "praise",
       "title": "Praise and worship",
       "when": "November 2025",
+      "share": "Praise and worship: see the photos",
       "photos": [
         {
           "src": "/media/church/praise-01.webp",
@@ -217,6 +220,7 @@
       "slug": "crossover",
       "title": "Crossover night",
       "when": "December 31, 2025",
+      "share": "Crossover night by candlelight: see the photos",
       "photos": [
         {
           "src": "/media/church/crossover-01.webp",
@@ -276,6 +280,7 @@
       "slug": "christmas",
       "title": "Christmas together",
       "when": "December 2025",
+      "share": "Christmas together: see the photos",
       "photos": [
         {
           "src": "/media/church/christmas-01.webp",
@@ -339,6 +344,7 @@
       "slug": "family",
       "title": "Our church family",
       "when": "",
+      "share": "Our church family: see the photos",
       "photos": [
         {
           "src": "/media/church/family-01.webp",
@@ -422,6 +428,7 @@
       "slug": "food-bank",
       "title": "Bread of Life Food Bank",
       "when": "",
+      "share": "Bread of Life Food Bank: see the photos",
       "photos": [
         {
           "src": "/media/community/distribution-day.webp",
@@ -440,35 +447,35 @@
           "alt": "A volunteer holding a tray of fresh eggs"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-55-isiqm7.webp",
+          "src": "/media/photos/food-bank-05.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-1-zbt3iy.webp",
+          "src": "/media/photos/food-bank-06.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-6-ozgdq6.webp",
+          "src": "/media/photos/food-bank-07.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-57-xa5kmm.webp",
+          "src": "/media/photos/food-bank-08.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-58-fmpcgw.webp",
+          "src": "/media/photos/food-bank-09.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-ane7je.webp",
+          "src": "/media/photos/food-bank-10.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-59-1-o5ubxm.webp",
+          "src": "/media/photos/food-bank-11.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         },
         {
-          "src": "/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03.webp",
+          "src": "/media/photos/food-bank-12.webp",
           "alt": "Boxes, produce and volunteers on a food bank day"
         }
       ]

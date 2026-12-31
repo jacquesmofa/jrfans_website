@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { ALBUMS, describe, find } from '../content/gallery';
 import seo from '../content/seo.json';
 
 // Keeps the tab title, Google description and share tags in step with the current page.
@@ -17,11 +18,19 @@ function setMeta(attr: 'name' | 'property', key: string, value: string) {
   el.setAttribute('content', value);
 }
 
+/** An album, or one photo inside it: same words as scripts/social-pages.mjs. */
+function galleryPage(path: string): Page | undefined {
+  if (!path.startsWith('/gallery/')) return undefined;
+  const { album, photo } = find(path.slice(9));
+  const a = ALBUMS[album];
+  return { path: `/gallery/${a.slug}`, title: `${a.share} | JRFAN`, description: describe(a.photos[photo ?? 0].alt), image: `${seo.site.url}/social/photo/${a.slug}.jpg` };
+}
+
 export default function SeoSync() {
   const { pathname } = useLocation();
   useEffect(() => {
     const path = pathname.replace(/\/+$/, '') || '/';
-    const page = (seo.pages as Page[]).find((p) => p.path === path) ?? (seo.pages as Page[])[0];
+    const page = (seo.pages as Page[]).find((p) => p.path === path) ?? galleryPage(path) ?? (seo.pages as Page[])[0];
     const url = seo.site.url + (page.path === '/' ? '/' : page.path);
     const image = page.image || seo.site.image;
     const imageAlt = page.imageAlt || seo.site.imageAlt;

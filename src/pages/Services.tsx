@@ -38,7 +38,7 @@ export default function Services() {
             <p className="mb-0 mt-5">
               For the next dates, <a className="link" href={SITE.phoneLink}>call us</a> or <Link className="link" to="/contact#write">write to us</Link>.
             </p>
-            <Link to="/gallery?album=crossover" aria-label="See the photos of crossover night" className="veil mt-9 max-w-[420px]">
+            <Link to="/gallery/crossover" aria-label="See the photos of crossover night" className="veil mt-9 max-w-[420px]">
               <Photo src="/media/church/crossover-04.webp" alt="Women and children in white praying by candlelight on crossover night" sizes="(min-width: 1024px) 420px, 92vw" className="aspect-[3/2] w-full object-cover" />
             </Link>
           </div>

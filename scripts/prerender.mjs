@@ -15,6 +15,7 @@
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
+import { albumPages } from './gallery-pages.mjs';
 
 const root = process.cwd();
 const outDir = path.resolve(root, process.argv[2] || 'out');
@@ -63,7 +64,7 @@ await context.route('**/*', (route) => {
 
 let done = 0;
 const failed = [];
-const jobs = seo.pages;
+const jobs = [...seo.pages, ...albumPages];
 // Four pages at a time.
 let next = 0;
 async function worker() {

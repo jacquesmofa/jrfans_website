@@ -50,7 +50,10 @@ const PAGES: Record<string, { get: Load }> = {
 };
 
 /** Fetches the code of the address being opened, before the ready-made page is replaced. */
-export const prepare = () => (PAGES[window.location.pathname.replace(/\/+$/, '') || '/'] ?? NotFound).get().catch(() => undefined);
+export const prepare = () => {
+  const path = window.location.pathname.replace(/\/+$/, '') || '/';
+  return (PAGES[path] ?? (path.startsWith('/gallery/') ? GalleryPage : NotFound)).get().catch(() => undefined);
+};
 
 export default function App() {
   return (
@@ -70,7 +73,7 @@ export default function App() {
             <Route path="/ministries" element={<Ministries />} />
             <Route path="/events" element={<Services />} />
             <Route path="/media" element={<Media />} />
-            <Route path="/gallery" element={<GalleryPage />} />
+            <Route path="/gallery/:id?" element={<GalleryPage />} />
             <Route path="/giving" element={<Giving />} />
             <Route path="/giving/items-donation" element={<Items />} />
             <Route path="/giving/volunteer" element={<Volunteer />} />

@@ -201,7 +201,7 @@ function FoodBank() {
             <Photo src="/media/community/packing-food-bags.webp" alt="Volunteers packing rows of paper food bags" sizes="(min-width: 1024px) 25vw, 50vw" className="aspect-square w-full object-cover" />
           </span>
           <span className="rise veil col-span-6">
-            <Photo src="/media/photos/whatsapp-image-2026-11-08-at-18-45-56-zx5a03.webp" alt="Boxes of fruit, vegetables and groceries ready for a food bank day" sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[2.1/1] w-full object-cover" />
+            <Photo src="/media/photos/food-bank-12.webp" alt="Boxes of fruit, vegetables and groceries ready for a food bank day" sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[2.1/1] w-full object-cover" />
           </span>
         </div>
       </div>

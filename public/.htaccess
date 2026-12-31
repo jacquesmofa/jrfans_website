@@ -14,6 +14,13 @@ AddType application/manifest+json .webmanifest
   RewriteCond %{HTTPS} !=on
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+  # The address of a bare photo (/media/church/worship-19.webp), opened by a person or read by WhatsApp and the like,
+  # leads to that photo inside the gallery, with its preview. Photos inside our own pages are not affected.
+  RewriteCond %{HTTP_ACCEPT} text/html [OR]
+  RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|TelegramBot|Slackbot|Discordbot|SkypeUriPreview) [NC]
+  RewriteCond %{DOCUMENT_ROOT}/gallery/$1.html -f
+  RewriteRule ^media/(?:church|community|photos)/(.+?)(?:-sm)?\.webp$ /gallery/$1 [R=302,L]
+
   # The old profile page is now the founder's story
   RewriteRule ^leadership(/.*)?$ /founder-story [R=301,L]
 
