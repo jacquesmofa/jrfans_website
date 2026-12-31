@@ -73,6 +73,9 @@ export default function Services() {
       <section className="rays band overflow-hidden">
         <div className="wrap">
           <h2 className="h-lg mb-10">Your first visit</h2>
+          <div className="veil mb-12">
+            <Photo src="/media/church/word-06.webp" alt="The church hall during a service, with the words Welcome to Jesus Revival for All Nations on the wall" sizes="(min-width: 1280px) 1180px, 92vw" className="aspect-[4/3] w-full object-cover object-top md:aspect-[2.2/1]" />
+          </div>
           <dl className="m-0 grid gap-x-14 gap-y-8 md:grid-cols-3">
             {EXPECT.map(([t, d]) => (
               <div key={t}>

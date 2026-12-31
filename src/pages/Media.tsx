@@ -78,7 +78,7 @@ function ReadingPlan() {
 export default function Media() {
   return (
     <>
-      <PageHead title="Watch, read and pray" text="Our services and messages are on our own channels. Choose the one you use.">
+      <PageHead title="Watch, read and pray" text="Our services and messages are on our own channels. Choose the one you use." image="/media/church/word-01.webp" focus="50% 20%">
         <SocialIcons named />
       </PageHead>
       <section className="band">
