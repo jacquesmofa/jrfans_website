@@ -26,6 +26,7 @@ export const NAV = [
   { to: '/team', label: 'Our team' },
   { to: '/ministries', label: 'Ministries' },
   { to: '/events', label: 'Services' },
+  { to: '/gallery', label: 'Gallery' },
   { to: '/media', label: 'Watch and read' },
   { to: '/contact', label: 'Contact' },
 ];

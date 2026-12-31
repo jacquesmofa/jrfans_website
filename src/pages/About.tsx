@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import PageHead from '../components/layout/PageHead';
+import Affirmation from '../components/ui/Affirmation';
 import Icon from '../components/ui/Icon';
 import Photo from '../components/ui/Photo';
 import beliefs from '../content/beliefs.json';
@@ -65,6 +66,8 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      <Affirmation />
 
       <section className="band">
         <div className="wrap grid items-center gap-12 md:grid-cols-[1.1fr_0.9fr] md:gap-20">

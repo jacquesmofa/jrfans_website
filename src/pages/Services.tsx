@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import PageHead from '../components/layout/PageHead';
+import Photo from '../components/ui/Photo';
 import { FOOD_BANK, SEASONAL, WEEKLY } from '../content/services';
 import { SITE } from '../content/site';
 
@@ -12,7 +13,7 @@ const EXPECT = [
 export default function Services() {
   return (
     <>
-      <PageHead title="Come as you are" text="Two services every week in Brampton, and special gatherings through the year." image="/media/photos/stock-7520351.webp" focus="60% 40%">
+      <PageHead title="Come as you are" text="Two services every week in Brampton, and special gatherings through the year." image="/media/church/worship-08.webp" focus="50% 8%">
         <a href={SITE.directions} target="_blank" rel="noopener noreferrer" className="btn-iris">
           Get directions
         </a>
@@ -37,6 +38,9 @@ export default function Services() {
             <p className="mb-0 mt-5">
               For the next dates, <a className="link" href={SITE.phoneLink}>call us</a> or <Link className="link" to="/contact#write">write to us</Link>.
             </p>
+            <Link to="/gallery?album=crossover" aria-label="See the photos of crossover night" className="veil mt-9 max-w-[420px]">
+              <Photo src="/media/church/crossover-04.webp" alt="Women and children in white praying by candlelight on crossover night" sizes="(min-width: 1024px) 420px, 92vw" className="aspect-[3/2] w-full object-cover" />
+            </Link>
           </div>
           <ul className="m-0 list-none border-t border-iris-200 p-0">
             {SEASONAL.map((s) => (

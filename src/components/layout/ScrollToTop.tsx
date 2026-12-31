@@ -12,8 +12,10 @@ const freshVisit = () => (performance.getEntriesByType('navigation')[0] as Perfo
  * The Back button returns to where the visitor was.
  */
 export default function ScrollToTop() {
-  const { pathname, hash, key } = useLocation();
+  const { pathname, hash, key, state } = useLocation();
   const type = useNavigationType();
+  // A choice inside the same page (another photo album) does not move the page.
+  const stay = type === 'REPLACE' && Boolean((state as { stay?: boolean } | null)?.stay);
   // The page on screen. Empty while a position is being restored, so nothing overwrites it.
   const current = useRef('');
   const first = useRef(true);
@@ -36,6 +38,10 @@ export default function ScrollToTop() {
       return type === 'POP' ? y : 0;
     };
     const place = slot(pathname, key);
+    if (stay) {
+      current.current = place;
+      return;
+    }
     const y = first.current && freshVisit() ? 0 : Number(sessionStorage.getItem(place) ?? 0);
     first.current = false;
     current.current = '';
@@ -65,7 +71,7 @@ export default function ScrollToTop() {
       current.current = '';
       STOPS.forEach((e) => window.removeEventListener(e, stop));
     };
-  }, [pathname, hash, key, type]);
+  }, [pathname, hash, key, type, stay]);
 
   return null;
 }

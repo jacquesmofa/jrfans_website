@@ -25,7 +25,8 @@ Church in Brampton, Ontario, led by Rev. Dr. Irine Ashu, with the Bread of Life 
 | Service times, food bank hours, yearly services, crossover announcement | `src/content/services.ts` |
 | Home page photos and verses | `src/content/hero.ts` |
 | Ministries | `src/content/ministries.json` |
-| Photo albums | `src/content/gallery.json` |
+| Gallery page (/gallery) albums | `src/content/gallery.json` (photos in `public/media/church/`, sizes in `photo-sizes.json`) |
+| The affirmation (home, About, Watch and read) | `src/content/affirmation.ts` |
 | Today's word (366 pages: verse, message, prayer, declaration) | `src/content/devotions/<month>.json`, calendar rule in `src/content/daily.ts` |
 | Reading plan | `src/content/reading-plan.json` |
 | Team page: add a name and it appears | `src/content/team.ts` |
@@ -36,6 +37,8 @@ Church in Brampton, Ontario, led by Rev. Dr. Irine Ashu, with the Bread of Life 
 - Address, phone and hours are also in the Google data block of `index.html`: change both.
 - Share pictures: `node scripts/share-cards.mjs` writes `public/social/card-*.jpg` (run it after changing a title).
 - Photos: `public/media/`, WebP, each with a small `-sm.webp` copy; sizes in `src/content/photo-sizes.json`.
+- `public/media/church/`: the church's own photos (Nov 2025 to Nov 2026), chosen from the hard drive the church lent. The originals are not in the repository. An album opens directly with `/gallery?album=crossover` (or praise, christmas, family, food-bank).
+- Children are shown in groups or with an adult only. If someone asks for a photo to be removed: delete its line in `gallery.json`, its two files, and search the project for its name.
 - Address: 101 West Drive, Unit 7 (moved from Unit C2, 30 Dec 2026). The map and the directions use the exact door (43.70803, -79.73083) marked by the owner: Google's own pin for Unit 7 is on the other side of the building.
 - Today's word: the visitor's own date decides the page, and it turns by itself at midnight. Pages move by seven days inside their month every year, so a date brings the same page again only after 27 years or more. January 1 and December 24, 25, 30 and 31 keep their page. "Read today" goes through all 1,189 chapters, starting with Matthew 1 on 1 January 2027.
 - Bible text: New King James Version, copied word for word from the owner's PDF (451 verses). The publisher's notice allows up to 1,000 verses with the credit line shown under the book. Never publish the whole NKJV text on the site: chapters link to Bible Gateway.

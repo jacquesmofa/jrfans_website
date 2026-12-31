@@ -26,6 +26,7 @@ const Team = page(() => import('./pages/Team'));
 const Ministries = page(() => import('./pages/Ministries'));
 const Services = page(() => import('./pages/Services'));
 const Media = page(() => import('./pages/Media'));
+const GalleryPage = page(() => import('./pages/GalleryPage'));
 const Giving = page(() => import('./pages/Giving'));
 const Items = page(() => import('./pages/Items'));
 const Volunteer = page(() => import('./pages/Volunteer'));
@@ -40,6 +41,7 @@ const PAGES: Record<string, { get: Load }> = {
   '/ministries': Ministries,
   '/events': Services,
   '/media': Media,
+  '/gallery': GalleryPage,
   '/giving': Giving,
   '/giving/items-donation': Items,
   '/giving/volunteer': Volunteer,
@@ -68,6 +70,7 @@ export default function App() {
             <Route path="/ministries" element={<Ministries />} />
             <Route path="/events" element={<Services />} />
             <Route path="/media" element={<Media />} />
+            <Route path="/gallery" element={<GalleryPage />} />
             <Route path="/giving" element={<Giving />} />
             <Route path="/giving/items-donation" element={<Items />} />
             <Route path="/giving/volunteer" element={<Volunteer />} />

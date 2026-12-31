@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import Affirmation from '../components/ui/Affirmation';
 import Icon from '../components/ui/Icon';
 import OpenBook from '../components/ui/OpenBook';
 import Photo from '../components/ui/Photo';
@@ -243,6 +244,36 @@ function MinistryIndex() {
   );
 }
 
+const MOMENTS: [string, string, string][] = [
+  ['/media/church/worship-01.webp', 'Two singers lead worship on the blue stage', 'col-span-6 md:col-span-7 aspect-[3/2]'],
+  ['/media/church/family-02.webp', 'A man, a woman and a little girl with a birthday cake', 'col-span-6 md:col-span-5 aspect-[3/2] md:aspect-auto'],
+  ['/media/church/worship-05.webp', 'A drummer in a white shirt playing during the service', 'col-span-3 md:col-span-4 aspect-square md:aspect-[4/3]'],
+  ['/media/church/family-03.webp', 'Two women in bright dresses smiling side by side', 'col-span-3 md:col-span-4 aspect-square md:aspect-[4/3]'],
+  ['/media/church/christmas-01.webp', 'A full hall sharing the Christmas dinner', 'col-span-6 md:col-span-4 aspect-[2/1] md:aspect-[4/3]'],
+];
+
+function Moments() {
+  return (
+    <section className="band">
+      <div className="wrap">
+        <div className="mb-10 flex flex-col items-start gap-5 md:flex-row md:items-end md:justify-between">
+          <h2 className="h-lg max-w-[14ch]">Life in our church</h2>
+          <Link to="/gallery" className="btn-soft shrink-0">
+            See all our photos
+          </Link>
+        </div>
+        <div className="grid grid-cols-6 gap-3 md:grid-cols-12 md:gap-4">
+          {MOMENTS.map(([src, alt, cell]) => (
+            <Link key={src} to="/gallery" aria-label={`Open the gallery: ${alt}`} className={`rise veil group ${cell}`}>
+              <Photo src={src} alt="" sizes="(min-width: 768px) 50vw, 100vw" className="absolute inset-0 h-full w-full object-cover object-[50%_30%] transition-transform duration-700 group-hover:scale-[1.03]" />
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Prayer() {
   return (
     <section className="relative isolate overflow-hidden bg-iris-900 text-white">
@@ -278,9 +309,11 @@ export default function Home() {
       <Hero />
       <Welcome />
       <Pastor />
+      <Affirmation />
       <Today />
       <FoodBank />
       <MinistryIndex />
+      <Moments />
       <Prayer />
       <Follow />
     </>

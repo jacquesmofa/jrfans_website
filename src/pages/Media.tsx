@@ -1,18 +1,11 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import PageHead from '../components/layout/PageHead';
-import Gallery from '../components/ui/Gallery';
+import Affirmation from '../components/ui/Affirmation';
 import Icon from '../components/ui/Icon';
 import OpenBook from '../components/ui/OpenBook';
 import SocialIcons from '../components/ui/SocialIcons';
 import plan from '../content/reading-plan.json';
-
-const AFFIRMATION = [
-  'I am Christ’s, the seed of Abraham, an heir according to the promise of God.',
-  'I have been redeemed to reign over all forces of darkness.',
-  'I have the right to govern the kingdom of God as His joint heir.',
-  'I was created to be a channel, so I must flourish in all I do.',
-  'I am blessed to be a blessing.',
-];
 
 function ReadingPlan() {
   const [two, setTwo] = useState(false);
@@ -94,24 +87,14 @@ export default function Media() {
           <OpenBook browse />
         </div>
       </section>
+      <Affirmation />
       <ReadingPlan />
-      <section className="band">
-        <div className="wrap">
-          <h2 className="h-lg mb-8">Photos</h2>
-          <Gallery />
-        </div>
-      </section>
-      <section className="rays overflow-hidden">
-        <div className="wrap py-20 md:py-28">
-          <h2 className="h-lg">Our affirmation</h2>
-          <div className="verse mt-8 max-w-[46rem] space-y-3 text-[1.5rem] md:text-[1.8rem]">
-            {AFFIRMATION.map((a) => (
-              <p key={a} className="m-0">
-                {a}
-              </p>
-            ))}
-            <p className="m-0 pt-3 font-bold not-italic text-iris-700">Blessed assurance, Jesus is mine.</p>
-          </div>
+      <section className="rays rays-left overflow-hidden">
+        <div className="wrap flex flex-col items-start gap-7 py-16 md:flex-row md:items-end md:justify-between md:py-24">
+          <h2 className="h-lg max-w-[14ch]">See our church family</h2>
+          <Link to="/gallery" className="btn-iris shrink-0">
+            Open the photo gallery
+          </Link>
         </div>
       </section>
     </>

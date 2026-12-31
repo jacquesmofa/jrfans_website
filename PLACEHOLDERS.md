@@ -6,10 +6,11 @@ Nothing below is shown to visitors as a blank: missing information is simply lef
 - [ ] End time of the crossover service (7:00 PM start confirmed 30 Dec 2026) and time of the Christmas service.
 - [ ] Dates of the fasting and prayer days when they are set (`src/content/services.ts`).
 - [ ] Pastor's doctorate: her story says PhD in Ministry; an older text said Theology. The site only says "Rev. Dr." outside her own story.
-- [ ] Team page (/team): names, roles and real photos of the pastors, elders, worship leaders and coordinators. Only Rev. Dr. Irine Ashu is shown until then. Names on the older site, to confirm: docs/hidden-leaders-seo.json.
+- [ ] Team page: a photo of each person (Pastor Collette, Pastor Beverly Thompson, Elder Stanley, Pastor Bill Jay, Brittley Mokube, Iloh Nnayah) and Pastor Collette's family name. Names and roles given by the owner on 30 Dec 2026; Kevin Eemeka has left.
+- [ ] Consent of the parents for the photos with children, and of anyone who prefers not to appear (/gallery).
 - [ ] Real testimonials, with written consent.
 - [ ] Links to the best messages on YouTube, if they should be listed on the Watch page.
-- [ ] Photos of a real Sunday service and of the youth, seniors and business groups.
+- [ ] Real photos of the seniors, Peace Within and Kingdom Builders groups.
 - [ ] Interac e-Transfer: confirm that automatic deposit is on for jrfanscommunity@gmail.com. The security answer is public on the site, so automatic deposit is the safe setting.
 - [ ] A free Web3Forms key made with the church's email, if forms should arrive without the visitor's email app.
 - [ ] A short donor package (PDF) to send to companies and foundations that ask.
@@ -23,6 +24,7 @@ Nothing below is shown to visitors as a blank: missing information is simply lef
 - No outreach program for now: removed from ministries and photo albums.
 
 ## Illustrative stock photos (free Pexels licence), to replace with the church's own
-- Home header (eleven photos: worship, Bibles, crosses), the worship band on the team page and the prayer band.
-- Ministries: seniors, Peace Within, All Nations Praise Night, Kingdom Builders.
-- Services page header; equipment page header; part of the Church Life album.
+- Home header: eight of eleven photos (Bibles, crosses, worship). Three are the church's own. The prayer band.
+- Ministries: seniors, Peace Within, Kingdom Builders.
+- Equipment page header.
+- The gallery has no stock photo: every picture there is the church's own.

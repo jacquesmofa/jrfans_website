@@ -1,11 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import data from '../../content/gallery.json';
 import Icon from './Icon';
 import Photo, { ratioOf } from './Photo';
 
-/** Photo albums. The title says what the pictures are; tap one to see it large. */
+/** Photo albums. The title says what the pictures are; tap one to see it large. An album has its own address: /gallery?album=christmas */
 export default function Gallery() {
-  const [tab, setTab] = useState(0);
+  const [query, setQuery] = useSearchParams();
+  const tab = Math.max(0, data.albums.findIndex((a) => a.slug === query.get('album')));
+  const setTab = (i: number) => setQuery(i ? { album: data.albums[i].slug } : {}, { replace: true, state: { stay: true } });
   const [open, setOpen] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const album = data.albums[tab];
@@ -21,13 +24,17 @@ export default function Gallery() {
 
   return (
     <div>
-      <div className="mb-8 flex flex-wrap gap-2.5" role="group" aria-label="Albums">
+      <div className="mb-8 flex flex-wrap gap-2 md:gap-2.5" role="group" aria-label="Albums">
         {data.albums.map((a, i) => (
-          <button key={a.slug} type="button" aria-pressed={i === tab} onClick={() => setTab(i)} className={`btn !px-6 ${i === tab ? 'bg-iris-500 text-white' : 'bg-iris-100 text-iris-700 hover:bg-iris-200'}`}>
+          <button key={a.slug} type="button" aria-pressed={i === tab} onClick={() => setTab(i)} className={`btn !px-4 !py-2.5 !text-[1.02rem] md:!px-6 md:!py-3.5 md:!text-[1.12rem] ${i === tab ? 'bg-iris-500 text-white' : 'bg-iris-100 text-iris-700 hover:bg-iris-200'}`}>
             {a.title}
           </button>
         ))}
       </div>
+      <h2 className="h-md mb-7">
+        {album.title}
+        {album.when && <span className="ml-3 font-sans text-[1.15rem] font-medium text-ink-soft">{album.when}</span>}
+      </h2>
       <div className="flex flex-wrap gap-2.5 md:gap-3.5">
         {album.photos.map((p, i) => {
           const r = Math.min(2, Math.max(0.72, ratioOf(p.src)));

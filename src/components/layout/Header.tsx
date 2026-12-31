@@ -30,19 +30,19 @@ export default function Header() {
       <div className="wrap flex h-[76px] items-center justify-between gap-6">
         <Link to="/" className="flex items-center gap-3 no-underline" aria-label={`${SITE.name}, home`}>
           <img src="/brand/logo-disc.webp" alt="" width={52} height={52} className="h-[50px] w-[50px]" />
-          <span className="font-display text-[1.25rem] font-bold leading-[1.05]">
+          <span className="whitespace-nowrap font-display text-[1.25rem] font-bold leading-[1.05]">
             Jesus Revival
             <span className="block text-[1rem] font-medium">For All Nations</span>
           </span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex xl:gap-1">
           {NAV.map((n) => (
             <NavLink
               key={n.to}
               to={n.to}
               className={({ isActive }) =>
-                `rounded-full px-4 py-2 text-[1.08rem] font-medium no-underline transition-colors ${isActive ? 'bg-iris-100 text-iris-700' : overPhoto ? 'hover:bg-white/15' : 'hover:bg-iris-50'}`
+                `whitespace-nowrap rounded-full px-2.5 py-2 text-[1.02rem] font-medium xl:px-4 xl:text-[1.08rem] no-underline transition-colors ${isActive ? 'bg-iris-100 text-iris-700' : overPhoto ? 'hover:bg-white/15' : 'hover:bg-iris-50'}`
               }
             >
               {n.label}

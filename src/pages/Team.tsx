@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import PageHead from '../components/layout/PageHead';
+import Icon from '../components/ui/Icon';
 import Photo from '../components/ui/Photo';
 import { TEAM, type Person } from '../content/team';
 
@@ -27,12 +28,20 @@ function Lead({ p }: { p: Person }) {
 
 function People({ people }: { people: Person[] }) {
   return (
-    <ul className="m-0 mt-12 grid list-none gap-x-8 gap-y-10 p-0 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="m-0 list-none border-t border-iris-200 p-0">
       {people.map((p) => (
-        <li key={p.name}>
-          {p.photo && <Photo src={p.photo} alt={p.name} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 46vw, 92vw" className="mb-5 aspect-[4/5] w-full rounded-[22px] object-cover object-top" />}
-          <h3 className="text-[1.5rem] font-bold leading-tight">{p.name}</h3>
-          <p className="m-0 mt-1 text-ink-soft">{p.role}</p>
+        <li key={p.name} className="flex flex-wrap items-center gap-x-8 gap-y-4 border-b border-iris-200 py-7 md:py-8">
+          {p.photo && <Photo src={p.photo} alt={p.name} sizes="120px" className="h-[120px] w-[96px] rounded-2xl object-cover object-top" />}
+          <div className="min-w-[14rem] flex-1">
+            <h3 className="text-[1.75rem] font-bold leading-tight md:text-[2.1rem]">{p.name}</h3>
+            <p className="m-0 mt-1 font-bold text-iris-700">{p.role}</p>
+            {p.text && <p className="m-0 mt-2 max-w-[34rem]">{p.text}</p>}
+          </div>
+          {p.url && (
+            <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-soft shrink-0">
+              <Icon name="youtube" /> {p.urlLabel}
+            </a>
+          )}
         </li>
       ))}
     </ul>
@@ -51,12 +60,16 @@ export default function Team() {
           <h2 className="h-lg">{pastors.title}</h2>
           <p className="lead mb-12 mt-4 max-w-[34rem]">{pastors.text}</p>
           <Lead p={lead} />
-          {others.length > 0 && <People people={others} />}
+          {others.length > 0 && (
+            <div className="mt-14 md:mt-20">
+              <People people={others} />
+            </div>
+          )}
         </div>
       </section>
 
       <section id={worship.id} className="relative isolate overflow-hidden bg-iris-900 text-white">
-        <Photo src="/media/photos/stock-12044265.webp" alt="" className="absolute inset-0 -z-20 h-full w-full object-cover brightness-[0.8]" style={{ objectPosition: '60% 40%' }} />
+        <Photo src="/media/church/praise-03.webp" alt="" className="absolute inset-0 -z-20 h-full w-full object-cover brightness-[0.8]" style={{ objectPosition: '60% 40%' }} />
         <div aria-hidden="true" className="hero-shade absolute inset-0 -z-10" />
         <div className="wrap py-24 md:py-36">
           <h2 className="h-lg max-w-[14ch] text-white">{worship.title}</h2>
@@ -67,7 +80,7 @@ export default function Team() {
         </div>
       </section>
       {worship.people.length > 0 && (
-        <section className="wrap pb-20 md:pb-28">
+        <section className="wrap py-16 md:py-24">
           <People people={worship.people} />
         </section>
       )}
