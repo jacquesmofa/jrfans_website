@@ -4,10 +4,10 @@ import sizes from '../../content/photo-sizes.json';
 const SIZES = sizes as unknown as Record<string, [number, number, number]>;
 export const ratioOf = (src: string) => (SIZES[src] ? SIZES[src][0] / SIZES[src][1] : 4 / 3);
 
-type Props = { src: string; alt: string; sizes?: string; className?: string; style?: CSSProperties; priority?: boolean };
+type Props = { src: string; alt: string; sizes?: string; className?: string; style?: CSSProperties; priority?: boolean; eager?: boolean };
 
 /** A photo of this site, with its small copy for phones. */
-export default function Photo({ src, alt, sizes: shown = '100vw', className, style, priority = false }: Props) {
+export default function Photo({ src, alt, sizes: shown = '100vw', className, style, priority = false, eager = priority }: Props) {
   const s = SIZES[src];
   return (
     <img
@@ -17,7 +17,7 @@ export default function Photo({ src, alt, sizes: shown = '100vw', className, sty
       width={s?.[0]}
       height={s?.[1]}
       alt={alt}
-      loading={priority ? 'eager' : 'lazy'}
+      loading={eager ? 'eager' : 'lazy'}
       decoding="async"
       {...(priority ? { fetchPriority: 'high' as const } : {})}
       className={className}

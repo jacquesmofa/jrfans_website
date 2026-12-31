@@ -39,7 +39,7 @@ export default function Services() {
               For the next dates, <a className="link" href={SITE.phoneLink}>call us</a> or <Link className="link" to="/contact#write">write to us</Link>.
             </p>
             <Link to="/gallery/crossover" aria-label="See the photos of crossover night" className="veil mt-9 max-w-[420px]">
-              <Photo src="/media/church/crossover-04.webp" alt="Women and children in white praying by candlelight on crossover night" sizes="(min-width: 1024px) 420px, 92vw" className="aspect-[3/2] w-full object-cover" />
+              <Photo src="/media/church/crossover-04.webp" alt="Crossover night" sizes="(min-width: 1024px) 420px, 92vw" className="aspect-[3/2] w-full object-cover" />
             </Link>
           </div>
           <ul className="m-0 list-none border-t border-iris-200 p-0">

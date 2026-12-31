@@ -38,6 +38,8 @@ Church in Brampton, Ontario, led by Rev. Dr. Irine Ashu, with the Bread of Life 
 - Share pictures: `node scripts/share-cards.mjs` writes `public/social/card-*.jpg` (run it after changing a title).
 - Photos: `public/media/`, WebP, each with a small `-sm.webp` copy; sizes in `src/content/photo-sizes.json`.
 - `public/media/church/`: the church's own photos (Nov 2025 to Nov 2026), chosen from the hard drive the church lent. The originals are not in the repository. An album opens directly with `/gallery/crossover` (or worship, word, praise, christmas, family, food-bank), a photo with `/gallery/crossover-01` (its file name).
+- Nothing is ever written about the people in a photo (no "a singer", "a preacher"): only the album and the photo's number. A shared link says the gallery, the church and the address, nothing else (owner's decision, 30 Dec 2026).
+- Large photos: swipe, trackpad, wheel, mouse pull, arrows and keys all move one photo (`Gallery.tsx`).
 - Sharing: every album and photo has its own page and picture preview, made at build time by `scripts/gallery-pages.mjs`. The "100+ photos" mark is `scripts/assets/more-photos.png`. The address of a bare image file leads to its gallery page (`.htaccess`).
 - Children are shown in groups or with an adult only. If someone asks for a photo to be removed: delete its line in `gallery.json`, its two files, and search the project for its name.
 - Address: 101 West Drive, Unit 7 (moved from Unit C2, 30 Dec 2026). The map and the directions use the exact door (43.70803, -79.73083) marked by the owner: Google's own pin for Unit 7 is on the other side of the building.

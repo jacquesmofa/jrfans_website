@@ -245,11 +245,11 @@ function MinistryIndex() {
 }
 
 const MOMENTS: [string, string, string][] = [
-  ['/media/church/worship-01.webp', 'Two singers lead worship on the blue stage', 'col-span-6 md:col-span-7 aspect-[3/2]'],
-  ['/media/church/family-02.webp', 'A man, a woman and a little girl with a birthday cake', 'col-span-6 md:col-span-5 aspect-[3/2] md:aspect-auto'],
-  ['/media/church/worship-05.webp', 'A drummer in a white shirt playing during the service', 'col-span-3 md:col-span-4 aspect-square md:aspect-[4/3]'],
-  ['/media/church/family-03.webp', 'Two women in bright dresses smiling side by side', 'col-span-3 md:col-span-4 aspect-square md:aspect-[4/3]'],
-  ['/media/church/christmas-01.webp', 'A full hall sharing the Christmas dinner', 'col-span-6 md:col-span-4 aspect-[2/1] md:aspect-[4/3]'],
+  ['/media/church/worship-01.webp', 'Worship', 'col-span-6 md:col-span-7 aspect-[3/2]'],
+  ['/media/church/family-02.webp', 'Our church family', 'col-span-6 md:col-span-5 aspect-[3/2] md:aspect-auto'],
+  ['/media/church/worship-05.webp', 'Worship, another photo', 'col-span-3 md:col-span-4 aspect-square md:aspect-[4/3]'],
+  ['/media/church/family-03.webp', 'Our church family, another photo', 'col-span-3 md:col-span-4 aspect-square md:aspect-[4/3]'],
+  ['/media/church/christmas-01.webp', 'Christmas together', 'col-span-6 md:col-span-4 aspect-[2/1] md:aspect-[4/3]'],
 ];
 
 function Moments() {

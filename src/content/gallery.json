@@ -4,480 +4,155 @@
       "slug": "worship",
       "title": "Worship",
       "when": "2026",
-      "share": "Worship at Jesus Revival: see the photos",
       "photos": [
-        {
-          "src": "/media/church/worship-01.webp",
-          "alt": "Two singers lead worship on the blue stage, one with her hand raised"
-        },
-        {
-          "src": "/media/church/worship-02.webp",
-          "alt": "Singers lead the church in song while a child looks on"
-        },
-        {
-          "src": "/media/church/worship-21.webp",
-          "alt": "A woman in red African dress laughs with joy while a singer leads"
-        },
-        {
-          "src": "/media/church/worship-03.webp",
-          "alt": "Three singers in front of the sparkling curtain"
-        },
-        {
-          "src": "/media/church/worship-05.webp",
-          "alt": "A drummer in a white shirt playing during the service"
-        },
-        {
-          "src": "/media/church/worship-06.webp",
-          "alt": "The congregation, seen from the back, during worship"
-        },
-        {
-          "src": "/media/church/worship-08.webp",
-          "alt": "Two singers with their hands lifted in praise"
-        },
-        {
-          "src": "/media/church/worship-22.webp",
-          "alt": "A bass guitarist plays in the sunlight"
-        },
-        {
-          "src": "/media/church/worship-09.webp",
-          "alt": "Drums, keyboard and bass guitar playing together"
-        },
-        {
-          "src": "/media/church/worship-10.webp",
-          "alt": "Two singers share a moment of worship at the pulpit"
-        },
-        {
-          "src": "/media/church/worship-11.webp",
-          "alt": "The church family listening to the message"
-        },
-        {
-          "src": "/media/church/worship-14.webp",
-          "alt": "Men and women stand together in prayer"
-        },
-        {
-          "src": "/media/church/worship-23.webp",
-          "alt": "The church standing in worship, some with hands lifted"
-        },
-        {
-          "src": "/media/church/worship-19.webp",
-          "alt": "A singer in a white jacket leads with two others behind him"
-        },
-        {
-          "src": "/media/church/worship-20.webp",
-          "alt": "A drummer at the full drum set"
-        }
+        "/media/church/worship-01.webp",
+        "/media/church/worship-02.webp",
+        "/media/church/worship-21.webp",
+        "/media/church/worship-03.webp",
+        "/media/church/worship-05.webp",
+        "/media/church/worship-06.webp",
+        "/media/church/worship-08.webp",
+        "/media/church/worship-22.webp",
+        "/media/church/worship-09.webp",
+        "/media/church/worship-10.webp",
+        "/media/church/worship-11.webp",
+        "/media/church/worship-14.webp",
+        "/media/church/worship-23.webp",
+        "/media/church/worship-19.webp",
+        "/media/church/worship-20.webp"
       ]
     },
     {
       "slug": "word",
       "title": "The Word",
       "when": "",
-      "share": "The Word at Jesus Revival: see the photos",
       "photos": [
-        {
-          "src": "/media/church/word-01.webp",
-          "alt": "A preacher smiles at the pulpit in front of the sparkling curtain"
-        },
-        {
-          "src": "/media/church/worship-04.webp",
-          "alt": "A preacher in bright African print raises her hand as she speaks"
-        },
-        {
-          "src": "/media/church/word-02.webp",
-          "alt": "A preacher points to the church as he speaks beside the Jesus Revival banner"
-        },
-        {
-          "src": "/media/church/word-03.webp",
-          "alt": "A preacher in light blue looks across the church as she speaks"
-        },
-        {
-          "src": "/media/church/worship-12.webp",
-          "alt": "A preacher with a headwrap and coral beads"
-        },
-        {
-          "src": "/media/church/word-04.webp",
-          "alt": "A preacher in a patterned black jacket speaks with energy"
-        },
-        {
-          "src": "/media/church/word-06.webp",
-          "alt": "The church listens to the message under the words Welcome to Jesus Revival for All Nations"
-        },
-        {
-          "src": "/media/church/worship-16.webp",
-          "alt": "A preacher in an orange jacket at the pulpit"
-        },
-        {
-          "src": "/media/church/word-05.webp",
-          "alt": "A preacher in black smiles as he reads at the pulpit"
-        },
-        {
-          "src": "/media/church/word-07.webp",
-          "alt": "A preacher in purple African print reads at the pulpit"
-        },
-        {
-          "src": "/media/church/worship-13.webp",
-          "alt": "A preacher laughs with her arms open wide"
-        },
-        {
-          "src": "/media/church/word-08.webp",
-          "alt": "A preacher in green speaks at the pulpit between red flowers"
-        },
-        {
-          "src": "/media/church/worship-15.webp",
-          "alt": "A woman in red and black African dress prays at the microphone"
-        },
-        {
-          "src": "/media/church/word-09.webp",
-          "alt": "A preacher in light blue stands beside the pulpit"
-        },
-        {
-          "src": "/media/church/worship-17.webp",
-          "alt": "A preacher in white at the pulpit"
-        },
-        {
-          "src": "/media/church/word-10.webp",
-          "alt": "Four people share the stage around the pulpit"
-        },
-        {
-          "src": "/media/church/worship-18.webp",
-          "alt": "A woman in blue and gold print speaks at the microphone"
-        },
-        {
-          "src": "/media/church/word-11.webp",
-          "alt": "A preacher in light blue speaks from the heart"
-        },
-        {
-          "src": "/media/church/worship-07.webp",
-          "alt": "A preacher in light blue speaks with open hands"
-        }
+        "/media/church/word-01.webp",
+        "/media/church/worship-04.webp",
+        "/media/church/word-02.webp",
+        "/media/church/word-03.webp",
+        "/media/church/worship-12.webp",
+        "/media/church/word-04.webp",
+        "/media/church/word-06.webp",
+        "/media/church/worship-16.webp",
+        "/media/church/word-05.webp",
+        "/media/church/word-07.webp",
+        "/media/church/worship-13.webp",
+        "/media/church/word-08.webp",
+        "/media/church/worship-15.webp",
+        "/media/church/word-09.webp",
+        "/media/church/worship-17.webp",
+        "/media/church/word-10.webp",
+        "/media/church/worship-18.webp",
+        "/media/church/word-11.webp",
+        "/media/church/worship-07.webp"
       ]
     },
     {
       "slug": "praise",
       "title": "Praise and worship",
       "when": "November 2025",
-      "share": "Praise and worship: see the photos",
       "photos": [
-        {
-          "src": "/media/church/praise-01.webp",
-          "alt": "Four singers on stage in front of the Jesus Revival banner"
-        },
-        {
-          "src": "/media/church/praise-02.webp",
-          "alt": "Women and men singing and dancing among white chairs"
-        },
-        {
-          "src": "/media/church/praise-03.webp",
-          "alt": "Drums, bass guitar and keyboard in front of a golden curtain"
-        },
-        {
-          "src": "/media/church/praise-04.webp",
-          "alt": "A singer lifts her hand under blue light"
-        },
-        {
-          "src": "/media/church/praise-05.webp",
-          "alt": "Four musicians playing together"
-        },
-        {
-          "src": "/media/church/praise-06.webp",
-          "alt": "Singers on the blue stage"
-        },
-        {
-          "src": "/media/church/praise-07.webp",
-          "alt": "A drummer and a bass guitarist"
-        },
-        {
-          "src": "/media/church/praise-08.webp",
-          "alt": "A singer raises his hand to heaven under green light"
-        },
-        {
-          "src": "/media/church/praise-09.webp",
-          "alt": "Three singers lead a song"
-        },
-        {
-          "src": "/media/church/praise-10.webp",
-          "alt": "A drummer bent over his drums in warm light"
-        },
-        {
-          "src": "/media/church/praise-11.webp",
-          "alt": "A musician at the keyboard beside red and white flowers"
-        },
-        {
-          "src": "/media/church/praise-12.webp",
-          "alt": "A woman in pink standing in worship"
-        },
-        {
-          "src": "/media/church/praise-13.webp",
-          "alt": "A bass guitarist in front of a golden curtain"
-        },
-        {
-          "src": "/media/church/praise-14.webp",
-          "alt": "A woman in a headwrap smiling with joy"
-        }
+        "/media/church/praise-01.webp",
+        "/media/church/praise-02.webp",
+        "/media/church/praise-03.webp",
+        "/media/church/praise-04.webp",
+        "/media/church/praise-05.webp",
+        "/media/church/praise-06.webp",
+        "/media/church/praise-07.webp",
+        "/media/church/praise-08.webp",
+        "/media/church/praise-09.webp",
+        "/media/church/praise-10.webp",
+        "/media/church/praise-11.webp",
+        "/media/church/praise-12.webp",
+        "/media/church/praise-13.webp",
+        "/media/church/praise-14.webp"
       ]
     },
     {
       "slug": "crossover",
       "title": "Crossover night",
       "when": "December 31, 2025",
-      "share": "Crossover night by candlelight: see the photos",
       "photos": [
-        {
-          "src": "/media/church/crossover-01.webp",
-          "alt": "A woman worships with her face lifted and a candle in her hand"
-        },
-        {
-          "src": "/media/church/crossover-02.webp",
-          "alt": "People sing by candlelight as the year ends"
-        },
-        {
-          "src": "/media/church/crossover-03.webp",
-          "alt": "A man sings with three lit candles in his hand"
-        },
-        {
-          "src": "/media/church/crossover-04.webp",
-          "alt": "Women and children in white praying by candlelight"
-        },
-        {
-          "src": "/media/church/crossover-05.webp",
-          "alt": "A woman in white with her arms open, holding a candle"
-        },
-        {
-          "src": "/media/church/crossover-06.webp",
-          "alt": "A smiling couple holding candles, one singing"
-        },
-        {
-          "src": "/media/church/crossover-07.webp",
-          "alt": "A man prays with a candle in each hand"
-        },
-        {
-          "src": "/media/church/crossover-08.webp",
-          "alt": "A smiling woman holding a candle"
-        },
-        {
-          "src": "/media/church/crossover-09.webp",
-          "alt": "The preacher stretches out her hand under strings of lights"
-        },
-        {
-          "src": "/media/church/crossover-10.webp",
-          "alt": "A woman prays with her hand on her heart and a candle"
-        },
-        {
-          "src": "/media/church/crossover-11.webp",
-          "alt": "A keyboard player singing beside the stage"
-        },
-        {
-          "src": "/media/church/crossover-12.webp",
-          "alt": "Worshippers with candles beside the Christmas tree"
-        },
-        {
-          "src": "/media/church/crossover-13.webp",
-          "alt": "The drums, dressed with a green garland"
-        }
+        "/media/church/crossover-01.webp",
+        "/media/church/crossover-02.webp",
+        "/media/church/crossover-03.webp",
+        "/media/church/crossover-04.webp",
+        "/media/church/crossover-05.webp",
+        "/media/church/crossover-06.webp",
+        "/media/church/crossover-07.webp",
+        "/media/church/crossover-08.webp",
+        "/media/church/crossover-09.webp",
+        "/media/church/crossover-10.webp",
+        "/media/church/crossover-11.webp",
+        "/media/church/crossover-12.webp",
+        "/media/church/crossover-13.webp"
       ]
     },
     {
       "slug": "christmas",
       "title": "Christmas together",
       "when": "December 2025",
-      "share": "Christmas together: see the photos",
       "photos": [
-        {
-          "src": "/media/church/christmas-01.webp",
-          "alt": "A full hall sharing the Christmas dinner"
-        },
-        {
-          "src": "/media/church/christmas-02.webp",
-          "alt": "A family in matching red and black pyjamas by the Christmas tree"
-        },
-        {
-          "src": "/media/church/christmas-03.webp",
-          "alt": "Three women and three children dressed up on a red staircase"
-        },
-        {
-          "src": "/media/church/christmas-04.webp",
-          "alt": "Two men smile as one receives a gift bag"
-        },
-        {
-          "src": "/media/church/christmas-05.webp",
-          "alt": "Children receive their Christmas gift bags"
-        },
-        {
-          "src": "/media/church/christmas-06.webp",
-          "alt": "A man holding a small child receives a gift bag"
-        },
-        {
-          "src": "/media/church/christmas-07.webp",
-          "alt": "Two women with a gift bag beside the Christmas tree"
-        },
-        {
-          "src": "/media/church/christmas-08.webp",
-          "alt": "A singer in a red shirt under strings of lights"
-        },
-        {
-          "src": "/media/church/christmas-09.webp",
-          "alt": "Two women smile together beside the balloons"
-        },
-        {
-          "src": "/media/church/christmas-10.webp",
-          "alt": "Young people in red checked shirts at the dinner table"
-        },
-        {
-          "src": "/media/church/christmas-11.webp",
-          "alt": "A woman in a Santa hat receives a gift bag"
-        },
-        {
-          "src": "/media/church/christmas-12.webp",
-          "alt": "Two musicians at their keyboards beside winter flowers"
-        },
-        {
-          "src": "/media/community/christmas-blessing.webp",
-          "alt": "Two women in Santa hats sharing a gift"
-        },
-        {
-          "src": "/media/community/christmas-gifts-tree.webp",
-          "alt": "Christmas tree surrounded by gift bags"
-        }
+        "/media/church/christmas-01.webp",
+        "/media/church/christmas-02.webp",
+        "/media/church/christmas-03.webp",
+        "/media/church/christmas-04.webp",
+        "/media/church/christmas-05.webp",
+        "/media/church/christmas-06.webp",
+        "/media/church/christmas-07.webp",
+        "/media/church/christmas-08.webp",
+        "/media/church/christmas-09.webp",
+        "/media/church/christmas-10.webp",
+        "/media/church/christmas-11.webp",
+        "/media/church/christmas-12.webp",
+        "/media/community/christmas-blessing.webp",
+        "/media/community/christmas-gifts-tree.webp"
       ]
     },
     {
       "slug": "family",
       "title": "Our church family",
       "when": "",
-      "share": "Our church family: see the photos",
       "photos": [
-        {
-          "src": "/media/church/family-01.webp",
-          "alt": "A couple kneels as the church prays for a baby"
-        },
-        {
-          "src": "/media/church/family-02.webp",
-          "alt": "A man, a woman and a little girl with a birthday cake"
-        },
-        {
-          "src": "/media/church/family-03.webp",
-          "alt": "Two women in bright dresses smiling side by side"
-        },
-        {
-          "src": "/media/church/family-04.webp",
-          "alt": "A minister prays for a sleeping baby in pink"
-        },
-        {
-          "src": "/media/church/family-05.webp",
-          "alt": "Women wearing flower garlands stand together"
-        },
-        {
-          "src": "/media/church/family-06.webp",
-          "alt": "Two men and a woman smile after the service"
-        },
-        {
-          "src": "/media/church/family-07.webp",
-          "alt": "A laughing woman holds a little girl with a bow in her hair"
-        },
-        {
-          "src": "/media/church/family-08.webp",
-          "alt": "The church gathers in prayer around a baby"
-        },
-        {
-          "src": "/media/church/family-10.webp",
-          "alt": "A child receives a flower garland"
-        },
-        {
-          "src": "/media/church/family-11.webp",
-          "alt": "A warm handshake to welcome a visitor"
-        },
-        {
-          "src": "/media/church/family-12.webp",
-          "alt": "A woman and four young people together"
-        },
-        {
-          "src": "/media/church/family-13.webp",
-          "alt": "Friends share food and drinks around a table"
-        },
-        {
-          "src": "/media/church/family-14.webp",
-          "alt": "Prayer over the women of the church"
-        },
-        {
-          "src": "/media/church/family-15.webp",
-          "alt": "Two women lean on each other in friendship"
-        },
-        {
-          "src": "/media/church/family-16.webp",
-          "alt": "Two women and a boy smile together"
-        },
-        {
-          "src": "/media/community/community-celebration.webp",
-          "alt": "Church family celebrating together in the hall"
-        },
-        {
-          "src": "/media/community/women-in-african-attire.webp",
-          "alt": "Women in bright African dress sitting together"
-        },
-        {
-          "src": "/media/community/fathers-day.webp",
-          "alt": "Fathers sharing gifts on Father’s Day"
-        },
-        {
-          "src": "/media/community/youth-group.webp",
-          "alt": "Children and teenagers cheering together"
-        }
+        "/media/church/family-01.webp",
+        "/media/church/family-02.webp",
+        "/media/church/family-03.webp",
+        "/media/church/family-04.webp",
+        "/media/church/family-05.webp",
+        "/media/church/family-06.webp",
+        "/media/church/family-07.webp",
+        "/media/church/family-08.webp",
+        "/media/church/family-10.webp",
+        "/media/church/family-11.webp",
+        "/media/church/family-12.webp",
+        "/media/church/family-13.webp",
+        "/media/church/family-14.webp",
+        "/media/church/family-15.webp",
+        "/media/church/family-16.webp",
+        "/media/community/community-celebration.webp",
+        "/media/community/women-in-african-attire.webp",
+        "/media/community/fathers-day.webp",
+        "/media/community/youth-group.webp"
       ]
     },
     {
       "slug": "food-bank",
       "title": "Bread of Life Food Bank",
       "when": "",
-      "share": "Bread of Life Food Bank: see the photos",
       "photos": [
-        {
-          "src": "/media/community/distribution-day.webp",
-          "alt": "Families waiting outside on a food distribution day"
-        },
-        {
-          "src": "/media/community/food-bank-volunteers.webp",
-          "alt": "Volunteers gathered outside the food bank"
-        },
-        {
-          "src": "/media/community/packing-food-bags.webp",
-          "alt": "Volunteers packing rows of paper food bags"
-        },
-        {
-          "src": "/media/community/fresh-eggs.webp",
-          "alt": "A volunteer holding a tray of fresh eggs"
-        },
-        {
-          "src": "/media/photos/food-bank-05.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-06.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-07.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-08.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-09.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-10.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-11.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        },
-        {
-          "src": "/media/photos/food-bank-12.webp",
-          "alt": "Boxes, produce and volunteers on a food bank day"
-        }
+        "/media/community/distribution-day.webp",
+        "/media/community/food-bank-volunteers.webp",
+        "/media/community/packing-food-bags.webp",
+        "/media/community/fresh-eggs.webp",
+        "/media/photos/food-bank-05.webp",
+        "/media/photos/food-bank-06.webp",
+        "/media/photos/food-bank-07.webp",
+        "/media/photos/food-bank-08.webp",
+        "/media/photos/food-bank-09.webp",
+        "/media/photos/food-bank-10.webp",
+        "/media/photos/food-bank-11.webp",
+        "/media/photos/food-bank-12.webp"
       ]
     }
   ]

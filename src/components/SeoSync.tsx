@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { ALBUMS, describe, find } from '../content/gallery';
+import { ALBUMS, CHURCH, describe, find } from '../content/gallery';
 import seo from '../content/seo.json';
 
 // Keeps the tab title, Google description and share tags in step with the current page.
@@ -21,9 +21,9 @@ function setMeta(attr: 'name' | 'property', key: string, value: string) {
 /** An album, or one photo inside it: same words as scripts/social-pages.mjs. */
 function galleryPage(path: string): Page | undefined {
   if (!path.startsWith('/gallery/')) return undefined;
-  const { album, photo } = find(path.slice(9));
+  const { album } = find(path.slice(9));
   const a = ALBUMS[album];
-  return { path: `/gallery/${a.slug}`, title: `${a.share} | JRFAN`, description: describe(a.photos[photo ?? 0].alt), image: `${seo.site.url}/social/photo/${a.slug}.jpg` };
+  return { path: `/gallery/${a.slug}`, title: `${a.gallery} | ${CHURCH}`, description: describe(a.title), imageAlt: a.gallery, image: `${seo.site.url}/social/photo/${a.slug}.jpg` };
 }
 
 export default function SeoSync() {

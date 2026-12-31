@@ -10,9 +10,9 @@ export default function Team() {
       <PageHead title="The people who serve you" text="Our pastors, elders, worship leaders and coordinators. They teach the Word, lead us in song, pray with us and watch over the church family." image="/media/community/women-in-african-attire.webp" focus="50% 30%" />
 
       <section aria-label="Our team" className="wrap pb-20 pt-2 md:pb-28">
-        <ul className="m-0 grid list-none grid-cols-2 gap-x-4 gap-y-8 p-0 sm:grid-cols-4 lg:grid-cols-6 lg:gap-x-5">
-          <li className="col-span-2 flex flex-col sm:col-span-4 sm:grid sm:grid-cols-2 sm:items-center sm:gap-x-8 lg:col-span-2 lg:row-span-2 lg:flex lg:items-stretch">
-            <Photo src={LEAD.photo} alt={LEAD.name} sizes="(min-width: 1024px) 400px, (min-width: 640px) 46vw, 92vw" className="aspect-[4/5] w-full rounded-[22px] object-cover object-top lg:aspect-auto lg:min-h-0 lg:flex-1" />
+        <ul className="m-0 grid list-none grid-cols-2 gap-x-4 gap-y-8 p-0 sm:grid-cols-4 lg:grid-cols-[2.6fr_1fr_1fr_1fr_1fr] lg:gap-x-5">
+          <li className="col-span-2 flex flex-col sm:col-span-4 sm:grid sm:grid-cols-2 sm:items-center sm:gap-x-8 lg:col-span-1 lg:row-span-2 lg:block">
+            <Photo src={LEAD.photo} alt={LEAD.name} sizes="(min-width: 1024px) 440px, (min-width: 640px) 46vw, 92vw" className="aspect-[4/5] w-full rounded-[22px] object-cover" />
             <div className="mt-4 sm:mt-0 lg:mt-4">
               <h2 className="text-[1.8rem] font-bold leading-tight">{LEAD.name}</h2>
               <p className="m-0 mt-1 font-bold text-iris-700">{LEAD.role}</p>

@@ -7,15 +7,22 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const { albums } = JSON.parse(fs.readFileSync(path.join(root, 'src/content/gallery.json'), 'utf8'));
-const total = albums.reduce((n, a) => n + a.photos.length, 0);
+const albums = JSON.parse(fs.readFileSync(path.join(root, 'src/content/gallery.json'), 'utf8')).albums.map((a) => ({ ...a, photos: a.photos.map((src) => ({ src })) }));
 export const photoId = (src) => path.basename(src, '.webp');
-const words = (alt) => `${alt}. Open the gallery to see this photo and ${total - 1} more from our church family in Brampton.`;
 
-export const albumPages = albums.map((a) => ({ path: `/gallery/${a.slug}`, title: `${a.share} | JRFAN`, description: words(a.photos[0].alt), image: `/social/photo/${a.slug}.jpg`, imageAlt: a.photos[0].alt }));
+// A shared link says the gallery and the church, nothing else: never a description of the people in the photo.
+const CHURCH = 'Jesus Revival for All Nations';
+const page = (a) => ({
+  title: `${a.title} gallery | ${CHURCH}`,
+  description: `Photos: ${a.title}, at ${CHURCH}, a church in Brampton, Ontario. Tap a photo to see it large, or choose another album.`,
+  shareTitle: `${a.title} gallery`,
+  shareDescription: CHURCH,
+  imageAlt: `${a.title} gallery`,
+});
+export const albumPages = albums.map((a) => ({ ...page(a), path: `/gallery/${a.slug}`, image: `/social/photo/${a.slug}.jpg` }));
 /** Photo pages point search engines to their album: the album is the page that ranks. */
 export const photoPages = albums.flatMap((a) =>
-  a.photos.map((p) => ({ path: `/gallery/${photoId(p.src)}`, title: a.share, description: words(p.alt), image: `/social/photo/${photoId(p.src)}.jpg`, imageAlt: p.alt, canonical: `/gallery/${a.slug}` })),
+  a.photos.map((p) => ({ ...page(a), path: `/gallery/${photoId(p.src)}`, image: `/social/photo/${photoId(p.src)}.jpg`, canonical: `/gallery/${a.slug}` })),
 );
 
 /** 1200 x 630: the photo, large, and next to it other photos of the same album with "100+ photos" on the last one. */

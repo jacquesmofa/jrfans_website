@@ -244,3 +244,12 @@
     inset: 0 0 auto 0;
   }
 }
+
+/* The strip of large photos moves under the finger; its scroll bar would only cover the pictures. */
+.strip {
+  scrollbar-width: none;
+  outline-offset: -4px;
+}
+.strip::-webkit-scrollbar {
+  display: none;
+}

@@ -6,8 +6,15 @@ import data from './gallery.json';
  *   /gallery/christmas-01   one photo, opened inside its album (the name of its file)
  * scripts/social-pages.mjs writes a page with its own picture preview for each of them, from the same gallery.json.
  */
-export const ALBUMS = data.albums;
-export const TOTAL = ALBUMS.reduce((n, a) => n + a.photos.length, 0);
+export const CHURCH = 'Jesus Revival for All Nations';
+// Nothing is written about the people in a photo: only the album it belongs to and its number.
+export const ALBUMS = data.albums.map((a) => ({
+  slug: a.slug,
+  title: a.title,
+  when: a.when,
+  gallery: `${a.title} gallery`,
+  photos: a.photos.map((src, i) => ({ src, alt: `${a.title}, photo ${i + 1}` })),
+}));
 export const photoId = (src: string) => src.split('/').pop()!.replace('.webp', '');
 
 /** What an address after /gallery/ shows. Unknown names show the first album. */
@@ -20,4 +27,4 @@ export function find(id = '') {
   return { album: 0, photo: null };
 }
 
-export const describe = (alt: string) => `${alt}. Open the gallery to see this photo and ${TOTAL - 1} more from our church family in Brampton.`;
+export const describe = (title: string) => `Photos: ${title}, at ${CHURCH}, a church in Brampton, Ontario. Tap a photo to see it large, or choose another album.`;

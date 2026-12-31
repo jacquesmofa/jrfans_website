@@ -8,7 +8,7 @@ export type Person = { name: string; role: string; photo: string; url?: string; 
 export const LEAD = {
   name: 'Rev. Dr. Irine Ashu',
   role: 'Founder and lead pastor',
-  photo: '/media/photos/9y10e4o.webp',
+  photo: '/media/team/rev-dr-irine-ashu.webp',
 };
 
 export const TEAM: Person[] = [

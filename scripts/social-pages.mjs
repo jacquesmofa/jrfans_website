@@ -11,7 +11,7 @@
  *
  * Source of truth: src/content/seo.json
  *   site:  name, url (no trailing slash), image, imageAlt, locale, localeAlternate?, twitter?
- *   pages: [{ path, title, description, image?, imageAlt?, noindex? }]
+ *   pages: [{ path, title, description, image?, imageAlt?, noindex?, shareTitle?, shareDescription? }]
  * It also writes sitemap.xml and makes sure robots.txt points at it.
  *
  * Usage: node scripts/social-pages.mjs [outDir]   (default: the folder vite built into)
@@ -55,6 +55,8 @@ base = base.replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, '\n\n');
 function headBlock(page) {
   const title = page.title || site.name;
   const description = page.description || site.description || '';
+  const shareTitle = page.shareTitle || title;
+  const shareDescription = page.shareDescription || description;
   const url = urlFor(page.path);
   const image = abs(page.image || site.image);
   const imageAlt = page.imageAlt || (page.image ? title : site.imageAlt) || title;
@@ -67,8 +69,8 @@ function headBlock(page) {
     page.noindex ? '' : `<link rel="canonical" href="${esc(urlFor(page.canonical || page.path))}" />`,
     `<meta property="og:type" content="${page.type || (page.path === '/' ? 'website' : 'website')}" />`,
     `<meta property="og:site_name" content="${esc(site.name)}" />`,
-    `<meta property="og:title" content="${esc(title)}" />`,
-    `<meta property="og:description" content="${esc(description)}" />`,
+    `<meta property="og:title" content="${esc(shareTitle)}" />`,
+    `<meta property="og:description" content="${esc(shareDescription)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:locale" content="${esc(site.locale || 'en_CA')}" />`,
     ...(site.localeAlternate ? [].concat(site.localeAlternate).map((l) => `<meta property="og:locale:alternate" content="${esc(l)}" />`) : []),
@@ -82,8 +84,8 @@ function headBlock(page) {
     ] : []),
     `<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}" />`,
     site.twitter ? `<meta name="twitter:site" content="${esc(site.twitter)}" />` : '',
-    `<meta name="twitter:title" content="${esc(title)}" />`,
-    `<meta name="twitter:description" content="${esc(description)}" />`,
+    `<meta name="twitter:title" content="${esc(shareTitle)}" />`,
+    `<meta name="twitter:description" content="${esc(shareDescription)}" />`,
     ...(image ? [`<meta name="twitter:image" content="${esc(image)}" />`, `<meta name="twitter:image:alt" content="${esc(imageAlt)}" />`] : []),
   ].filter(Boolean);
   return L.map((l) => `    ${l}`).join('\n');
