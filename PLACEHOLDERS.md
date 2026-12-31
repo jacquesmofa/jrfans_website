@@ -6,7 +6,7 @@ Nothing below is shown to visitors as a blank: missing information is simply lef
 - [ ] End time of the crossover service (7:00 PM start confirmed 30 Dec 2026) and time of the Christmas service.
 - [ ] Dates of the fasting and prayer days when they are set (`src/content/services.ts`).
 - [ ] Pastor's doctorate: her story says PhD in Ministry; an older text said Theology. The site only says "Rev. Dr." outside her own story.
-- [ ] Team page: a photo of Elder Stanley and of Iloh Nnayah; the family names of Pastor Collette, Minister Marie and Elder Sonia; the exact role of Minister Marie. Names, roles and portraits given by the owner on 30 Dec 2026; Kevin Eemeka has left.
+- [ ] Team page: the family names of Pastor Collette, Minister Marie and Elder Sonia; the exact role of Minister Marie. Names, roles and portraits given by the owner on 30 Dec 2026; Kevin Eemeka has left.
 - [ ] Consent of the parents for the photos with children, and of anyone who prefers not to appear (/gallery).
 - [ ] Real testimonials, with written consent.
 - [ ] Links to the best messages on YouTube, if they should be listed on the Watch page.
